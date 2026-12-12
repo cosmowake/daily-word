@@ -1,0 +1,59 @@
+name: daily
+
+# Выбирает слово дня, коммитит docs/today/ и публикует docs/ на GitHub Pages.
+# Публикация здесь же, потому что коммиты через GITHUB_TOKEN
+# не запускают сборку Pages из ветки. Источник Pages в настройках: GitHub Actions.
+
+on:
+  schedule:
+    - cron: "7 0 * * *"
+      timezone: "Europe/Bucharest"
+    # Запасной запуск: при высокой нагрузке GitHub может пропустить основной.
+    - cron: "17 4 * * *"
+      timezone: "Europe/Bucharest"
+  push:
+    branches: [main]
+    paths: ["docs/**", "scripts/**", ".github/workflows/daily.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Check the dictionary
+        run: python3 scripts/validate.py
+      - name: Pick the word of the day
+        run: python3 scripts/pick.py
+      - name: Commit docs/today
+        run: |
+          git add docs/today
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update word of the day"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v5
