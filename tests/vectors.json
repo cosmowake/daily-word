@@ -1,9 +1,10 @@
 {
-  "comment": "Контрольные значения общей формулы: одинаковы для Python и JS. Посчитаны вручную по PLAN.md.",
+  "comment": "Контрольные значения общей формулы: одинаковы для Python и JS. Посчитаны отдельно от кода.",
   "cases": [
-    {"date": "1970-01-01", "ordinal": 719163, "length": 10, "index": 7},
-    {"date": "2026-12-12", "ordinal": 739962, "length": 10, "index": 8},
-    {"date": "2028-02-29", "ordinal": 740406, "length": 10, "index": 4},
-    {"date": "2026-12-12", "ordinal": 739962, "length": 7919, "index": 5574}
+    {"date": "1970-01-01", "hour": 0, "ordinal": 719163, "length": 10, "index": 8},
+    {"date": "2026-12-12", "hour": 13, "ordinal": 739962, "length": 10, "index": 0},
+    {"date": "2028-02-29", "hour": 23, "ordinal": 740406, "length": 10, "index": 3},
+    {"date": "2026-12-12", "hour": 18, "ordinal": 739962, "length": 7919, "index": 6422},
+    {"date": "2026-12-12", "hour": 6, "ordinal": 739962, "length": 2065, "index": 1541}
   ]
 }

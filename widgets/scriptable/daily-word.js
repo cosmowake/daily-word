@@ -2,13 +2,15 @@
 // These must be at the very top of the file. Do not edit.
 // icon-color: deep-blue; icon-glyph: book;
 
-// «Слово дня» — виджет EN→RU. Днём видно только слово, перевод — по кнопке или с 18:00.
+// «Слово дня» — виджет EN→RU. Новое слово каждые 6 часов: в 00:00, 06:00, 12:00 и 18:00.
+// Первые 3 часа видно только слово, потом открывается перевод. Раньше — по кнопке.
 // Уровень задаётся в настройках виджета, поле Parameter: a1, a2, b1, b2, c1, c2.
 // Инструкция: https://github.com/cosmowake/daily-word
 
 const BASE_URL = "https://cosmowake.github.io/daily-word/";
 const DEFAULT_LEVEL = "b1";
-const REVEAL_HOUR = 18;
+// Через сколько часов после смены слова перевод открывается сам (меньше 6).
+const REVEAL_AFTER_HOURS = 3;
 const CACHE_DAYS = 7;
 // true — перевод открывается прямо в виджете (Scriptable с поддержкой кнопок, iOS 17+).
 // false — таблетка «Показать перевод» открывает карточку в Scriptable.
@@ -26,15 +28,19 @@ const MONTHS = ["янв", "фев", "мар", "апр", "мая", "июн", "и�
 
 // ---------- Чистые функции (проверяются в tests/widget.test.js) ----------
 
-// Общая формула слова дня, та же, что в scripts/wordofday.py. Не менять.
-function wordIndex(year, month, day, length) {
+// Как часто меняется слово. Должно совпадать со SLOT_HOURS в scripts/wordofday.py.
+const SLOT_HOURS = 6;
+
+// Общая формула, та же, что в scripts/wordofday.py. Менять только вместе.
+function wordIndex(year, month, day, hour, length) {
   const ordinal = Math.floor(Date.UTC(year, month, day) / 86400000) + 719163;
   const prime = length % 7919 !== 0 ? 7919 : 7907;
-  return (ordinal * prime) % length;
+  const slot = ordinal * (24 / SLOT_HOURS) + Math.floor(hour / SLOT_HOURS);
+  return (slot * prime) % length;
 }
 
 function pickWord(pool, now) {
-  return pool[wordIndex(now.getFullYear(), now.getMonth(), now.getDate(), pool.length)];
+  return pool[wordIndex(now.getFullYear(), now.getMonth(), now.getDate(), now.getHours(), pool.length)];
 }
 
 function parseLevel(value) {
@@ -42,15 +48,27 @@ function parseLevel(value) {
   return COLORS[level] ? level : DEFAULT_LEVEL;
 }
 
-function dayKey(now) {
-  return `${now.getFullYear()}-${now.getMonth() + 1}-${now.getDate()}`;
+// Начало текущего отрезка: 00:00, 06:00, 12:00 или 18:00.
+function slotStart(now) {
+  const hour = Math.floor(now.getHours() / SLOT_HOURS) * SLOT_HOURS;
+  return new Date(now.getFullYear(), now.getMonth(), now.getDate(), hour);
 }
 
-// Ближайшее из: сегодня в REVEAL_HOUR:00, следующая полночь + 1 минута.
+function slotKey(now) {
+  const start = slotStart(now);
+  return `${start.getFullYear()}-${start.getMonth() + 1}-${start.getDate()}-${start.getHours()}`;
+}
+
+function isRevealTime(now) {
+  return now.getHours() % SLOT_HOURS >= REVEAL_AFTER_HOURS;
+}
+
+// Ближайшее из: открытие перевода, следующее слово + 1 минута.
 function nextRefresh(now) {
-  const reveal = new Date(now.getFullYear(), now.getMonth(), now.getDate(), REVEAL_HOUR);
-  if (now < reveal) return reveal;
-  return new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 1);
+  const start = slotStart(now);
+  const at = (hours, minutes) =>
+    new Date(start.getFullYear(), start.getMonth(), start.getDate(), start.getHours() + hours, minutes);
+  return isRevealTime(now) ? at(SLOT_HOURS, 1) : at(REVEAL_AFTER_HOURS, 0);
 }
 
 function escapeHtml(text) {
@@ -294,11 +312,11 @@ async function main() {
     return;
   }
 
-  // Нажатие «Показать перевод» запоминаем до конца дня.
+  // Нажатие «Показать перевод» запоминаем до следующего слова.
   const revealFile = `daily-word-reveal-${level}.json`;
-  if (args.widgetAction && args.widgetAction.id === "reveal") writeJson(revealFile, { day: dayKey(now) });
+  if (args.widgetAction && args.widgetAction.id === "reveal") writeJson(revealFile, { slot: slotKey(now) });
   const opened = readJson(revealFile);
-  const revealed = now.getHours() >= REVEAL_HOUR || Boolean(opened && opened.day === dayKey(now));
+  const revealed = isRevealTime(now) || Boolean(opened && opened.slot === slotKey(now));
 
   const widget = word ? buildWidget(word, level, family, revealed, now) : buildOffline(level, family, now);
   if (config.runsInWidget) Script.setWidget(widget);

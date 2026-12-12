@@ -35,7 +35,7 @@ function find(node, check) {
 }
 
 async function run(options = {}) {
-  const { hour = 10, family = "medium", inWidget = true, parameter = "b2", query = {}, action = null,
+  const { hour = 7, family = "medium", inWidget = true, parameter = "b2", query = {}, action = null,
     online = true, files = {}, buttons = true, words = [WORD] } = options;
   const out = { files, spoken: [], requests: [], widget: null, preview: null, html: null, view: null };
   class FakeDate extends Date {
@@ -78,30 +78,29 @@ async function run(options = {}) {
 
 test("формула совпадает с Python на контрольных датах", async () => {
   const { api } = await run();
-  for (const { date, length, index } of cases) {
+  for (const { date, hour, length, index } of cases) {
     const [year, month, day] = date.split("-").map(Number);
-    assert.equal(api.wordIndex(year, month - 1, day, length), index, date);
+    assert.equal(api.wordIndex(year, month - 1, day, hour, length), index, `${date} ${hour}`);
   }
 });
 
-test("медиум днём: слово без перевода, кнопка в виджете", async () => {
+test("медиум, первые 3 часа: слово без перевода, кнопка в виджете", async () => {
   const { widget } = await run();
   assert.deepEqual(texts(widget), ["B2 · adjective", "12 дек", "reluctant", "/rɪˈlʌktənt/", "Показать перевод"]);
   assert.equal(widget.backgroundColor.hex, "#26215C");
   assert.match(widget.url, /^scriptable:\/\/\/run\/%D0.*\?action=card&level=b2$/);
-  assert.equal(widget.refreshAfterDate.getHours(), 18);
+  assert.equal(widget.refreshAfterDate.getHours(), 9);
 });
 
-test("нажатие кнопки открывает перевод до конца дня", async () => {
+test("нажатие кнопки открывает перевод до следующего слова", async () => {
   const first = await run({ action: { id: "reveal" } });
   assert.ok(texts(first.widget).includes("неохотный"));
   const second = await run({ files: first.files });
   assert.ok(texts(second.widget).includes("неохотный"));
   const other = await run({ files: first.files, parameter: "a1" });
   assert.ok(!texts(other.widget).includes("неохотный"));
-  first.files["/docs/daily-word-reveal-b2.json"] = JSON.stringify({ day: "2026-12-11" });
-  const nextDay = await run({ files: first.files });
-  assert.ok(!texts(nextDay.widget).includes("неохотный"));
+  const nextSlot = await run({ files: first.files, hour: 12 });
+  assert.ok(!texts(nextSlot.widget).includes("неохотный"));
 });
 
 test("старый Scriptable без кнопок: таблетка со ссылкой на карточку", async () => {
@@ -110,8 +109,8 @@ test("старый Scriptable без кнопок: таблетка со ссы�
   assert.match(pill.url, /action=card&level=b2$/);
 });
 
-test("медиум вечером: перевод и пример, обновление после полуночи", async () => {
-  const { widget } = await run({ hour: 18 });
+test("медиум, последние 3 часа: перевод и пример, обновление при смене слова", async () => {
+  const { widget } = await run({ hour: 21 });
   assert.ok(texts(widget).includes("неохотный"));
   assert.ok(texts(widget).includes("She was reluctant to go."));
   assert.ok(!texts(widget).includes("Показать перевод"));
@@ -119,19 +118,29 @@ test("медиум вечером: перевод и пример, обновл�
   assert.equal(widget.refreshAfterDate.getMinutes(), 1);
 });
 
+test("перевод открыт только во второй половине каждого отрезка", async () => {
+  const open = [];
+  for (let hour = 0; hour < 24; hour++) {
+    const { widget } = await run({ hour });
+    if (texts(widget).includes("неохотный")) open.push(hour);
+    assert.ok(widget.refreshAfterDate.getTime() > new Date(2026, 11, 12, hour).getTime());
+  }
+  assert.deepEqual(open, [3, 4, 5, 9, 10, 11, 15, 16, 17, 21, 22, 23]);
+});
+
 test("маленький виджет и экран блокировки", async () => {
   assert.deepEqual(texts((await run({ family: "small" })).widget), ["B2", "reluctant", "/rɪˈlʌktənt/"]);
-  assert.deepEqual(texts((await run({ family: "small", hour: 20 })).widget), ["B2", "reluctant", "/rɪˈlʌktənt/", "неохотный"]);
+  assert.deepEqual(texts((await run({ family: "small", hour: 22 })).widget), ["B2", "reluctant", "/rɪˈlʌktənt/", "неохотный"]);
   assert.deepEqual(texts((await run({ family: "accessoryRectangular" })).widget), ["reluctant", "B2 · /rɪˈlʌktənt/"]);
-  assert.deepEqual(texts((await run({ family: "accessoryRectangular", hour: 20 })).widget), ["reluctant", "неохотный"]);
+  assert.deepEqual(texts((await run({ family: "accessoryRectangular", hour: 22 })).widget), ["reluctant", "неохотный"]);
   assert.deepEqual(texts((await run({ family: "accessoryInline" })).widget), ["reluctant · B2"]);
-  assert.deepEqual(texts((await run({ family: "accessoryInline", hour: 20 })).widget), ["reluctant — неохотный"]);
+  assert.deepEqual(texts((await run({ family: "accessoryInline", hour: 22 })).widget), ["reluctant — неохотный"]);
 });
 
 test("слово без транскрипции и примера не ломает виджет", async () => {
   const words = [{ en: "word", level: "B2", pos: "noun", ru: "слово" }];
   for (const family of ["small", "medium", "accessoryRectangular", "accessoryInline"]) {
-    for (const hour of [9, 21]) assert.ok(!texts((await run({ words, family, hour })).widget).join().includes("undefined"));
+    for (const hour of [7, 21]) assert.ok(!texts((await run({ words, family, hour })).widget).join().includes("undefined"));
   }
 });
 

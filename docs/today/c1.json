@@ -1,10 +1,11 @@
 {
   "date": "2026-12-12",
+  "hour": 6,
   "level": "C1",
-  "en": "recognizable",
-  "ru": "узнаваемый",
+  "en": "perceptively",
+  "ru": "проницательно",
   "ipa": "",
-  "pos": "adjective",
+  "pos": "adverb",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=recognizable&l=c1"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=perceptively&l=c1"
 }

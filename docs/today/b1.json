@@ -1,10 +1,11 @@
 {
   "date": "2026-12-12",
+  "hour": 6,
   "level": "B1",
-  "en": "recording",
-  "ru": "запись",
-  "ipa": "/rɪˈkordɪŋ/",
-  "pos": "noun",
-  "ex": "I made a recording of the TV show so that I could watch it later.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=recording&l=b1"
+  "en": "remove",
+  "ru": "устранять, убирать",
+  "ipa": "/rɪˈmuv/",
+  "pos": "verb",
+  "ex": "He removed the marbles from the bag.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=remove&l=b1"
 }

@@ -1,10 +1,11 @@
 {
   "date": "2026-12-12",
+  "hour": 6,
   "level": "A2",
-  "en": "heating",
-  "ru": "отопление",
-  "ipa": "/ˈhiːtɪŋ/",
+  "en": "lamp",
+  "ru": "лампа",
+  "ipa": "/ˈlæ̝mp/",
   "pos": "noun",
-  "ex": "We're hoping to have the new heating installed before winter.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=heating&l=a2"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lamp&l=a2"
 }

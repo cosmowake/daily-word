@@ -1,10 +1,11 @@
 {
   "date": "2026-12-12",
+  "hour": 6,
   "level": "C2",
-  "en": "anarchic",
-  "ru": "анархический",
-  "ipa": "/əˈnɑr.kɪk/",
-  "pos": "adjective",
+  "en": "floodgates",
+  "ru": "шлюзы",
+  "ipa": "",
+  "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=anarchic&l=c2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=floodgates&l=c2"
 }

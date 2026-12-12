@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Одно английское слово в день: днём вспоминаешь перевод сам, вечером проверяешь.">
+<meta name="description" content="Новое английское слово каждые 6 часов: сначала вспоминаешь перевод сам, потом проверяешь.">
 <title>Слово дня</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230C447C'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui' font-weight='700' font-size='17' fill='%23E6F1FB'%3EA%3C/text%3E%3C/svg%3E">
 <style>
@@ -66,9 +66,10 @@
     c1: { bg: "#4B1528", text: "#FBEAF0", dim: "#ED93B1", pill: "#72243E" },
     c2: { bg: "#4A1B0C", text: "#FAECE7", dim: "#F0997B", pill: "#712B13" },
   };
-  const REVEAL_HOUR = 18;
+  const SLOT_HOURS = 6; // как в scripts/wordofday.py
+  const REVEAL_AFTER_HOURS = 3; // через сколько часов после смены слова перевод открывается сам
   const $ = (id) => document.getElementById(id);
-  const opened = new Set(); // уровни, где перевод открыли вручную
+  const opened = new Set(); // слова, у которых перевод открыли вручную
   let level = "b1";
   let data = null;
 
@@ -93,13 +94,22 @@
     $(id).hidden = !text;
   }
 
+  // Слово по местному времени из расписания; если его там нет — последнее опубликованное.
+  function currentWord() {
+    const now = new Date();
+    const two = (number) => String(number).padStart(2, "0");
+    const hour = Math.floor(now.getHours() / SLOT_HOURS) * SLOT_HOURS;
+    const key = `${now.getFullYear()}-${two(now.getMonth() + 1)}-${two(now.getDate())}T${two(hour)}`;
+    return ((data.schedule || {})[key] || data.words)[level];
+  }
+
   function render() {
     for (const [name, value] of Object.entries(COLORS[level])) document.documentElement.style.setProperty("--" + name, value);
     for (const button of $("levels").children) button.setAttribute("aria-pressed", String(button.dataset.level === level));
     if (!data) return;
-    const word = data.words[level];
+    const word = currentWord();
     if (!word) return showError("Для этого уровня пока нет слова.");
-    const revealed = new Date().getHours() >= REVEAL_HOUR || opened.has(level);
+    const revealed = new Date().getHours() % SLOT_HOURS >= REVEAL_AFTER_HOURS || opened.has(word.en);
     setText("badge", word.pos ? `${word.level} · ${word.pos}` : word.level);
     setText("date", new Date(word.date + "T12:00").toLocaleDateString("ru-RU", { day: "numeric", month: "long" }));
     setText("en", word.en);
@@ -128,20 +138,17 @@
     }
   }
 
-  $("reveal").addEventListener("click", () => { opened.add(level); render(); });
+  $("reveal").addEventListener("click", () => { opened.add(currentWord().en); render(); });
   $("say").addEventListener("click", () => {
-    const phrase = new SpeechSynthesisUtterance(data.words[level].en);
+    const phrase = new SpeechSynthesisUtterance($("en").textContent);
     phrase.lang = "en-US";
     phrase.rate = 0.9;
     speechSynthesis.cancel();
     speechSynthesis.speak(phrase);
   });
-  // Вкладку могли оставить открытой до вечера или до завтра.
-  document.addEventListener("visibilitychange", () => {
-    if (document.hidden) return;
-    const before = data && data.date;
-    load().then(() => { if (data && data.date !== before) { opened.clear(); render(); } });
-  });
+  // Вкладку могли оставить открытой: обновляем слово и перевод по часам, данные — при возвращении.
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+  setInterval(render, 60000);
 
   render();
   load();
