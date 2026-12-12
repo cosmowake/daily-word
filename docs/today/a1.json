@@ -1,11 +1,11 @@
 {
   "date": "2026-12-12",
-  "hour": 6,
+  "hour": 18,
   "level": "A1",
-  "en": "teach",
-  "ru": "учить, преподавать",
-  "ipa": "/tiːt͡ʃ/",
-  "pos": "verb",
-  "ex": "Can you teach me to sew? Can you teach sewing to me?",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=teach&l=a1"
+  "en": "also",
+  "ru": "тоже, также",
+  "ipa": "/ˈɔl.soʊ/",
+  "pos": "adverb",
+  "ex": "When you withdraw yor forces, we shall also withdraw ours.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=also&l=a1"
 }

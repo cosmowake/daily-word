@@ -1,11 +1,11 @@
 {
   "date": "2026-12-12",
-  "hour": 6,
+  "hour": 18,
   "level": "C1",
-  "en": "perceptively",
-  "ru": "проницательно",
-  "ipa": "",
-  "pos": "adverb",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=perceptively&l=c1"
+  "en": "comply",
+  "ru": "подчиняться, соглашаться",
+  "ipa": "/kəmˈplaɪ/",
+  "pos": "verb",
+  "ex": "All workers must comply with safety regulations.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=comply&l=c1"
 }

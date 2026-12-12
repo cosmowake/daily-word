@@ -1,11 +1,11 @@
 {
   "date": "2026-12-12",
-  "hour": 6,
+  "hour": 18,
   "level": "C2",
-  "en": "floodgates",
-  "ru": "шлюзы",
-  "ipa": "",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=floodgates&l=c2"
+  "en": "skew",
+  "ru": "отклоняться",
+  "ipa": "/skju/",
+  "pos": "verb",
+  "ex": "A disproportionate number of female subjects in the study group skewed the results.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=skew&l=c2"
 }

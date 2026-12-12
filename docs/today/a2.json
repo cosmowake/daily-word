@@ -1,11 +1,11 @@
 {
   "date": "2026-12-12",
-  "hour": 6,
+  "hour": 18,
   "level": "A2",
-  "en": "lamp",
-  "ru": "лампа",
-  "ipa": "/ˈlæ̝mp/",
+  "en": "adjective",
+  "ru": "имя прилагательное, прилагательное",
+  "ipa": "/ˈæd͡ʒ.ɪk.tɪv/",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lamp&l=a2"
+  "ex": "The words “big” and “heavy” are English adjectives.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=adjective&l=a2"
 }

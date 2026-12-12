@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-12",
-      "hour": 6,
+      "hour": 18,
       "level": "A1",
-      "en": "teach",
-      "ru": "учить, преподавать",
-      "ipa": "/tiːt͡ʃ/",
-      "pos": "verb",
-      "ex": "Can you teach me to sew? Can you teach sewing to me?",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=teach&l=a1"
+      "en": "also",
+      "ru": "тоже, также",
+      "ipa": "/ˈɔl.soʊ/",
+      "pos": "adverb",
+      "ex": "When you withdraw yor forces, we shall also withdraw ours.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=also&l=a1"
     },
     "a2": {
       "date": "2026-12-12",
-      "hour": 6,
+      "hour": 18,
       "level": "A2",
-      "en": "lamp",
-      "ru": "лампа",
-      "ipa": "/ˈlæ̝mp/",
+      "en": "adjective",
+      "ru": "имя прилагательное, прилагательное",
+      "ipa": "/ˈæd͡ʒ.ɪk.tɪv/",
       "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lamp&l=a2"
+      "ex": "The words “big” and “heavy” are English adjectives.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=adjective&l=a2"
     },
     "b1": {
       "date": "2026-12-12",
-      "hour": 6,
+      "hour": 18,
       "level": "B1",
-      "en": "remove",
-      "ru": "устранять, убирать",
-      "ipa": "/rɪˈmuv/",
-      "pos": "verb",
-      "ex": "He removed the marbles from the bag.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=remove&l=b1"
-    },
-    "b2": {
-      "date": "2026-12-12",
-      "hour": 6,
-      "level": "B2",
-      "en": "globally",
-      "ru": "всемирно",
-      "ipa": "/ˈɡloʊbəli/",
-      "pos": "adverb",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=globally&l=b2"
-    },
-    "c1": {
-      "date": "2026-12-12",
-      "hour": 6,
-      "level": "C1",
-      "en": "perceptively",
-      "ru": "проницательно",
-      "ipa": "",
-      "pos": "adverb",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=perceptively&l=c1"
-    },
-    "c2": {
-      "date": "2026-12-12",
-      "hour": 6,
-      "level": "C2",
-      "en": "floodgates",
-      "ru": "шлюзы",
+      "en": "hairdryer",
+      "ru": "фен",
       "ipa": "",
       "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=floodgates&l=c2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hairdryer&l=b1"
+    },
+    "b2": {
+      "date": "2026-12-12",
+      "hour": 18,
+      "level": "B2",
+      "en": "caption",
+      "ru": "заставка, надпись, заголовок",
+      "ipa": "/ˈkæp.ʃən/",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=caption&l=b2"
+    },
+    "c1": {
+      "date": "2026-12-12",
+      "hour": 18,
+      "level": "C1",
+      "en": "comply",
+      "ru": "подчиняться, соглашаться",
+      "ipa": "/kəmˈplaɪ/",
+      "pos": "verb",
+      "ex": "All workers must comply with safety regulations.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=comply&l=c1"
+    },
+    "c2": {
+      "date": "2026-12-12",
+      "hour": 18,
+      "level": "C2",
+      "en": "skew",
+      "ru": "отклоняться",
+      "ipa": "/skju/",
+      "pos": "verb",
+      "ex": "A disproportionate number of female subjects in the study group skewed the results.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=skew&l=c2"
     }
   },
   "schedule": {

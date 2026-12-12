@@ -1,11 +1,11 @@
 {
   "date": "2026-12-12",
-  "hour": 6,
+  "hour": 18,
   "level": "B2",
-  "en": "globally",
-  "ru": "всемирно",
-  "ipa": "/ˈɡloʊbəli/",
-  "pos": "adverb",
+  "en": "caption",
+  "ru": "заставка, надпись, заголовок",
+  "ipa": "/ˈkæp.ʃən/",
+  "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=globally&l=b2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=caption&l=b2"
 }
