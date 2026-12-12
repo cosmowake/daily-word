@@ -1,0 +1,9 @@
+{
+  "comment": "Контрольные значения общей формулы: одинаковы для Python и JS. Посчитаны вручную по PLAN.md.",
+  "cases": [
+    {"date": "1970-01-01", "ordinal": 719163, "length": 10, "index": 7},
+    {"date": "2026-12-12", "ordinal": 739962, "length": 10, "index": 8},
+    {"date": "2028-02-29", "ordinal": 740406, "length": 10, "index": 4},
+    {"date": "2026-12-12", "ordinal": 739962, "length": 7919, "index": 5574}
+  ]
+}
