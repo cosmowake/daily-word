@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Слушать — Слово дня</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230C447C'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='system-ui' font-weight='700' font-size='17' fill='%23E6F1FB'%3EA%3C/text%3E%3C/svg%3E">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; min-height: 100dvh; padding: 32px 24px;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 36px;
+    background: var(--bg); color: var(--text); text-align: center;
+    font: 18px/1.45 -apple-system, system-ui, "Segoe UI", Roboto, sans-serif;
+  }
+  h1 {
+    font: 700 clamp(36px, 12vw, 84px)/1.1 ui-rounded, "SF Pro Rounded", Nunito, system-ui, sans-serif;
+    max-width: 100%; overflow-wrap: anywhere;
+  }
+  button {
+    width: 128px; height: 128px; border: 0; border-radius: 50%;
+    background: var(--pill); color: var(--text); font-size: 52px; cursor: pointer;
+  }
+  button:active { transform: scale(.96); }
+  button:focus-visible { outline: 3px solid var(--dim); outline-offset: 4px; }
+  p { color: var(--dim); max-width: 34ch; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<h1 id="word" lang="en"></h1>
+<button id="say" type="button" aria-label="Слушать">🔊</button>
+<p id="note" role="status" hidden></p>
+<script>
+  const COLORS = {
+    a1: { bg: "#173404", text: "#EAF3DE", dim: "#97C459", pill: "#27500A" },
+    a2: { bg: "#04342C", text: "#E1F5EE", dim: "#5DCAA5", pill: "#085041" },
+    b1: { bg: "#042C53", text: "#E6F1FB", dim: "#85B7EB", pill: "#0C447C" },
+    b2: { bg: "#26215C", text: "#EEEDFE", dim: "#AFA9EC", pill: "#3C3489" },
+    c1: { bg: "#4B1528", text: "#FBEAF0", dim: "#ED93B1", pill: "#72243E" },
+    c2: { bg: "#4A1B0C", text: "#FAECE7", dim: "#F0997B", pill: "#712B13" },
+  };
+  const params = new URLSearchParams(location.search);
+  const word = (params.get("w") || "").trim().slice(0, 60);
+  const colors = COLORS[(params.get("l") || "").toLowerCase()] || COLORS.b1;
+  for (const [name, value] of Object.entries(colors)) document.documentElement.style.setProperty("--" + name, value);
+
+  const button = document.getElementById("say");
+  const note = document.getElementById("note");
+  const showNote = (text) => { note.textContent = text; note.hidden = false; };
+
+  if (!word) {
+    document.getElementById("word").textContent = "?";
+    button.hidden = true;
+    showNote("В ссылке нет слова. Она должна выглядеть так: speak.html?w=hello");
+  } else {
+    document.getElementById("word").textContent = word;
+    document.title = word + " — Слово дня";
+    if (!("speechSynthesis" in window)) {
+      button.hidden = true;
+      showNote("Этот браузер не умеет озвучивать текст. Открой страницу в Chrome или Safari.");
+    }
+  }
+
+  button.addEventListener("click", () => {
+    note.hidden = true;
+    const phrase = new SpeechSynthesisUtterance(word);
+    phrase.lang = "en-US";
+    phrase.rate = 0.9;
+    phrase.onerror = (event) => {
+      if (event.error === "canceled" || event.error === "interrupted") return;
+      showNote("Не получилось произнести слово. Проверь, что в системе установлен английский голос.");
+    };
+    speechSynthesis.cancel();
+    speechSynthesis.speak(phrase);
+  });
+</script>
+</body>
+</html>
