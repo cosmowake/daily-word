@@ -1,11 +1,11 @@
 {
   "date": "2026-12-13",
-  "hour": 6,
+  "hour": 18,
   "level": "C1",
-  "en": "quip",
-  "ru": "колкость, острота, язвить",
-  "ipa": "/kwɪp/",
-  "pos": "noun/verb",
+  "en": "desertion",
+  "ru": "уход, оставление",
+  "ipa": "/dɪˈzɝʃən/",
+  "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=quip&l=c1"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=desertion&l=c1"
 }

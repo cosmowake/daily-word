@@ -1,11 +1,11 @@
 {
   "date": "2026-12-13",
-  "hour": 6,
+  "hour": 18,
   "level": "B1",
-  "en": "basis",
-  "ru": "основа, базис",
-  "ipa": "/ˈbeɪ.sɪs/",
-  "pos": "noun",
-  "ex": "Allow us to compete on an equal basis.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=basis&l=b1"
+  "en": "resort",
+  "ru": "курорт, прибегать (к)",
+  "ipa": "/rɪˈzɔrt/",
+  "pos": "noun/verb",
+  "ex": "We stayed at a small seaside resort.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=resort&l=b1"
 }

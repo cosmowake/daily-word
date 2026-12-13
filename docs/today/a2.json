@@ -1,11 +1,11 @@
 {
   "date": "2026-12-13",
-  "hour": 6,
+  "hour": 18,
   "level": "A2",
-  "en": "lost",
-  "ru": "потерянный, заблудившийся",
-  "ipa": "/lɔst/",
-  "pos": "adjective",
-  "ex": "The children were soon lost in the forest.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lost&l=a2"
+  "en": "angel",
+  "ru": "ангел",
+  "ipa": "/ˈeɪ̯n.d͡ʒəl/",
+  "pos": "noun",
+  "ex": "Thanks for making me breakfast in bed, you little angel.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=angel&l=a2"
 }

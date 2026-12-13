@@ -1,11 +1,11 @@
 {
   "date": "2026-12-13",
-  "hour": 6,
+  "hour": 18,
   "level": "B2",
-  "en": "suck",
-  "ru": "сосать, всасывать",
-  "ipa": "/sʌk/",
-  "pos": "verb",
-  "ex": "The baby sucked (milk) on her bottle.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=suck&l=b2"
+  "en": "organizer",
+  "ru": "организатор, устроитель",
+  "ipa": "/ˈɔrɡənaɪzɚ/",
+  "pos": "noun",
+  "ex": "I'll add that meeting to my organizer.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=organizer&l=b2"
 }
