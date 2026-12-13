@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-12",
-  "hour": 18,
+  "date": "2026-12-13",
+  "hour": 0,
   "level": "A2",
-  "en": "adjective",
-  "ru": "имя прилагательное, прилагательное",
-  "ipa": "/ˈæd͡ʒ.ɪk.tɪv/",
+  "en": "schoolwork",
+  "ru": "школьная работа, учёба",
+  "ipa": "/ˈskulˌwɝk/",
   "pos": "noun",
-  "ex": "The words “big” and “heavy” are English adjectives.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=adjective&l=a2"
+  "ex": "I'm 40, but now that I'm back going for my degree I'm swamped with schoolwork.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=schoolwork&l=a2"
 }

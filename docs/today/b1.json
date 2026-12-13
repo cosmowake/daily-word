@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-12",
-  "hour": 18,
+  "date": "2026-12-13",
+  "hour": 0,
   "level": "B1",
-  "en": "hairdryer",
-  "ru": "фен",
-  "ipa": "",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hairdryer&l=b1"
+  "en": "destructive",
+  "ru": "разрушительный",
+  "ipa": "/dɪˈstrʌktɪv/",
+  "pos": "adjective",
+  "ex": "Blurring an image is a destructive operation, but rotating an image is not.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=destructive&l=b1"
 }

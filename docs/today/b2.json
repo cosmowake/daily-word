@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-12",
-  "hour": 18,
+  "date": "2026-12-13",
+  "hour": 0,
   "level": "B2",
-  "en": "caption",
-  "ru": "заставка, надпись, заголовок",
-  "ipa": "/ˈkæp.ʃən/",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=caption&l=b2"
+  "en": "knowingly",
+  "ru": "понимающе",
+  "ipa": "",
+  "pos": "adverb",
+  "ex": "She smiled knowingly, but kept the secret.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=knowingly&l=b2"
 }

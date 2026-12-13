@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-12",
-  "hour": 18,
+  "date": "2026-12-13",
+  "hour": 0,
   "level": "A1",
-  "en": "also",
-  "ru": "тоже, также",
-  "ipa": "/ˈɔl.soʊ/",
-  "pos": "adverb",
-  "ex": "When you withdraw yor forces, we shall also withdraw ours.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=also&l=a1"
+  "en": "pardon",
+  "ru": "прощение, прощать",
+  "ipa": "/ˈpɑrdn̩/",
+  "pos": "noun/verb",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pardon&l=a1"
 }
