@@ -1,11 +1,11 @@
 {
   "date": "2026-12-13",
-  "hour": 0,
+  "hour": 6,
   "level": "A1",
-  "en": "pardon",
-  "ru": "прощение, прощать",
-  "ipa": "/ˈpɑrdn̩/",
-  "pos": "noun/verb",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pardon&l=a1"
+  "en": "conversation",
+  "ru": "разговор, беседа",
+  "ipa": "/ˌkɑn.vərˈseɪ.ʃən/",
+  "pos": "noun",
+  "ex": "I had an interesting conversation with Nicolas yesterday about how much he's getting paid.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=conversation&l=a1"
 }

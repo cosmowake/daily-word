@@ -1,11 +1,11 @@
 {
   "date": "2026-12-13",
-  "hour": 0,
+  "hour": 6,
   "level": "A2",
-  "en": "schoolwork",
-  "ru": "школьная работа, учёба",
-  "ipa": "/ˈskulˌwɝk/",
-  "pos": "noun",
-  "ex": "I'm 40, but now that I'm back going for my degree I'm swamped with schoolwork.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=schoolwork&l=a2"
+  "en": "lost",
+  "ru": "потерянный, заблудившийся",
+  "ipa": "/lɔst/",
+  "pos": "adjective",
+  "ex": "The children were soon lost in the forest.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lost&l=a2"
 }

@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-13",
-      "hour": 0,
+      "hour": 6,
       "level": "A1",
-      "en": "pardon",
-      "ru": "прощение, прощать",
-      "ipa": "/ˈpɑrdn̩/",
-      "pos": "noun/verb",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pardon&l=a1"
+      "en": "conversation",
+      "ru": "разговор, беседа",
+      "ipa": "/ˌkɑn.vərˈseɪ.ʃən/",
+      "pos": "noun",
+      "ex": "I had an interesting conversation with Nicolas yesterday about how much he's getting paid.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=conversation&l=a1"
     },
     "a2": {
       "date": "2026-12-13",
-      "hour": 0,
+      "hour": 6,
       "level": "A2",
-      "en": "schoolwork",
-      "ru": "школьная работа, учёба",
-      "ipa": "/ˈskulˌwɝk/",
-      "pos": "noun",
-      "ex": "I'm 40, but now that I'm back going for my degree I'm swamped with schoolwork.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=schoolwork&l=a2"
+      "en": "lost",
+      "ru": "потерянный, заблудившийся",
+      "ipa": "/lɔst/",
+      "pos": "adjective",
+      "ex": "The children were soon lost in the forest.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lost&l=a2"
     },
     "b1": {
       "date": "2026-12-13",
-      "hour": 0,
+      "hour": 6,
       "level": "B1",
-      "en": "destructive",
-      "ru": "разрушительный",
-      "ipa": "/dɪˈstrʌktɪv/",
-      "pos": "adjective",
-      "ex": "Blurring an image is a destructive operation, but rotating an image is not.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=destructive&l=b1"
+      "en": "basis",
+      "ru": "основа, базис",
+      "ipa": "/ˈbeɪ.sɪs/",
+      "pos": "noun",
+      "ex": "Allow us to compete on an equal basis.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=basis&l=b1"
     },
     "b2": {
       "date": "2026-12-13",
-      "hour": 0,
+      "hour": 6,
       "level": "B2",
-      "en": "knowingly",
-      "ru": "понимающе",
-      "ipa": "",
-      "pos": "adverb",
-      "ex": "She smiled knowingly, but kept the secret.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=knowingly&l=b2"
+      "en": "suck",
+      "ru": "сосать, всасывать",
+      "ipa": "/sʌk/",
+      "pos": "verb",
+      "ex": "The baby sucked (milk) on her bottle.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=suck&l=b2"
     },
     "c1": {
       "date": "2026-12-13",
-      "hour": 0,
+      "hour": 6,
       "level": "C1",
-      "en": "trying",
-      "ru": "трудный, утомительный",
-      "ipa": "/ˈtraɪ.ɪŋ/",
-      "pos": "adjective",
+      "en": "quip",
+      "ru": "колкость, острота, язвить",
+      "ipa": "/kwɪp/",
+      "pos": "noun/verb",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=trying&l=c1"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=quip&l=c1"
     },
     "c2": {
       "date": "2026-12-13",
-      "hour": 0,
+      "hour": 6,
       "level": "C2",
-      "en": "archetypal",
-      "ru": "типичный, архетипический",
-      "ipa": "/ˈɑrkɪtaɪpəl/",
-      "pos": "adjective",
+      "en": "echolocate",
+      "ru": "ориентироваться с помощью эха",
+      "ipa": "",
+      "pos": "verb",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=archetypal&l=c2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=echolocate&l=c2"
     }
   },
   "schedule": {

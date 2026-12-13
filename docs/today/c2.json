@@ -1,11 +1,11 @@
 {
   "date": "2026-12-13",
-  "hour": 0,
+  "hour": 6,
   "level": "C2",
-  "en": "archetypal",
-  "ru": "типичный, архетипический",
-  "ipa": "/ˈɑrkɪtaɪpəl/",
-  "pos": "adjective",
+  "en": "echolocate",
+  "ru": "ориентироваться с помощью эха",
+  "ipa": "",
+  "pos": "verb",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=archetypal&l=c2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=echolocate&l=c2"
 }

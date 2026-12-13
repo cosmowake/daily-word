@@ -1,11 +1,11 @@
 {
   "date": "2026-12-13",
-  "hour": 0,
+  "hour": 6,
   "level": "C1",
-  "en": "trying",
-  "ru": "трудный, утомительный",
-  "ipa": "/ˈtraɪ.ɪŋ/",
-  "pos": "adjective",
+  "en": "quip",
+  "ru": "колкость, острота, язвить",
+  "ipa": "/kwɪp/",
+  "pos": "noun/verb",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=trying&l=c1"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=quip&l=c1"
 }
