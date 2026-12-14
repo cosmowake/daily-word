@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "hour": 0,
+  "hour": 6,
   "level": "A2",
-  "en": "shot",
-  "ru": "выстрел, бросок",
-  "ipa": "/ʃɑt/",
+  "en": "meter",
+  "ru": "метр, счётчик",
+  "ipa": "/ˈmiːtə/",
   "pos": "noun",
-  "ex": "The shot was wide of the mark.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=shot&l=a2"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=meter&l=a2"
 }

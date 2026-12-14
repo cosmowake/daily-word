@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "hour": 0,
+  "hour": 6,
   "level": "C2",
-  "en": "virginal",
-  "ru": "девственный",
-  "ipa": "/ˈvɜː(r)d͡ʒɪnəl/",
-  "pos": "adjective",
+  "en": "contrive",
+  "ru": "замышлять, изобретать",
+  "ipa": "/kənˈtraɪv/",
+  "pos": "verb",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=virginal&l=c2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=contrive&l=c2"
 }

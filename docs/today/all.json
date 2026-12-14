@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-14",
-      "hour": 0,
+      "hour": 6,
       "level": "A1",
-      "en": "wrong",
-      "ru": "неправильный, плохой, неправильно",
-      "ipa": "/ˈrɔŋ/",
-      "pos": "adjective/adverb",
-      "ex": "Some of your answers were correct, and some were wrong.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=wrong&l=a1"
+      "en": "mouse",
+      "ru": "мышь",
+      "ipa": "/maʊs/",
+      "pos": "noun",
+      "ex": "My mouse needs new batteries.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=mouse&l=a1"
     },
     "a2": {
       "date": "2026-12-14",
-      "hour": 0,
+      "hour": 6,
       "level": "A2",
-      "en": "shot",
-      "ru": "выстрел, бросок",
-      "ipa": "/ʃɑt/",
+      "en": "meter",
+      "ru": "метр, счётчик",
+      "ipa": "/ˈmiːtə/",
       "pos": "noun",
-      "ex": "The shot was wide of the mark.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=shot&l=a2"
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=meter&l=a2"
     },
     "b1": {
       "date": "2026-12-14",
-      "hour": 0,
+      "hour": 6,
       "level": "B1",
-      "en": "neutral",
-      "ru": "нейтральный",
-      "ipa": "/ˈnuː.trəl/",
-      "pos": "adjective",
-      "ex": "Switzerland remained neutral during the war.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=neutral&l=b1"
+      "en": "heal",
+      "ru": "лечить, заживать",
+      "ipa": "/ˈhiːl/",
+      "pos": "verb",
+      "ex": "This bandage will help to heal your cut.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=heal&l=b1"
     },
     "b2": {
       "date": "2026-12-14",
-      "hour": 0,
+      "hour": 6,
       "level": "B2",
-      "en": "veteran",
-      "ru": "ветеран",
-      "ipa": "/ˈvɛ.tə.rən/",
+      "en": "feat",
+      "ru": "особенность, функция",
+      "ipa": "/fiːt/",
       "pos": "noun",
-      "ex": "We honor veterans and senior citizens with a ten percent discount.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=veteran&l=b2"
+      "ex": "I consider scaling Mount Blanc the greatest physical feat of my life.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=feat&l=b2"
     },
     "c1": {
       "date": "2026-12-14",
-      "hour": 0,
+      "hour": 6,
       "level": "C1",
-      "en": "abstraction",
-      "ru": "абстракция",
-      "ipa": "/æbˈstræk.ʃn̩/",
+      "en": "salvation",
+      "ru": "спасение, избавление",
+      "ipa": "/sælˈveɪ.ʃn̩/",
       "pos": "noun",
-      "ex": "Abstraction is necessary for the classification of things into genera and species.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=abstraction&l=c1"
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=salvation&l=c1"
     },
     "c2": {
       "date": "2026-12-14",
-      "hour": 0,
+      "hour": 6,
       "level": "C2",
-      "en": "virginal",
-      "ru": "девственный",
-      "ipa": "/ˈvɜː(r)d͡ʒɪnəl/",
-      "pos": "adjective",
+      "en": "contrive",
+      "ru": "замышлять, изобретать",
+      "ipa": "/kənˈtraɪv/",
+      "pos": "verb",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=virginal&l=c2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=contrive&l=c2"
     }
   },
   "schedule": {

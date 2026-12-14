@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "hour": 0,
+  "hour": 6,
   "level": "B1",
-  "en": "neutral",
-  "ru": "нейтральный",
-  "ipa": "/ˈnuː.trəl/",
-  "pos": "adjective",
-  "ex": "Switzerland remained neutral during the war.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=neutral&l=b1"
+  "en": "heal",
+  "ru": "лечить, заживать",
+  "ipa": "/ˈhiːl/",
+  "pos": "verb",
+  "ex": "This bandage will help to heal your cut.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=heal&l=b1"
 }
