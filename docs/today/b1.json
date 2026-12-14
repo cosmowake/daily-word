@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "hour": 6,
+  "hour": 18,
   "level": "B1",
-  "en": "heal",
-  "ru": "лечить, заживать",
-  "ipa": "/ˈhiːl/",
-  "pos": "verb",
-  "ex": "This bandage will help to heal your cut.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=heal&l=b1"
+  "en": "biochemistry",
+  "ru": "биохимия",
+  "ipa": "/ˌbaɪəʊˈkɛmɪstri/",
+  "pos": "noun",
+  "ex": "My aunt has a degree in biochemistry.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=biochemistry&l=b1"
 }

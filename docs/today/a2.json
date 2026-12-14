@@ -1,11 +1,11 @@
 {
   "date": "2026-12-14",
-  "hour": 6,
+  "hour": 18,
   "level": "A2",
-  "en": "meter",
-  "ru": "метр, счётчик",
-  "ipa": "/ˈmiːtə/",
+  "en": "atom",
+  "ru": "атом",
+  "ipa": "/ˈætəm/",
   "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=meter&l=a2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=atom&l=a2"
 }

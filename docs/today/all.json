@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-14",
-      "hour": 6,
+      "hour": 18,
       "level": "A1",
-      "en": "mouse",
-      "ru": "мышь",
-      "ipa": "/maʊs/",
-      "pos": "noun",
-      "ex": "My mouse needs new batteries.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=mouse&l=a1"
+      "en": "shake",
+      "ru": "трясти, коктейль",
+      "ipa": "/ˈʃeɪk/",
+      "pos": "noun/verb",
+      "ex": "The cat gave the mouse a shake.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=shake&l=a1"
     },
     "a2": {
       "date": "2026-12-14",
-      "hour": 6,
+      "hour": 18,
       "level": "A2",
-      "en": "meter",
-      "ru": "метр, счётчик",
-      "ipa": "/ˈmiːtə/",
+      "en": "atom",
+      "ru": "атом",
+      "ipa": "/ˈætəm/",
       "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=meter&l=a2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=atom&l=a2"
     },
     "b1": {
       "date": "2026-12-14",
-      "hour": 6,
+      "hour": 18,
       "level": "B1",
-      "en": "heal",
-      "ru": "лечить, заживать",
-      "ipa": "/ˈhiːl/",
-      "pos": "verb",
-      "ex": "This bandage will help to heal your cut.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=heal&l=b1"
+      "en": "biochemistry",
+      "ru": "биохимия",
+      "ipa": "/ˌbaɪəʊˈkɛmɪstri/",
+      "pos": "noun",
+      "ex": "My aunt has a degree in biochemistry.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=biochemistry&l=b1"
     },
     "b2": {
       "date": "2026-12-14",
-      "hour": 6,
+      "hour": 18,
       "level": "B2",
-      "en": "feat",
-      "ru": "особенность, функция",
-      "ipa": "/fiːt/",
+      "en": "beagle",
+      "ru": "гончая",
+      "ipa": "/ˈbiːɡəl/",
       "pos": "noun",
-      "ex": "I consider scaling Mount Blanc the greatest physical feat of my life.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=feat&l=b2"
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=beagle&l=b2"
     },
     "c1": {
       "date": "2026-12-14",
-      "hour": 6,
+      "hour": 18,
       "level": "C1",
-      "en": "salvation",
-      "ru": "спасение, избавление",
-      "ipa": "/sælˈveɪ.ʃn̩/",
+      "en": "ewe",
+      "ru": "овца, ярка",
+      "ipa": "/juː/",
       "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=salvation&l=c1"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ewe&l=c1"
     },
     "c2": {
       "date": "2026-12-14",
-      "hour": 6,
+      "hour": 18,
       "level": "C2",
-      "en": "contrive",
-      "ru": "замышлять, изобретать",
-      "ipa": "/kənˈtraɪv/",
-      "pos": "verb",
+      "en": "pervasiveness",
+      "ru": "повсеместность",
+      "ipa": "/pɚˈveɪ.sɪv.nɪs/",
+      "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=contrive&l=c2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pervasiveness&l=c2"
     }
   },
   "schedule": {
