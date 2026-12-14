@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-13",
-  "hour": 18,
+  "date": "2026-12-14",
+  "hour": 0,
   "level": "B2",
-  "en": "organizer",
-  "ru": "организатор, устроитель",
-  "ipa": "/ˈɔrɡənaɪzɚ/",
+  "en": "veteran",
+  "ru": "ветеран",
+  "ipa": "/ˈvɛ.tə.rən/",
   "pos": "noun",
-  "ex": "I'll add that meeting to my organizer.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=organizer&l=b2"
+  "ex": "We honor veterans and senior citizens with a ten percent discount.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=veteran&l=b2"
 }

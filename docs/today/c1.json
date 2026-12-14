@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-13",
-  "hour": 18,
+  "date": "2026-12-14",
+  "hour": 0,
   "level": "C1",
-  "en": "desertion",
-  "ru": "уход, оставление",
-  "ipa": "/dɪˈzɝʃən/",
+  "en": "abstraction",
+  "ru": "абстракция",
+  "ipa": "/æbˈstræk.ʃn̩/",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=desertion&l=c1"
+  "ex": "Abstraction is necessary for the classification of things into genera and species.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=abstraction&l=c1"
 }

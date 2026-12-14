@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-13",
-  "hour": 18,
+  "date": "2026-12-14",
+  "hour": 0,
   "level": "A1",
-  "en": "green",
-  "ru": "зелёный",
-  "ipa": "/ɡrin/",
-  "pos": "adjective/noun",
-  "ex": "He is wearing a green shirt.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=green&l=a1"
+  "en": "wrong",
+  "ru": "неправильный, плохой, неправильно",
+  "ipa": "/ˈrɔŋ/",
+  "pos": "adjective/adverb",
+  "ex": "Some of your answers were correct, and some were wrong.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=wrong&l=a1"
 }

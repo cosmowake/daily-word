@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-13",
-  "hour": 18,
+  "date": "2026-12-14",
+  "hour": 0,
   "level": "A2",
-  "en": "angel",
-  "ru": "ангел",
-  "ipa": "/ˈeɪ̯n.d͡ʒəl/",
+  "en": "shot",
+  "ru": "выстрел, бросок",
+  "ipa": "/ʃɑt/",
   "pos": "noun",
-  "ex": "Thanks for making me breakfast in bed, you little angel.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=angel&l=a2"
+  "ex": "The shot was wide of the mark.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=shot&l=a2"
 }

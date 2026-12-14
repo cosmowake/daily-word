@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-13",
-  "hour": 18,
+  "date": "2026-12-14",
+  "hour": 0,
   "level": "B1",
-  "en": "resort",
-  "ru": "курорт, прибегать (к)",
-  "ipa": "/rɪˈzɔrt/",
-  "pos": "noun/verb",
-  "ex": "We stayed at a small seaside resort.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=resort&l=b1"
+  "en": "neutral",
+  "ru": "нейтральный",
+  "ipa": "/ˈnuː.trəl/",
+  "pos": "adjective",
+  "ex": "Switzerland remained neutral during the war.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=neutral&l=b1"
 }
