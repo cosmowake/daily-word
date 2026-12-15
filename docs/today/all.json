@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-15",
-      "hour": 6,
+      "hour": 18,
       "level": "A1",
-      "en": "until",
-      "ru": "до, пока не",
-      "ipa": "/ʌnˈtɪl/",
-      "pos": "preposition/conjunction",
-      "ex": "If you can wait until after my meeting with her, we'll talk then.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=until&l=a1"
+      "en": "blow",
+      "ru": "дуть, веять, удар",
+      "ipa": "/bloʊ/",
+      "pos": "verb/noun",
+      "ex": "Blow the dust off that book and open it up.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=blow&l=a1"
     },
     "a2": {
       "date": "2026-12-15",
-      "hour": 6,
+      "hour": 18,
       "level": "A2",
-      "en": "negative",
-      "ru": "отрицательный",
-      "ipa": "/ˈnɛɡ.ə.tɪv/",
-      "pos": "adjective",
-      "ex": "The high exchange rate will have a negative effect on our profits.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=negative&l=a2"
+      "en": "beauty",
+      "ru": "красота, красавица",
+      "ipa": "/ˈbjuti/",
+      "pos": "noun",
+      "ex": "Brigitte Bardot was a renowned beauty.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=beauty&l=a2"
     },
     "b1": {
       "date": "2026-12-15",
-      "hour": 6,
+      "hour": 18,
       "level": "B1",
-      "en": "rewrite",
-      "ru": "переписывать",
-      "ipa": "/riˈraɪt/",
-      "pos": "verb",
-      "ex": "The editor asked me to rewrite my article for a non-technical audience.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=rewrite&l=b1"
+      "en": "historic",
+      "ru": "исторический",
+      "ipa": "/hɪˈstorɪk/",
+      "pos": "adjective",
+      "ex": "The historical works of Lord Macaulay and Edward Gibbon are in and of themselves historic.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=historic&l=b1"
     },
     "b2": {
       "date": "2026-12-15",
-      "hour": 6,
+      "hour": 18,
       "level": "B2",
-      "en": "solidity",
-      "ru": "прочность, твёрдость",
-      "ipa": "/səˈlɪdɪti/",
-      "pos": "noun",
+      "en": "mortal",
+      "ru": "смертный",
+      "ipa": "/ˈmɔr.təl/",
+      "pos": "adjective",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=solidity&l=b2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=mortal&l=b2"
     },
     "c1": {
       "date": "2026-12-15",
-      "hour": 6,
+      "hour": 18,
       "level": "C1",
-      "en": "stressfully",
-      "ru": "напряжённо, со стрессом",
-      "ipa": "",
-      "pos": "adverb",
+      "en": "glum",
+      "ru": "печальный",
+      "ipa": "/ɡlʌm/",
+      "pos": "adjective",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=stressfully&l=c1"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=glum&l=c1"
     },
     "c2": {
       "date": "2026-12-15",
-      "hour": 6,
+      "hour": 18,
       "level": "C2",
-      "en": "buccaneer",
-      "ru": "пират",
-      "ipa": "/ˌbʌkəˈnɪɚ/",
-      "pos": "verb/noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=buccaneer&l=c2"
+      "en": "mesh",
+      "ru": "сочетаться, подходить",
+      "ipa": "/mɛʃ/",
+      "pos": "verb",
+      "ex": "The music meshed well with the visuals in that film.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=mesh&l=c2"
     }
   },
   "schedule": {

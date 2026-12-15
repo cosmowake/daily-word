@@ -1,11 +1,11 @@
 {
   "date": "2026-12-15",
-  "hour": 6,
+  "hour": 18,
   "level": "C2",
-  "en": "buccaneer",
-  "ru": "пират",
-  "ipa": "/ˌbʌkəˈnɪɚ/",
-  "pos": "verb/noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=buccaneer&l=c2"
+  "en": "mesh",
+  "ru": "сочетаться, подходить",
+  "ipa": "/mɛʃ/",
+  "pos": "verb",
+  "ex": "The music meshed well with the visuals in that film.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=mesh&l=c2"
 }
