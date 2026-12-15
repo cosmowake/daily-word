@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-14",
-  "hour": 18,
+  "date": "2026-12-15",
+  "hour": 6,
   "level": "A1",
-  "en": "shake",
-  "ru": "трясти, коктейль",
-  "ipa": "/ˈʃeɪk/",
-  "pos": "noun/verb",
-  "ex": "The cat gave the mouse a shake.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=shake&l=a1"
+  "en": "until",
+  "ru": "до, пока не",
+  "ipa": "/ʌnˈtɪl/",
+  "pos": "preposition/conjunction",
+  "ex": "If you can wait until after my meeting with her, we'll talk then.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=until&l=a1"
 }

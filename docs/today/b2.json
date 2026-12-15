@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-14",
-  "hour": 18,
+  "date": "2026-12-15",
+  "hour": 6,
   "level": "B2",
-  "en": "beagle",
-  "ru": "гончая",
-  "ipa": "/ˈbiːɡəl/",
+  "en": "solidity",
+  "ru": "прочность, твёрдость",
+  "ipa": "/səˈlɪdɪti/",
   "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=beagle&l=b2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=solidity&l=b2"
 }

@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-14",
-  "hour": 18,
+  "date": "2026-12-15",
+  "hour": 6,
   "level": "A2",
-  "en": "atom",
-  "ru": "атом",
-  "ipa": "/ˈætəm/",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=atom&l=a2"
+  "en": "negative",
+  "ru": "отрицательный",
+  "ipa": "/ˈnɛɡ.ə.tɪv/",
+  "pos": "adjective",
+  "ex": "The high exchange rate will have a negative effect on our profits.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=negative&l=a2"
 }

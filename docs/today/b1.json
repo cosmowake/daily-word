@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-14",
-  "hour": 18,
+  "date": "2026-12-15",
+  "hour": 6,
   "level": "B1",
-  "en": "biochemistry",
-  "ru": "биохимия",
-  "ipa": "/ˌbaɪəʊˈkɛmɪstri/",
-  "pos": "noun",
-  "ex": "My aunt has a degree in biochemistry.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=biochemistry&l=b1"
+  "en": "rewrite",
+  "ru": "переписывать",
+  "ipa": "/riˈraɪt/",
+  "pos": "verb",
+  "ex": "The editor asked me to rewrite my article for a non-technical audience.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=rewrite&l=b1"
 }
