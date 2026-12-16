@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-16",
-  "hour": 18,
+  "date": "2026-12-17",
+  "hour": 0,
   "level": "C2",
-  "en": "intermediary",
-  "ru": "посредник",
-  "ipa": "/ˌɪn(t)ɚˈmidiˌɛri/",
+  "en": "provocation",
+  "ru": "провокация",
+  "ipa": "/ˌprɑvəˈkeɪʃən/",
   "pos": "noun",
-  "ex": "The intermediary between the manufacturer and retailer is the wholesaler",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=intermediary&l=c2"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=provocation&l=c2"
 }

@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-16",
-  "hour": 18,
+  "date": "2026-12-17",
+  "hour": 0,
   "level": "A2",
-  "en": "bra",
-  "ru": "бюстгальтер, лифчик",
-  "ipa": "/brɑː/",
+  "en": "supper",
+  "ru": "ужин",
+  "ipa": "/ˈsʌpɚ/",
   "pos": "noun",
-  "ex": "Take it easy, bra!",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=bra&l=a2"
+  "ex": "We normally have supper at 7.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=supper&l=a2"
 }
