@@ -1,11 +1,11 @@
 {
   "date": "2026-12-16",
-  "hour": 6,
+  "hour": 18,
   "level": "B2",
-  "en": "energy",
-  "ru": "энергия",
-  "ipa": "/ˈɛnɚd͡ʒi/",
+  "en": "ammonia",
+  "ru": "аммиак",
+  "ipa": "/əˈmoʊn.jə/",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=energy&l=b2"
+  "ex": "Never use ammonia to clean metal writing pens.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ammonia&l=b2"
 }

@@ -1,11 +1,11 @@
 {
   "date": "2026-12-16",
-  "hour": 6,
+  "hour": 18,
   "level": "A1",
-  "en": "eat",
-  "ru": "есть, кушать",
-  "ipa": "/it/",
-  "pos": "verb",
-  "ex": "He's eating an apple.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=eat&l=a1"
+  "en": "interesting",
+  "ru": "интересный, занятный",
+  "ipa": "/ˈɪntərəstɪŋ/",
+  "pos": "adjective",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=interesting&l=a1"
 }

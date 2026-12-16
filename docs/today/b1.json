@@ -1,11 +1,11 @@
 {
   "date": "2026-12-16",
-  "hour": 6,
+  "hour": 18,
   "level": "B1",
-  "en": "boom",
-  "ru": "бум, гул, стрела",
-  "ipa": "/bum/",
+  "en": "sadness",
+  "ru": "печаль, грусть",
+  "ipa": "/ˈsædnəs/",
   "pos": "noun",
-  "ex": "You should prepare for the coming boom in the tech industry.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=boom&l=b1"
+  "ex": "She has experienced many sadnesses in her forty years.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sadness&l=b1"
 }
