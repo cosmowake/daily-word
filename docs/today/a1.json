@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-15",
-  "hour": 18,
+  "date": "2026-12-16",
+  "hour": 6,
   "level": "A1",
-  "en": "blow",
-  "ru": "дуть, веять, удар",
-  "ipa": "/bloʊ/",
-  "pos": "verb/noun",
-  "ex": "Blow the dust off that book and open it up.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=blow&l=a1"
+  "en": "eat",
+  "ru": "есть, кушать",
+  "ipa": "/it/",
+  "pos": "verb",
+  "ex": "He's eating an apple.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=eat&l=a1"
 }

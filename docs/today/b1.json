@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-15",
-  "hour": 18,
+  "date": "2026-12-16",
+  "hour": 6,
   "level": "B1",
-  "en": "historic",
-  "ru": "исторический",
-  "ipa": "/hɪˈstorɪk/",
-  "pos": "adjective",
-  "ex": "The historical works of Lord Macaulay and Edward Gibbon are in and of themselves historic.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=historic&l=b1"
+  "en": "boom",
+  "ru": "бум, гул, стрела",
+  "ipa": "/bum/",
+  "pos": "noun",
+  "ex": "You should prepare for the coming boom in the tech industry.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=boom&l=b1"
 }

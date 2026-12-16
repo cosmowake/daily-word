@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-15",
-  "hour": 18,
+  "date": "2026-12-16",
+  "hour": 6,
   "level": "B2",
-  "en": "mortal",
-  "ru": "смертный",
-  "ipa": "/ˈmɔr.təl/",
-  "pos": "adjective",
+  "en": "energy",
+  "ru": "энергия",
+  "ipa": "/ˈɛnɚd͡ʒi/",
+  "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=mortal&l=b2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=energy&l=b2"
 }
