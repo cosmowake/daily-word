@@ -3,14 +3,12 @@
 // icon-color: deep-blue; icon-glyph: book;
 
 // «Слово дня» — виджет EN→RU. Новое слово каждые 6 часов: в 00:00, 06:00, 12:00 и 18:00.
-// Первые 3 часа видно только слово, потом открывается перевод. Раньше — по кнопке.
+// Сначала видно только слово, перевод открывается по кнопке «Показать перевод».
 // Уровень задаётся в настройках виджета, поле Parameter: a1, a2, b1, b2, c1, c2.
 // Инструкция: https://github.com/cosmowake/daily-word
 
 const BASE_URL = "https://cosmowake.github.io/daily-word/";
 const DEFAULT_LEVEL = "b1";
-// Через сколько часов после смены слова перевод открывается сам (меньше 6).
-const REVEAL_AFTER_HOURS = 3;
 const CACHE_DAYS = 7;
 // true — перевод открывается прямо в виджете (Scriptable с поддержкой кнопок, iOS 17+).
 // false — таблетка «Показать перевод» открывает карточку в Scriptable.
@@ -59,16 +57,10 @@ function slotKey(now) {
   return `${start.getFullYear()}-${start.getMonth() + 1}-${start.getDate()}-${start.getHours()}`;
 }
 
-function isRevealTime(now) {
-  return now.getHours() % SLOT_HOURS >= REVEAL_AFTER_HOURS;
-}
-
-// Ближайшее из: открытие перевода, следующее слово + 1 минута.
+// Следующее слово + 1 минута.
 function nextRefresh(now) {
   const start = slotStart(now);
-  const at = (hours, minutes) =>
-    new Date(start.getFullYear(), start.getMonth(), start.getDate(), start.getHours() + hours, minutes);
-  return isRevealTime(now) ? at(SLOT_HOURS, 1) : at(REVEAL_AFTER_HOURS, 0);
+  return new Date(start.getFullYear(), start.getMonth(), start.getDate(), start.getHours() + SLOT_HOURS, 1);
 }
 
 function escapeHtml(text) {
@@ -316,7 +308,7 @@ async function main() {
   const revealFile = `daily-word-reveal-${level}.json`;
   if (args.widgetAction && args.widgetAction.id === "reveal") writeJson(revealFile, { slot: slotKey(now) });
   const opened = readJson(revealFile);
-  const revealed = isRevealTime(now) || Boolean(opened && opened.slot === slotKey(now));
+  const revealed = Boolean(opened && opened.slot === slotKey(now));
 
   const widget = word ? buildWidget(word, level, family, revealed, now) : buildOffline(level, family, now);
   if (config.runsInWidget) Script.setWidget(widget);

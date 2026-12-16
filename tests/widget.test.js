@@ -84,17 +84,20 @@ test("формула совпадает с Python на контрольных д
   }
 });
 
-test("медиум, первые 3 часа: слово без перевода, кнопка в виджете", async () => {
+test("медиум: слово без перевода, кнопка в виджете, обновление при смене слова", async () => {
   const { widget } = await run();
   assert.deepEqual(texts(widget), ["B2 · adjective", "12 дек", "reluctant", "/rɪˈlʌktənt/", "Показать перевод"]);
   assert.equal(widget.backgroundColor.hex, "#26215C");
   assert.match(widget.url, /^scriptable:\/\/\/run\/%D0.*\?action=card&level=b2$/);
-  assert.equal(widget.refreshAfterDate.getHours(), 9);
+  assert.equal(widget.refreshAfterDate.getHours(), 12);
+  assert.equal(widget.refreshAfterDate.getMinutes(), 1);
 });
 
 test("нажатие кнопки открывает перевод до следующего слова", async () => {
   const first = await run({ action: { id: "reveal" } });
   assert.ok(texts(first.widget).includes("неохотный"));
+  assert.ok(texts(first.widget).includes("She was reluctant to go."));
+  assert.ok(!texts(first.widget).includes("Показать перевод"));
   const second = await run({ files: first.files });
   assert.ok(texts(second.widget).includes("неохотный"));
   const other = await run({ files: first.files, parameter: "a1" });
@@ -109,38 +112,35 @@ test("старый Scriptable без кнопок: таблетка со ссы�
   assert.match(pill.url, /action=card&level=b2$/);
 });
 
-test("медиум, последние 3 часа: перевод и пример, обновление при смене слова", async () => {
-  const { widget } = await run({ hour: 21 });
-  assert.ok(texts(widget).includes("неохотный"));
-  assert.ok(texts(widget).includes("She was reluctant to go."));
-  assert.ok(!texts(widget).includes("Показать перевод"));
-  assert.equal(widget.refreshAfterDate.getDate(), 13);
-  assert.equal(widget.refreshAfterDate.getMinutes(), 1);
-});
-
-test("перевод открыт только во второй половине каждого отрезка", async () => {
-  const open = [];
+test("без нажатия перевод не открывается сам ни в какой час", async () => {
   for (let hour = 0; hour < 24; hour++) {
+    for (const family of ["small", "medium", "accessoryRectangular", "accessoryInline"]) {
+      const { widget } = await run({ hour, family });
+      assert.ok(!texts(widget).join().includes("неохотный"), `${family} ${hour}`);
+    }
     const { widget } = await run({ hour });
-    if (texts(widget).includes("неохотный")) open.push(hour);
     assert.ok(widget.refreshAfterDate.getTime() > new Date(2026, 11, 12, hour).getTime());
   }
-  assert.deepEqual(open, [3, 4, 5, 9, 10, 11, 15, 16, 17, 21, 22, 23]);
+  assert.equal((await run({ hour: 21 })).widget.refreshAfterDate.getDate(), 13);
 });
 
 test("маленький виджет и экран блокировки", async () => {
   assert.deepEqual(texts((await run({ family: "small" })).widget), ["B2", "reluctant", "/rɪˈlʌktənt/"]);
-  assert.deepEqual(texts((await run({ family: "small", hour: 22 })).widget), ["B2", "reluctant", "/rɪˈlʌktənt/", "неохотный"]);
   assert.deepEqual(texts((await run({ family: "accessoryRectangular" })).widget), ["reluctant", "B2 · /rɪˈlʌktənt/"]);
-  assert.deepEqual(texts((await run({ family: "accessoryRectangular", hour: 22 })).widget), ["reluctant", "неохотный"]);
   assert.deepEqual(texts((await run({ family: "accessoryInline" })).widget), ["reluctant · B2"]);
-  assert.deepEqual(texts((await run({ family: "accessoryInline", hour: 22 })).widget), ["reluctant — неохотный"]);
+  // После нажатия на среднем виджете перевод виден и в остальных размерах того же уровня.
+  const { files } = await run({ action: { id: "reveal" } });
+  assert.deepEqual(texts((await run({ files, family: "small" })).widget), ["B2", "reluctant", "/rɪˈlʌktənt/", "неохотный"]);
+  assert.deepEqual(texts((await run({ files, family: "accessoryRectangular" })).widget), ["reluctant", "неохотный"]);
+  assert.deepEqual(texts((await run({ files, family: "accessoryInline" })).widget), ["reluctant — неохотный"]);
 });
 
 test("слово без транскрипции и примера не ломает виджет", async () => {
   const words = [{ en: "word", level: "B2", pos: "noun", ru: "слово" }];
   for (const family of ["small", "medium", "accessoryRectangular", "accessoryInline"]) {
-    for (const hour of [7, 21]) assert.ok(!texts((await run({ words, family, hour })).widget).join().includes("undefined"));
+    for (const action of [null, { id: "reveal" }]) {
+      assert.ok(!texts((await run({ words, family, action })).widget).join().includes("undefined"));
+    }
   }
 });
 

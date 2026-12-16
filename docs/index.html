@@ -67,7 +67,6 @@
     c2: { bg: "#4A1B0C", text: "#FAECE7", dim: "#F0997B", pill: "#712B13" },
   };
   const SLOT_HOURS = 6; // как в scripts/wordofday.py
-  const REVEAL_AFTER_HOURS = 3; // через сколько часов после смены слова перевод открывается сам
   const $ = (id) => document.getElementById(id);
   const opened = new Set(); // слова, у которых перевод открыли вручную
   let level = "b1";
@@ -109,7 +108,7 @@
     if (!data) return;
     const word = currentWord();
     if (!word) return showError("Для этого уровня пока нет слова.");
-    const revealed = new Date().getHours() % SLOT_HOURS >= REVEAL_AFTER_HOURS || opened.has(word.en);
+    const revealed = opened.has(word.en);
     setText("badge", word.pos ? `${word.level} · ${word.pos}` : word.level);
     setText("date", new Date(word.date + "T12:00").toLocaleDateString("ru-RU", { day: "numeric", month: "long" }));
     setText("en", word.en);
@@ -146,7 +145,7 @@
     speechSynthesis.cancel();
     speechSynthesis.speak(phrase);
   });
-  // Вкладку могли оставить открытой: обновляем слово и перевод по часам, данные — при возвращении.
+  // Вкладку могли оставить открытой: обновляем слово по часам, данные — при возвращении.
   document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
   setInterval(render, 60000);
 
