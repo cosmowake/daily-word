@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
-  "hour": 12,
+  "hour": 18,
   "level": "C2",
-  "en": "conjecture",
-  "ru": "гадать, предполагать, предположение",
-  "ipa": "/kənˈd͡ʒɛkt͡ʃɚ/",
-  "pos": "verb/noun",
-  "ex": "I do not know if it is true; I am simply conjecturing here.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=conjecture&l=c2"
+  "en": "homestead",
+  "ru": "усадьба",
+  "ipa": "/ˈhoʊmˌstɛd/",
+  "pos": "noun",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=homestead&l=c2"
 }

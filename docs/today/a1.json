@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
-  "hour": 12,
+  "hour": 18,
   "level": "A1",
-  "en": "cousin",
-  "ru": "двоюродный брат, кузен",
-  "ipa": "/ˈkʌz(ə)n/",
+  "en": "station",
+  "ru": "остановка, станция",
+  "ipa": "/ˈsteɪʃən/",
   "pos": "noun",
-  "ex": "Although we were cousins, we grew up like sisters.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=cousin&l=a1"
+  "ex": "The next station is Esperanza.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=station&l=a1"
 }
