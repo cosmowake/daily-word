@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
-  "hour": 0,
+  "hour": 12,
   "level": "C1",
-  "en": "detrimentally",
-  "ru": "пагубно, во вред",
-  "ipa": "",
-  "pos": "adverb",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=detrimentally&l=c1"
+  "en": "sarcastic",
+  "ru": "саркастический",
+  "ipa": "/sɑrˈkæs.tɪk/",
+  "pos": "adjective",
+  "ex": "a sarcastic quip",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sarcastic&l=c1"
 }

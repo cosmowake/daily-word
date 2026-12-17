@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
-  "hour": 0,
+  "hour": 12,
   "level": "B1",
-  "en": "obvious",
-  "ru": "очевидный",
-  "ipa": "/ˈɑb.vi.əs/",
-  "pos": "adjective",
+  "en": "dolphin",
+  "ru": "дельфин",
+  "ipa": "/ˈdɑlf.ɪn/",
+  "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=obvious&l=b1"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=dolphin&l=b1"
 }

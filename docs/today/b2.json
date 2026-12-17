@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
-  "hour": 0,
+  "hour": 12,
   "level": "B2",
-  "en": "hesitation",
-  "ru": "нерешительность",
-  "ipa": "/ˌhɛzɪˈteɪʃən/",
-  "pos": "noun",
-  "ex": "She carried out the order without hesitation.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hesitation&l=b2"
+  "en": "clog",
+  "ru": "забивать, засорять",
+  "ipa": "/klɑɡ/",
+  "pos": "verb",
+  "ex": "Hair is clogging the drainpipe.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=clog&l=b2"
 }
