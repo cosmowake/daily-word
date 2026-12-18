@@ -1,11 +1,11 @@
 {
   "date": "2026-12-18",
-  "hour": 0,
+  "hour": 12,
   "level": "A2",
-  "en": "thirsty",
-  "ru": "испытывающий жажду",
-  "ipa": "/ˈθɝs.ti/",
-  "pos": "adjective",
-  "ex": "After all that work in the hot sun, I am really thirsty.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=thirsty&l=a2"
+  "en": "greatly",
+  "ru": "сильно, существенно",
+  "ipa": "/ˈɡreɪ̯t.li/",
+  "pos": "adverb",
+  "ex": "Expenses greatly exceeded revenues this year, much to nobody's surprise.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=greatly&l=a2"
 }

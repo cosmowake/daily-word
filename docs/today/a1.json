@@ -1,11 +1,11 @@
 {
   "date": "2026-12-18",
-  "hour": 0,
+  "hour": 12,
   "level": "A1",
-  "en": "haircut",
-  "ru": "стрижка",
-  "ipa": "/ˈhɛə(r)kʌt/",
+  "en": "neck",
+  "ru": "шея",
+  "ipa": "/ˈnɛk/",
   "pos": "noun",
-  "ex": "to take a haircut",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=haircut&l=a1"
+  "ex": "Giraffes have long necks.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=neck&l=a1"
 }

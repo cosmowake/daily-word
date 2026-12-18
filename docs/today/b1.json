@@ -1,11 +1,11 @@
 {
   "date": "2026-12-18",
-  "hour": 0,
+  "hour": 12,
   "level": "B1",
-  "en": "unless",
-  "ru": "если не, разве что",
-  "ipa": "/ɪnˈlɛs/",
-  "pos": "conjunction",
-  "ex": "I’m leaving unless I get a pay rise.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unless&l=b1"
+  "en": "oral",
+  "ru": "устный, ротовой",
+  "ipa": "/ˈorəl/",
+  "pos": "noun/adjective",
+  "ex": "We've got our Spanish oral tomorrow.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=oral&l=b1"
 }

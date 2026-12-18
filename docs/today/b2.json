@@ -1,11 +1,11 @@
 {
   "date": "2026-12-18",
-  "hour": 0,
+  "hour": 12,
   "level": "B2",
-  "en": "theme",
-  "ru": "тема",
-  "ipa": "/θiːm/",
+  "en": "paratrooper",
+  "ru": "десантник, парашютист-десантник",
+  "ipa": "/ˈpærətrupər/",
   "pos": "noun",
-  "ex": "variations on the theme of entrepreneurial resourcefulness",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=theme&l=b2"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=paratrooper&l=b2"
 }
