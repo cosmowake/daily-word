@@ -1,11 +1,11 @@
 {
   "date": "2026-12-18",
-  "hour": 12,
+  "hour": 18,
   "level": "C2",
-  "en": "blubber",
-  "ru": "подкожный жир",
-  "ipa": "/ˈblʌbər/",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=blubber&l=c2"
+  "en": "euphoric",
+  "ru": "эйфорический",
+  "ipa": "/juˈfɔrɪk/",
+  "pos": "adjective",
+  "ex": "In this moment, I am euphoric.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=euphoric&l=c2"
 }

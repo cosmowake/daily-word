@@ -1,11 +1,11 @@
 {
   "date": "2026-12-18",
-  "hour": 12,
+  "hour": 18,
   "level": "B1",
-  "en": "oral",
-  "ru": "устный, ротовой",
-  "ipa": "/ˈorəl/",
-  "pos": "noun/adjective",
-  "ex": "We've got our Spanish oral tomorrow.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=oral&l=b1"
+  "en": "immediately",
+  "ru": "немедленно, тотчас",
+  "ipa": "/ɪˈmi.di.ɪt.li/",
+  "pos": "adverb",
+  "ex": "I hope we can begin immediately.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=immediately&l=b1"
 }
