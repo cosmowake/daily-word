@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-17",
-  "hour": 18,
+  "date": "2026-12-18",
+  "hour": 0,
   "level": "B2",
-  "en": "lousy",
-  "ru": "вшивый",
-  "ipa": "/ˈlaʊ.zi/",
-  "pos": "adjective",
-  "ex": "I worked here all summer and all I got was this lousy T-shirt.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lousy&l=b2"
+  "en": "theme",
+  "ru": "тема",
+  "ipa": "/θiːm/",
+  "pos": "noun",
+  "ex": "variations on the theme of entrepreneurial resourcefulness",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=theme&l=b2"
 }

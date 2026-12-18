@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-17",
-  "hour": 18,
+  "date": "2026-12-18",
+  "hour": 0,
   "level": "B1",
-  "en": "brick",
-  "ru": "кирпич",
-  "ipa": "/ˈbrɪk/",
-  "pos": "noun",
-  "ex": "This wall is made of bricks.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=brick&l=b1"
+  "en": "unless",
+  "ru": "если не, разве что",
+  "ipa": "/ɪnˈlɛs/",
+  "pos": "conjunction",
+  "ex": "I’m leaving unless I get a pay rise.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unless&l=b1"
 }
