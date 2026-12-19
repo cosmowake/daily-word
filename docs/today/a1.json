@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-18",
-  "hour": 18,
+  "date": "2026-12-19",
+  "hour": 0,
   "level": "A1",
-  "en": "change",
-  "ru": "изменение, сдача, изменяться",
-  "ipa": "/ˈt͡ʃeɪnd͡ʒ/",
-  "pos": "noun/verb",
-  "ex": "The product is undergoing a change in order to improve it.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=change&l=a1"
+  "en": "show",
+  "ru": "показывать, представление",
+  "ipa": "/ʃoʊ/",
+  "pos": "verb/noun",
+  "ex": "The king showed great wisdom in his decisions.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=show&l=a1"
 }

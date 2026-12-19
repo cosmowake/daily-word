@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-18",
-  "hour": 18,
+  "date": "2026-12-19",
+  "hour": 0,
   "level": "B1",
-  "en": "immediately",
-  "ru": "немедленно, тотчас",
-  "ipa": "/ɪˈmi.di.ɪt.li/",
-  "pos": "adverb",
-  "ex": "I hope we can begin immediately.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=immediately&l=b1"
+  "en": "earache",
+  "ru": "ушная боль, оталгия",
+  "ipa": "/ˈireɪk/",
+  "pos": "noun",
+  "ex": "The child has an earache and can't sleep.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=earache&l=b1"
 }

@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-18",
-  "hour": 18,
+  "date": "2026-12-19",
+  "hour": 0,
   "level": "A2",
-  "en": "cleaner",
-  "ru": "уборщик",
-  "ipa": "/ˈkli.nɚ/",
-  "pos": "noun",
-  "ex": "I'll have to take this shirt to the cleaners.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=cleaner&l=a2"
+  "en": "trust",
+  "ru": "доверять, доверие",
+  "ipa": "/trʌst/",
+  "pos": "verb/noun",
+  "ex": "We cannot trust anyone who deceives us.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=trust&l=a2"
 }

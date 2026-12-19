@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-18",
-  "hour": 18,
+  "date": "2026-12-19",
+  "hour": 0,
   "level": "C2",
-  "en": "euphoric",
-  "ru": "эйфорический",
-  "ipa": "/juˈfɔrɪk/",
-  "pos": "adjective",
-  "ex": "In this moment, I am euphoric.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=euphoric&l=c2"
+  "en": "mediate",
+  "ru": "посредничать, улаживать",
+  "ipa": "/ˈmidieɪt/",
+  "pos": "verb",
+  "ex": "Negotiators managed to mediate a ceasefire.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=mediate&l=c2"
 }
