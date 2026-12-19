@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
-  "hour": 12,
+  "hour": 18,
   "level": "B2",
-  "en": "breakdown",
-  "ru": "авария, анализ",
-  "ipa": "/ˈbreɪkˌdaʊn/",
+  "en": "inventor",
+  "ru": "изобретатель, затейник",
+  "ipa": "/ɪnˈvɛntɚ/",
   "pos": "noun",
-  "ex": "Whenever he was behind the wheel, he would panic at the first sign of a breakdown.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=breakdown&l=b2"
+  "ex": "Thomas Edison was the inventor of the phonograph.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=inventor&l=b2"
 }

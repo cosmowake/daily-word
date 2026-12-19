@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
-  "hour": 12,
+  "hour": 18,
   "level": "A1",
-  "en": "wait",
-  "ru": "ждать, ожидать, ожидание",
-  "ipa": "/weɪt/",
-  "pos": "verb/noun",
-  "ex": "Wait here until your car arrives.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=wait&l=a1"
+  "en": "love",
+  "ru": "любовь, любить",
+  "ipa": "/lʌv/",
+  "pos": "noun/verb",
+  "ex": "A mother’s love is not easily shaken.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=love&l=a1"
 }

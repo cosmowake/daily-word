@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
-  "hour": 12,
+  "hour": 18,
   "level": "A2",
-  "en": "horror",
-  "ru": "ужас",
-  "ipa": "/ˈhorɚ/",
-  "pos": "noun",
-  "ex": "I saw many horrors during the war.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=horror&l=a2"
+  "en": "condition",
+  "ru": "условие, состояние",
+  "ipa": "/kənˈdɪʃ(ə)n/",
+  "pos": "noun/verb",
+  "ex": "National reports on the condition of public education are dismal.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=condition&l=a2"
 }

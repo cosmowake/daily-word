@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
-  "hour": 12,
+  "hour": 18,
   "level": "C2",
-  "en": "allot",
-  "ru": "выделять, распределять",
-  "ipa": "/əˈlɑt/",
-  "pos": "verb",
-  "ex": "Each candidate was allotted five minutes to make a presentation in front of the judges.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=allot&l=c2"
+  "en": "diffuse",
+  "ru": "рассеивать",
+  "ipa": "/dɪˈfjus/",
+  "pos": "adjective/verb",
+  "ex": "Such a diffuse effort is unlikely to produce good results.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=diffuse&l=c2"
 }

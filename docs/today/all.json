@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-19",
-      "hour": 12,
+      "hour": 18,
       "level": "A1",
-      "en": "wait",
-      "ru": "ждать, ожидать, ожидание",
-      "ipa": "/weɪt/",
-      "pos": "verb/noun",
-      "ex": "Wait here until your car arrives.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=wait&l=a1"
+      "en": "love",
+      "ru": "любовь, любить",
+      "ipa": "/lʌv/",
+      "pos": "noun/verb",
+      "ex": "A mother’s love is not easily shaken.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=love&l=a1"
     },
     "a2": {
       "date": "2026-12-19",
-      "hour": 12,
+      "hour": 18,
       "level": "A2",
-      "en": "horror",
-      "ru": "ужас",
-      "ipa": "/ˈhorɚ/",
-      "pos": "noun",
-      "ex": "I saw many horrors during the war.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=horror&l=a2"
+      "en": "condition",
+      "ru": "условие, состояние",
+      "ipa": "/kənˈdɪʃ(ə)n/",
+      "pos": "noun/verb",
+      "ex": "National reports on the condition of public education are dismal.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=condition&l=a2"
     },
     "b1": {
       "date": "2026-12-19",
-      "hour": 12,
+      "hour": 18,
       "level": "B1",
-      "en": "vacancy",
-      "ru": "вакансия",
-      "ipa": "/ˈveɪkənsi/",
-      "pos": "noun",
+      "en": "selfish",
+      "ru": "эгоистичный",
+      "ipa": "/ˈsɛl.fɪʃ/",
+      "pos": "adjective",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=vacancy&l=b1"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=selfish&l=b1"
     },
     "b2": {
       "date": "2026-12-19",
-      "hour": 12,
+      "hour": 18,
       "level": "B2",
-      "en": "breakdown",
-      "ru": "авария, анализ",
-      "ipa": "/ˈbreɪkˌdaʊn/",
+      "en": "inventor",
+      "ru": "изобретатель, затейник",
+      "ipa": "/ɪnˈvɛntɚ/",
       "pos": "noun",
-      "ex": "Whenever he was behind the wheel, he would panic at the first sign of a breakdown.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=breakdown&l=b2"
+      "ex": "Thomas Edison was the inventor of the phonograph.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=inventor&l=b2"
     },
     "c1": {
       "date": "2026-12-19",
-      "hour": 12,
+      "hour": 18,
       "level": "C1",
-      "en": "unenviably",
-      "ru": "незавидно",
-      "ipa": "",
-      "pos": "adverb",
+      "en": "realist",
+      "ru": "реалист",
+      "ipa": "/ˈrɪəlɪst/",
+      "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unenviably&l=c1"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=realist&l=c1"
     },
     "c2": {
       "date": "2026-12-19",
-      "hour": 12,
+      "hour": 18,
       "level": "C2",
-      "en": "allot",
-      "ru": "выделять, распределять",
-      "ipa": "/əˈlɑt/",
-      "pos": "verb",
-      "ex": "Each candidate was allotted five minutes to make a presentation in front of the judges.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=allot&l=c2"
+      "en": "diffuse",
+      "ru": "рассеивать",
+      "ipa": "/dɪˈfjus/",
+      "pos": "adjective/verb",
+      "ex": "Such a diffuse effort is unlikely to produce good results.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=diffuse&l=c2"
     }
   },
   "schedule": {
