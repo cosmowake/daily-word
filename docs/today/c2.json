@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
-  "hour": 0,
+  "hour": 6,
   "level": "C2",
-  "en": "mediate",
-  "ru": "посредничать, улаживать",
-  "ipa": "/ˈmidieɪt/",
-  "pos": "verb",
-  "ex": "Negotiators managed to mediate a ceasefire.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=mediate&l=c2"
+  "en": "rhetorical",
+  "ru": "риторический",
+  "ipa": "/rɪˈtɔrɪkəl/",
+  "pos": "adjective",
+  "ex": "'\"Are you an idiot? Actually, don't answer that, it was rhetorical.\"",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=rhetorical&l=c2"
 }

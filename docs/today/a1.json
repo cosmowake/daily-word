@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
-  "hour": 0,
+  "hour": 6,
   "level": "A1",
-  "en": "show",
-  "ru": "показывать, представление",
-  "ipa": "/ʃoʊ/",
-  "pos": "verb/noun",
-  "ex": "The king showed great wisdom in his decisions.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=show&l=a1"
+  "en": "foreign",
+  "ru": "иностранный",
+  "ipa": "/ˈfɔrɪn/",
+  "pos": "adjective",
+  "ex": "He liked visiting foreign cities.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=foreign&l=a1"
 }

@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
-  "hour": 0,
+  "hour": 6,
   "level": "A2",
-  "en": "trust",
-  "ru": "доверять, доверие",
-  "ipa": "/trʌst/",
-  "pos": "verb/noun",
-  "ex": "We cannot trust anyone who deceives us.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=trust&l=a2"
+  "en": "purpose",
+  "ru": "цель, намерение",
+  "ipa": "/ˈpɝ.pəs/",
+  "pos": "noun",
+  "ex": "What is the purpose of your visit?",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=purpose&l=a2"
 }

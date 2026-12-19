@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-19",
-      "hour": 0,
+      "hour": 6,
       "level": "A1",
-      "en": "show",
-      "ru": "показывать, представление",
-      "ipa": "/ʃoʊ/",
-      "pos": "verb/noun",
-      "ex": "The king showed great wisdom in his decisions.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=show&l=a1"
+      "en": "foreign",
+      "ru": "иностранный",
+      "ipa": "/ˈfɔrɪn/",
+      "pos": "adjective",
+      "ex": "He liked visiting foreign cities.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=foreign&l=a1"
     },
     "a2": {
       "date": "2026-12-19",
-      "hour": 0,
+      "hour": 6,
       "level": "A2",
-      "en": "trust",
-      "ru": "доверять, доверие",
-      "ipa": "/trʌst/",
-      "pos": "verb/noun",
-      "ex": "We cannot trust anyone who deceives us.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=trust&l=a2"
+      "en": "purpose",
+      "ru": "цель, намерение",
+      "ipa": "/ˈpɝ.pəs/",
+      "pos": "noun",
+      "ex": "What is the purpose of your visit?",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=purpose&l=a2"
     },
     "b1": {
       "date": "2026-12-19",
-      "hour": 0,
+      "hour": 6,
       "level": "B1",
-      "en": "earache",
-      "ru": "ушная боль, оталгия",
-      "ipa": "/ˈireɪk/",
+      "en": "burglar",
+      "ru": "взломщик, домушник",
+      "ipa": "/ˈbɝɡlɚ/",
       "pos": "noun",
-      "ex": "The child has an earache and can't sleep.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=earache&l=b1"
+      "ex": "The burglar made off with a large diamond from the museum.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=burglar&l=b1"
     },
     "b2": {
       "date": "2026-12-19",
-      "hour": 0,
+      "hour": 6,
       "level": "B2",
-      "en": "functional",
-      "ru": "функционирующий",
-      "ipa": "/ˈfʌŋkt͡ʃənəl/",
-      "pos": "adjective",
-      "ex": "That sculpture is not merely artistic, but also functional: it can be used as a hatrack.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=functional&l=b2"
+      "en": "relativity",
+      "ru": "относительность",
+      "ipa": "/rɛl.əˈtɪv.ɪ.ti/",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=relativity&l=b2"
     },
     "c1": {
       "date": "2026-12-19",
-      "hour": 0,
+      "hour": 6,
       "level": "C1",
-      "en": "graft",
-      "ru": "прививать, привой",
-      "ipa": "/ɡræft/",
-      "pos": "verb/noun",
+      "en": "confinement",
+      "ru": "заключение, заточение",
+      "ipa": "/kənˈfaɪnmənt/",
+      "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=graft&l=c1"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=confinement&l=c1"
     },
     "c2": {
       "date": "2026-12-19",
-      "hour": 0,
+      "hour": 6,
       "level": "C2",
-      "en": "mediate",
-      "ru": "посредничать, улаживать",
-      "ipa": "/ˈmidieɪt/",
-      "pos": "verb",
-      "ex": "Negotiators managed to mediate a ceasefire.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=mediate&l=c2"
+      "en": "rhetorical",
+      "ru": "риторический",
+      "ipa": "/rɪˈtɔrɪkəl/",
+      "pos": "adjective",
+      "ex": "'\"Are you an idiot? Actually, don't answer that, it was rhetorical.\"",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=rhetorical&l=c2"
     }
   },
   "schedule": {
