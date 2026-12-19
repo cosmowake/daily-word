@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
-  "hour": 6,
+  "hour": 12,
   "level": "A2",
-  "en": "purpose",
-  "ru": "цель, намерение",
-  "ipa": "/ˈpɝ.pəs/",
+  "en": "horror",
+  "ru": "ужас",
+  "ipa": "/ˈhorɚ/",
   "pos": "noun",
-  "ex": "What is the purpose of your visit?",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=purpose&l=a2"
+  "ex": "I saw many horrors during the war.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=horror&l=a2"
 }

@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-19",
-      "hour": 6,
+      "hour": 12,
       "level": "A1",
-      "en": "foreign",
-      "ru": "иностранный",
-      "ipa": "/ˈfɔrɪn/",
-      "pos": "adjective",
-      "ex": "He liked visiting foreign cities.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=foreign&l=a1"
+      "en": "wait",
+      "ru": "ждать, ожидать, ожидание",
+      "ipa": "/weɪt/",
+      "pos": "verb/noun",
+      "ex": "Wait here until your car arrives.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=wait&l=a1"
     },
     "a2": {
       "date": "2026-12-19",
-      "hour": 6,
+      "hour": 12,
       "level": "A2",
-      "en": "purpose",
-      "ru": "цель, намерение",
-      "ipa": "/ˈpɝ.pəs/",
+      "en": "horror",
+      "ru": "ужас",
+      "ipa": "/ˈhorɚ/",
       "pos": "noun",
-      "ex": "What is the purpose of your visit?",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=purpose&l=a2"
+      "ex": "I saw many horrors during the war.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=horror&l=a2"
     },
     "b1": {
       "date": "2026-12-19",
-      "hour": 6,
+      "hour": 12,
       "level": "B1",
-      "en": "burglar",
-      "ru": "взломщик, домушник",
-      "ipa": "/ˈbɝɡlɚ/",
+      "en": "vacancy",
+      "ru": "вакансия",
+      "ipa": "/ˈveɪkənsi/",
       "pos": "noun",
-      "ex": "The burglar made off with a large diamond from the museum.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=burglar&l=b1"
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=vacancy&l=b1"
     },
     "b2": {
       "date": "2026-12-19",
-      "hour": 6,
+      "hour": 12,
       "level": "B2",
-      "en": "relativity",
-      "ru": "относительность",
-      "ipa": "/rɛl.əˈtɪv.ɪ.ti/",
+      "en": "breakdown",
+      "ru": "авария, анализ",
+      "ipa": "/ˈbreɪkˌdaʊn/",
       "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=relativity&l=b2"
+      "ex": "Whenever he was behind the wheel, he would panic at the first sign of a breakdown.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=breakdown&l=b2"
     },
     "c1": {
       "date": "2026-12-19",
-      "hour": 6,
+      "hour": 12,
       "level": "C1",
-      "en": "confinement",
-      "ru": "заключение, заточение",
-      "ipa": "/kənˈfaɪnmənt/",
-      "pos": "noun",
+      "en": "unenviably",
+      "ru": "незавидно",
+      "ipa": "",
+      "pos": "adverb",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=confinement&l=c1"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unenviably&l=c1"
     },
     "c2": {
       "date": "2026-12-19",
-      "hour": 6,
+      "hour": 12,
       "level": "C2",
-      "en": "rhetorical",
-      "ru": "риторический",
-      "ipa": "/rɪˈtɔrɪkəl/",
-      "pos": "adjective",
-      "ex": "'\"Are you an idiot? Actually, don't answer that, it was rhetorical.\"",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=rhetorical&l=c2"
+      "en": "allot",
+      "ru": "выделять, распределять",
+      "ipa": "/əˈlɑt/",
+      "pos": "verb",
+      "ex": "Each candidate was allotted five minutes to make a presentation in front of the judges.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=allot&l=c2"
     }
   },
   "schedule": {

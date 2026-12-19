@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
-  "hour": 6,
+  "hour": 12,
   "level": "A1",
-  "en": "foreign",
-  "ru": "иностранный",
-  "ipa": "/ˈfɔrɪn/",
-  "pos": "adjective",
-  "ex": "He liked visiting foreign cities.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=foreign&l=a1"
+  "en": "wait",
+  "ru": "ждать, ожидать, ожидание",
+  "ipa": "/weɪt/",
+  "pos": "verb/noun",
+  "ex": "Wait here until your car arrives.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=wait&l=a1"
 }

@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
-  "hour": 6,
+  "hour": 12,
   "level": "B1",
-  "en": "burglar",
-  "ru": "взломщик, домушник",
-  "ipa": "/ˈbɝɡlɚ/",
+  "en": "vacancy",
+  "ru": "вакансия",
+  "ipa": "/ˈveɪkənsi/",
   "pos": "noun",
-  "ex": "The burglar made off with a large diamond from the museum.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=burglar&l=b1"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=vacancy&l=b1"
 }

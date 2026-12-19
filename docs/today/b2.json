@@ -1,11 +1,11 @@
 {
   "date": "2026-12-19",
-  "hour": 6,
+  "hour": 12,
   "level": "B2",
-  "en": "relativity",
-  "ru": "относительность",
-  "ipa": "/rɛl.əˈtɪv.ɪ.ti/",
+  "en": "breakdown",
+  "ru": "авария, анализ",
+  "ipa": "/ˈbreɪkˌdaʊn/",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=relativity&l=b2"
+  "ex": "Whenever he was behind the wheel, he would panic at the first sign of a breakdown.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=breakdown&l=b2"
 }
