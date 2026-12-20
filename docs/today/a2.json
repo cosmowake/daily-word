@@ -1,11 +1,11 @@
 {
   "date": "2026-12-20",
-  "hour": 0,
+  "hour": 12,
   "level": "A2",
-  "en": "view",
-  "ru": "вид, взгляд, просматривать",
-  "ipa": "/vjuː/",
-  "pos": "noun/verb",
-  "ex": "He changed seats to get a complete view of the stage.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=view&l=a2"
+  "en": "instrument",
+  "ru": "инструмент, прибор",
+  "ipa": "/ˈɪnstrəmənt/",
+  "pos": "noun",
+  "ex": "The violinist was a master of her instrument.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=instrument&l=a2"
 }

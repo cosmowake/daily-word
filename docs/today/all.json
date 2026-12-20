@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-20",
-      "hour": 0,
+      "hour": 12,
       "level": "A1",
-      "en": "bottle",
-      "ru": "бутылка, фляжка, бутилировать",
-      "ipa": "/ˈbɑtəl/",
-      "pos": "noun/verb",
-      "ex": "Beer is often sold in bottles.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=bottle&l=a1"
+      "en": "everyday",
+      "ru": "повседневный, обычный",
+      "ipa": "/ˈɛv(ə)riˌdeɪ/",
+      "pos": "adjective",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=everyday&l=a1"
     },
     "a2": {
       "date": "2026-12-20",
-      "hour": 0,
+      "hour": 12,
       "level": "A2",
-      "en": "view",
-      "ru": "вид, взгляд, просматривать",
-      "ipa": "/vjuː/",
-      "pos": "noun/verb",
-      "ex": "He changed seats to get a complete view of the stage.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=view&l=a2"
+      "en": "instrument",
+      "ru": "инструмент, прибор",
+      "ipa": "/ˈɪnstrəmənt/",
+      "pos": "noun",
+      "ex": "The violinist was a master of her instrument.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=instrument&l=a2"
     },
     "b1": {
       "date": "2026-12-20",
-      "hour": 0,
+      "hour": 12,
       "level": "B1",
-      "en": "overcome",
-      "ru": "преодолевать",
-      "ipa": "/ˌoʊ.vərˈkʌm/",
-      "pos": "verb",
-      "ex": "I was overcome with anger.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=overcome&l=b1"
+      "en": "election",
+      "ru": "выборы",
+      "ipa": "/ɪˈlɛkʃ(ə)n/",
+      "pos": "noun",
+      "ex": "The parliamentary election(s) will be held in March.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=election&l=b1"
     },
     "b2": {
       "date": "2026-12-20",
-      "hour": 0,
+      "hour": 12,
       "level": "B2",
-      "en": "stimulant",
-      "ru": "стимулятор",
-      "ipa": "/ˈstɪmjʊlənt/",
+      "en": "nought",
+      "ru": "ноль, ничто",
+      "ipa": "/nɔt/",
       "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=stimulant&l=b2"
+      "ex": "0.335 cm is nought/zero point three three five of a centimeter.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=nought&l=b2"
     },
     "c1": {
       "date": "2026-12-20",
-      "hour": 0,
+      "hour": 12,
       "level": "C1",
-      "en": "insecure",
-      "ru": "небезопасный, неуверенный",
-      "ipa": "/ɪnsəˈkjʊr/",
+      "en": "adjustable",
+      "ru": "регулируемый",
+      "ipa": "/əˈd͡ʒʌstəbəl/",
       "pos": "adjective",
-      "ex": "He's a nice guy and all, but seems to be rather insecure around other people.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=insecure&l=c1"
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=adjustable&l=c1"
     },
     "c2": {
       "date": "2026-12-20",
-      "hour": 0,
+      "hour": 12,
       "level": "C2",
-      "en": "ingenuously",
-      "ru": "простодушно, искренне",
-      "ipa": "/ɪnˈdʒɛnjuːəsli/",
-      "pos": "adverb",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ingenuously&l=c2"
+      "en": "unnerve",
+      "ru": "огорчать, истощать",
+      "ipa": "/ʌnˈnɜː(r)v/",
+      "pos": "verb",
+      "ex": "I was greatly unnerved by the news that my attacker was back in the country.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unnerve&l=c2"
     }
   },
   "schedule": {

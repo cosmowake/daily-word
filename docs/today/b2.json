@@ -1,11 +1,11 @@
 {
   "date": "2026-12-20",
-  "hour": 0,
+  "hour": 12,
   "level": "B2",
-  "en": "stimulant",
-  "ru": "стимулятор",
-  "ipa": "/ˈstɪmjʊlənt/",
+  "en": "nought",
+  "ru": "ноль, ничто",
+  "ipa": "/nɔt/",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=stimulant&l=b2"
+  "ex": "0.335 cm is nought/zero point three three five of a centimeter.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=nought&l=b2"
 }

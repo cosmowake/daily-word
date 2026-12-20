@@ -1,11 +1,11 @@
 {
   "date": "2026-12-20",
-  "hour": 0,
+  "hour": 12,
   "level": "B1",
-  "en": "overcome",
-  "ru": "преодолевать",
-  "ipa": "/ˌoʊ.vərˈkʌm/",
-  "pos": "verb",
-  "ex": "I was overcome with anger.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=overcome&l=b1"
+  "en": "election",
+  "ru": "выборы",
+  "ipa": "/ɪˈlɛkʃ(ə)n/",
+  "pos": "noun",
+  "ex": "The parliamentary election(s) will be held in March.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=election&l=b1"
 }

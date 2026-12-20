@@ -1,11 +1,11 @@
 {
   "date": "2026-12-20",
-  "hour": 0,
+  "hour": 12,
   "level": "A1",
-  "en": "bottle",
-  "ru": "бутылка, фляжка, бутилировать",
-  "ipa": "/ˈbɑtəl/",
-  "pos": "noun/verb",
-  "ex": "Beer is often sold in bottles.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=bottle&l=a1"
+  "en": "everyday",
+  "ru": "повседневный, обычный",
+  "ipa": "/ˈɛv(ə)riˌdeɪ/",
+  "pos": "adjective",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=everyday&l=a1"
 }

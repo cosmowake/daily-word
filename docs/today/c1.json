@@ -1,11 +1,11 @@
 {
   "date": "2026-12-20",
-  "hour": 0,
+  "hour": 12,
   "level": "C1",
-  "en": "insecure",
-  "ru": "небезопасный, неуверенный",
-  "ipa": "/ɪnsəˈkjʊr/",
+  "en": "adjustable",
+  "ru": "регулируемый",
+  "ipa": "/əˈd͡ʒʌstəbəl/",
   "pos": "adjective",
-  "ex": "He's a nice guy and all, but seems to be rather insecure around other people.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=insecure&l=c1"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=adjustable&l=c1"
 }
