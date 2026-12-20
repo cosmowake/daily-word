@@ -1,345 +1,73 @@
 {
   "words": {
     "a1": {
-      "date": "2026-12-19",
-      "hour": 18,
+      "date": "2026-12-20",
+      "hour": 0,
       "level": "A1",
-      "en": "love",
-      "ru": "любовь, любить",
-      "ipa": "/lʌv/",
+      "en": "bottle",
+      "ru": "бутылка, фляжка, бутилировать",
+      "ipa": "/ˈbɑtəl/",
       "pos": "noun/verb",
-      "ex": "A mother’s love is not easily shaken.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=love&l=a1"
+      "ex": "Beer is often sold in bottles.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=bottle&l=a1"
     },
     "a2": {
-      "date": "2026-12-19",
-      "hour": 18,
+      "date": "2026-12-20",
+      "hour": 0,
       "level": "A2",
-      "en": "condition",
-      "ru": "условие, состояние",
-      "ipa": "/kənˈdɪʃ(ə)n/",
+      "en": "view",
+      "ru": "вид, взгляд, просматривать",
+      "ipa": "/vjuː/",
       "pos": "noun/verb",
-      "ex": "National reports on the condition of public education are dismal.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=condition&l=a2"
+      "ex": "He changed seats to get a complete view of the stage.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=view&l=a2"
     },
     "b1": {
-      "date": "2026-12-19",
-      "hour": 18,
+      "date": "2026-12-20",
+      "hour": 0,
       "level": "B1",
-      "en": "selfish",
-      "ru": "эгоистичный",
-      "ipa": "/ˈsɛl.fɪʃ/",
-      "pos": "adjective",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=selfish&l=b1"
+      "en": "overcome",
+      "ru": "преодолевать",
+      "ipa": "/ˌoʊ.vərˈkʌm/",
+      "pos": "verb",
+      "ex": "I was overcome with anger.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=overcome&l=b1"
     },
     "b2": {
-      "date": "2026-12-19",
-      "hour": 18,
+      "date": "2026-12-20",
+      "hour": 0,
       "level": "B2",
-      "en": "inventor",
-      "ru": "изобретатель, затейник",
-      "ipa": "/ɪnˈvɛntɚ/",
-      "pos": "noun",
-      "ex": "Thomas Edison was the inventor of the phonograph.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=inventor&l=b2"
-    },
-    "c1": {
-      "date": "2026-12-19",
-      "hour": 18,
-      "level": "C1",
-      "en": "realist",
-      "ru": "реалист",
-      "ipa": "/ˈrɪəlɪst/",
+      "en": "stimulant",
+      "ru": "стимулятор",
+      "ipa": "/ˈstɪmjʊlənt/",
       "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=realist&l=c1"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=stimulant&l=b2"
+    },
+    "c1": {
+      "date": "2026-12-20",
+      "hour": 0,
+      "level": "C1",
+      "en": "insecure",
+      "ru": "небезопасный, неуверенный",
+      "ipa": "/ɪnsəˈkjʊr/",
+      "pos": "adjective",
+      "ex": "He's a nice guy and all, but seems to be rather insecure around other people.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=insecure&l=c1"
     },
     "c2": {
-      "date": "2026-12-19",
-      "hour": 18,
+      "date": "2026-12-20",
+      "hour": 0,
       "level": "C2",
-      "en": "diffuse",
-      "ru": "рассеивать",
-      "ipa": "/dɪˈfjus/",
-      "pos": "adjective/verb",
-      "ex": "Such a diffuse effort is unlikely to produce good results.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=diffuse&l=c2"
+      "en": "ingenuously",
+      "ru": "простодушно, искренне",
+      "ipa": "/ɪnˈdʒɛnjuːəsli/",
+      "pos": "adverb",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ingenuously&l=c2"
     }
   },
   "schedule": {
-    "2026-12-19T00": {
-      "a1": {
-        "date": "2026-12-19",
-        "hour": 0,
-        "level": "A1",
-        "en": "show",
-        "ru": "показывать, представление",
-        "ipa": "/ʃoʊ/",
-        "pos": "verb/noun",
-        "ex": "The king showed great wisdom in his decisions.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=show&l=a1"
-      },
-      "a2": {
-        "date": "2026-12-19",
-        "hour": 0,
-        "level": "A2",
-        "en": "trust",
-        "ru": "доверять, доверие",
-        "ipa": "/trʌst/",
-        "pos": "verb/noun",
-        "ex": "We cannot trust anyone who deceives us.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=trust&l=a2"
-      },
-      "b1": {
-        "date": "2026-12-19",
-        "hour": 0,
-        "level": "B1",
-        "en": "earache",
-        "ru": "ушная боль, оталгия",
-        "ipa": "/ˈireɪk/",
-        "pos": "noun",
-        "ex": "The child has an earache and can't sleep.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=earache&l=b1"
-      },
-      "b2": {
-        "date": "2026-12-19",
-        "hour": 0,
-        "level": "B2",
-        "en": "functional",
-        "ru": "функционирующий",
-        "ipa": "/ˈfʌŋkt͡ʃənəl/",
-        "pos": "adjective",
-        "ex": "That sculpture is not merely artistic, but also functional: it can be used as a hatrack.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=functional&l=b2"
-      },
-      "c1": {
-        "date": "2026-12-19",
-        "hour": 0,
-        "level": "C1",
-        "en": "graft",
-        "ru": "прививать, привой",
-        "ipa": "/ɡræft/",
-        "pos": "verb/noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=graft&l=c1"
-      },
-      "c2": {
-        "date": "2026-12-19",
-        "hour": 0,
-        "level": "C2",
-        "en": "mediate",
-        "ru": "посредничать, улаживать",
-        "ipa": "/ˈmidieɪt/",
-        "pos": "verb",
-        "ex": "Negotiators managed to mediate a ceasefire.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=mediate&l=c2"
-      }
-    },
-    "2026-12-19T06": {
-      "a1": {
-        "date": "2026-12-19",
-        "hour": 6,
-        "level": "A1",
-        "en": "foreign",
-        "ru": "иностранный",
-        "ipa": "/ˈfɔrɪn/",
-        "pos": "adjective",
-        "ex": "He liked visiting foreign cities.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=foreign&l=a1"
-      },
-      "a2": {
-        "date": "2026-12-19",
-        "hour": 6,
-        "level": "A2",
-        "en": "purpose",
-        "ru": "цель, намерение",
-        "ipa": "/ˈpɝ.pəs/",
-        "pos": "noun",
-        "ex": "What is the purpose of your visit?",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=purpose&l=a2"
-      },
-      "b1": {
-        "date": "2026-12-19",
-        "hour": 6,
-        "level": "B1",
-        "en": "burglar",
-        "ru": "взломщик, домушник",
-        "ipa": "/ˈbɝɡlɚ/",
-        "pos": "noun",
-        "ex": "The burglar made off with a large diamond from the museum.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=burglar&l=b1"
-      },
-      "b2": {
-        "date": "2026-12-19",
-        "hour": 6,
-        "level": "B2",
-        "en": "relativity",
-        "ru": "относительность",
-        "ipa": "/rɛl.əˈtɪv.ɪ.ti/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=relativity&l=b2"
-      },
-      "c1": {
-        "date": "2026-12-19",
-        "hour": 6,
-        "level": "C1",
-        "en": "confinement",
-        "ru": "заключение, заточение",
-        "ipa": "/kənˈfaɪnmənt/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=confinement&l=c1"
-      },
-      "c2": {
-        "date": "2026-12-19",
-        "hour": 6,
-        "level": "C2",
-        "en": "rhetorical",
-        "ru": "риторический",
-        "ipa": "/rɪˈtɔrɪkəl/",
-        "pos": "adjective",
-        "ex": "'\"Are you an idiot? Actually, don't answer that, it was rhetorical.\"",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=rhetorical&l=c2"
-      }
-    },
-    "2026-12-19T12": {
-      "a1": {
-        "date": "2026-12-19",
-        "hour": 12,
-        "level": "A1",
-        "en": "wait",
-        "ru": "ждать, ожидать, ожидание",
-        "ipa": "/weɪt/",
-        "pos": "verb/noun",
-        "ex": "Wait here until your car arrives.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=wait&l=a1"
-      },
-      "a2": {
-        "date": "2026-12-19",
-        "hour": 12,
-        "level": "A2",
-        "en": "horror",
-        "ru": "ужас",
-        "ipa": "/ˈhorɚ/",
-        "pos": "noun",
-        "ex": "I saw many horrors during the war.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=horror&l=a2"
-      },
-      "b1": {
-        "date": "2026-12-19",
-        "hour": 12,
-        "level": "B1",
-        "en": "vacancy",
-        "ru": "вакансия",
-        "ipa": "/ˈveɪkənsi/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=vacancy&l=b1"
-      },
-      "b2": {
-        "date": "2026-12-19",
-        "hour": 12,
-        "level": "B2",
-        "en": "breakdown",
-        "ru": "авария, анализ",
-        "ipa": "/ˈbreɪkˌdaʊn/",
-        "pos": "noun",
-        "ex": "Whenever he was behind the wheel, he would panic at the first sign of a breakdown.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=breakdown&l=b2"
-      },
-      "c1": {
-        "date": "2026-12-19",
-        "hour": 12,
-        "level": "C1",
-        "en": "unenviably",
-        "ru": "незавидно",
-        "ipa": "",
-        "pos": "adverb",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unenviably&l=c1"
-      },
-      "c2": {
-        "date": "2026-12-19",
-        "hour": 12,
-        "level": "C2",
-        "en": "allot",
-        "ru": "выделять, распределять",
-        "ipa": "/əˈlɑt/",
-        "pos": "verb",
-        "ex": "Each candidate was allotted five minutes to make a presentation in front of the judges.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=allot&l=c2"
-      }
-    },
-    "2026-12-19T18": {
-      "a1": {
-        "date": "2026-12-19",
-        "hour": 18,
-        "level": "A1",
-        "en": "love",
-        "ru": "любовь, любить",
-        "ipa": "/lʌv/",
-        "pos": "noun/verb",
-        "ex": "A mother’s love is not easily shaken.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=love&l=a1"
-      },
-      "a2": {
-        "date": "2026-12-19",
-        "hour": 18,
-        "level": "A2",
-        "en": "condition",
-        "ru": "условие, состояние",
-        "ipa": "/kənˈdɪʃ(ə)n/",
-        "pos": "noun/verb",
-        "ex": "National reports on the condition of public education are dismal.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=condition&l=a2"
-      },
-      "b1": {
-        "date": "2026-12-19",
-        "hour": 18,
-        "level": "B1",
-        "en": "selfish",
-        "ru": "эгоистичный",
-        "ipa": "/ˈsɛl.fɪʃ/",
-        "pos": "adjective",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=selfish&l=b1"
-      },
-      "b2": {
-        "date": "2026-12-19",
-        "hour": 18,
-        "level": "B2",
-        "en": "inventor",
-        "ru": "изобретатель, затейник",
-        "ipa": "/ɪnˈvɛntɚ/",
-        "pos": "noun",
-        "ex": "Thomas Edison was the inventor of the phonograph.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=inventor&l=b2"
-      },
-      "c1": {
-        "date": "2026-12-19",
-        "hour": 18,
-        "level": "C1",
-        "en": "realist",
-        "ru": "реалист",
-        "ipa": "/ˈrɪəlɪst/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=realist&l=c1"
-      },
-      "c2": {
-        "date": "2026-12-19",
-        "hour": 18,
-        "level": "C2",
-        "en": "diffuse",
-        "ru": "рассеивать",
-        "ipa": "/dɪˈfjus/",
-        "pos": "adjective/verb",
-        "ex": "Such a diffuse effort is unlikely to produce good results.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=diffuse&l=c2"
-      }
-    },
     "2026-12-20T00": {
       "a1": {
         "date": "2026-12-20",
@@ -610,6 +338,278 @@
         "pos": "verb",
         "ex": "",
         "speak": "https://cosmowake.github.io/daily-word/speak.html?w=computerize&l=c2"
+      }
+    },
+    "2026-12-21T00": {
+      "a1": {
+        "date": "2026-12-21",
+        "hour": 0,
+        "level": "A1",
+        "en": "job",
+        "ru": "работа",
+        "ipa": "/d͡ʒɑb/",
+        "pos": "noun",
+        "ex": "I've got a job for you: could you wash the dishes?",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=job&l=a1"
+      },
+      "a2": {
+        "date": "2026-12-21",
+        "hour": 0,
+        "level": "A2",
+        "en": "wisdom",
+        "ru": "мудрость",
+        "ipa": "/ˈwɪzdəm/",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=wisdom&l=a2"
+      },
+      "b1": {
+        "date": "2026-12-21",
+        "hour": 0,
+        "level": "B1",
+        "en": "violence",
+        "ru": "насилие, сила",
+        "ipa": "/ˈvaɪ(ə)lən(t)s/",
+        "pos": "noun",
+        "ex": "The violence of the storm, fortunately, was more awesome than destructive.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=violence&l=b1"
+      },
+      "b2": {
+        "date": "2026-12-21",
+        "hour": 0,
+        "level": "B2",
+        "en": "expansion",
+        "ru": "расширение, экспансия",
+        "ipa": "/ɪkˈspænʃən/",
+        "pos": "noun",
+        "ex": "The expansion of metals and plastics in response to heat is well understood.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=expansion&l=b2"
+      },
+      "c1": {
+        "date": "2026-12-21",
+        "hour": 0,
+        "level": "C1",
+        "en": "monotony",
+        "ru": "монотонность, однообразие",
+        "ipa": "/məˈnɑtəni/",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=monotony&l=c1"
+      },
+      "c2": {
+        "date": "2026-12-21",
+        "hour": 0,
+        "level": "C2",
+        "en": "headmistress",
+        "ru": "директриса",
+        "ipa": "",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=headmistress&l=c2"
+      }
+    },
+    "2026-12-21T06": {
+      "a1": {
+        "date": "2026-12-21",
+        "hour": 6,
+        "level": "A1",
+        "en": "ball",
+        "ru": "мяч, шар, бал",
+        "ipa": "/bɔl/",
+        "pos": "noun",
+        "ex": "This dish is served with balls of potato.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ball&l=a1"
+      },
+      "a2": {
+        "date": "2026-12-21",
+        "hour": 6,
+        "level": "A2",
+        "en": "roof",
+        "ru": "крыша, кров",
+        "ipa": "/ruːf/",
+        "pos": "noun",
+        "ex": "The roof was blown off by the tornado.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=roof&l=a2"
+      },
+      "b1": {
+        "date": "2026-12-21",
+        "hour": 6,
+        "level": "B1",
+        "en": "shameful",
+        "ru": "позорный, постыдный",
+        "ipa": "/ˈʃeɪmfəl/",
+        "pos": "adjective",
+        "ex": "shameful publicity",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=shameful&l=b1"
+      },
+      "b2": {
+        "date": "2026-12-21",
+        "hour": 6,
+        "level": "B2",
+        "en": "promptly",
+        "ru": "немедленно, незамедлительно",
+        "ipa": "/ˈprɑmptli/",
+        "pos": "adverb",
+        "ex": "The sale will begin on January 28th, promptly at 9 a.m.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=promptly&l=b2"
+      },
+      "c1": {
+        "date": "2026-12-21",
+        "hour": 6,
+        "level": "C1",
+        "en": "explanatory",
+        "ru": "объяснительный, пояснительный",
+        "ipa": "/ɪkˈsplæn.ə.t(ɔː.)ri/",
+        "pos": "adjective",
+        "ex": "Below the diagram is an explanatory text.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=explanatory&l=c1"
+      },
+      "c2": {
+        "date": "2026-12-21",
+        "hour": 6,
+        "level": "C2",
+        "en": "ore",
+        "ru": "руда",
+        "ipa": "/or/",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ore&l=c2"
+      }
+    },
+    "2026-12-21T12": {
+      "a1": {
+        "date": "2026-12-21",
+        "hour": 12,
+        "level": "A1",
+        "en": "pig",
+        "ru": "свинья",
+        "ipa": "/ˈpɪɡ/",
+        "pos": "noun",
+        "ex": "The man kept a pen with two pigs that he fed everything from carrots to cabbage.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pig&l=a1"
+      },
+      "a2": {
+        "date": "2026-12-21",
+        "hour": 12,
+        "level": "A2",
+        "en": "lane",
+        "ru": "переулок, полоса, дорожка",
+        "ipa": "/leɪn/",
+        "pos": "noun",
+        "ex": "There's a shortcut to the shops through this leafy lane.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lane&l=a2"
+      },
+      "b1": {
+        "date": "2026-12-21",
+        "hour": 12,
+        "level": "B1",
+        "en": "paradise",
+        "ru": "рай, небеса",
+        "ipa": "/ˈpærədaɪs/",
+        "pos": "noun",
+        "ex": "Living in paradise comes with a price.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=paradise&l=b1"
+      },
+      "b2": {
+        "date": "2026-12-21",
+        "hour": 12,
+        "level": "B2",
+        "en": "attendance",
+        "ru": "посещение",
+        "ipa": "/əˈtɛn.dəns/",
+        "pos": "noun",
+        "ex": "Attendance at the meeting is required.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=attendance&l=b2"
+      },
+      "c1": {
+        "date": "2026-12-21",
+        "hour": 12,
+        "level": "C1",
+        "en": "bureaucratic",
+        "ru": "бюрократический",
+        "ipa": "/ˌbjʊrəˈkrætɪk/",
+        "pos": "adjective",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=bureaucratic&l=c1"
+      },
+      "c2": {
+        "date": "2026-12-21",
+        "hour": 12,
+        "level": "C2",
+        "en": "stultify",
+        "ru": "отуплять, сводить на нет",
+        "ipa": "/ˈstʌltɪfaɪ/",
+        "pos": "verb",
+        "ex": "Bureaucracy and over-regulation have stultified the economy.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=stultify&l=c2"
+      }
+    },
+    "2026-12-21T18": {
+      "a1": {
+        "date": "2026-12-21",
+        "hour": 18,
+        "level": "A1",
+        "en": "dance",
+        "ru": "танец, танцевать",
+        "ipa": "/dæns/",
+        "pos": "noun/verb",
+        "ex": "I do a dance when she plays the drums!",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=dance&l=a1"
+      },
+      "a2": {
+        "date": "2026-12-21",
+        "hour": 18,
+        "level": "A2",
+        "en": "description",
+        "ru": "описание",
+        "ipa": "/dɪˈskrɪpʃən/",
+        "pos": "noun",
+        "ex": "The zoo had no lions, tigers, or cats of any description.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=description&l=a2"
+      },
+      "b1": {
+        "date": "2026-12-21",
+        "hour": 18,
+        "level": "B1",
+        "en": "innovator",
+        "ru": "новатор",
+        "ipa": "/ˈɪnəˌveɪtər/",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=innovator&l=b1"
+      },
+      "b2": {
+        "date": "2026-12-21",
+        "hour": 18,
+        "level": "B2",
+        "en": "implement",
+        "ru": "инструмент, прибор, выполнять",
+        "ipa": "/ˈɪmpləmənt/",
+        "pos": "noun/verb",
+        "ex": "They carried an assortment of gardening implements in the truck.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=implement&l=b2"
+      },
+      "c1": {
+        "date": "2026-12-21",
+        "hour": 18,
+        "level": "C1",
+        "en": "substantially",
+        "ru": "существенно",
+        "ipa": "",
+        "pos": "adverb",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=substantially&l=c1"
+      },
+      "c2": {
+        "date": "2026-12-21",
+        "hour": 18,
+        "level": "C2",
+        "en": "banishment",
+        "ru": "изгнание",
+        "ipa": "/ˈbænɪʃmənt/",
+        "pos": "noun",
+        "ex": "The judge pronounced banishment upon the war criminal.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=banishment&l=c2"
       }
     }
   }

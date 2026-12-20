@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-19",
-  "hour": 18,
+  "date": "2026-12-20",
+  "hour": 0,
   "level": "C1",
-  "en": "realist",
-  "ru": "реалист",
-  "ipa": "/ˈrɪəlɪst/",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=realist&l=c1"
+  "en": "insecure",
+  "ru": "небезопасный, неуверенный",
+  "ipa": "/ɪnsəˈkjʊr/",
+  "pos": "adjective",
+  "ex": "He's a nice guy and all, but seems to be rather insecure around other people.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=insecure&l=c1"
 }

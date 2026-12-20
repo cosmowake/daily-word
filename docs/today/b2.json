@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-19",
-  "hour": 18,
+  "date": "2026-12-20",
+  "hour": 0,
   "level": "B2",
-  "en": "inventor",
-  "ru": "изобретатель, затейник",
-  "ipa": "/ɪnˈvɛntɚ/",
+  "en": "stimulant",
+  "ru": "стимулятор",
+  "ipa": "/ˈstɪmjʊlənt/",
   "pos": "noun",
-  "ex": "Thomas Edison was the inventor of the phonograph.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=inventor&l=b2"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=stimulant&l=b2"
 }

@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-19",
-  "hour": 18,
+  "date": "2026-12-20",
+  "hour": 0,
   "level": "B1",
-  "en": "selfish",
-  "ru": "эгоистичный",
-  "ipa": "/ˈsɛl.fɪʃ/",
-  "pos": "adjective",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=selfish&l=b1"
+  "en": "overcome",
+  "ru": "преодолевать",
+  "ipa": "/ˌoʊ.vərˈkʌm/",
+  "pos": "verb",
+  "ex": "I was overcome with anger.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=overcome&l=b1"
 }

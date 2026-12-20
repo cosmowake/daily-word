@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-19",
-  "hour": 18,
+  "date": "2026-12-20",
+  "hour": 0,
   "level": "A1",
-  "en": "love",
-  "ru": "любовь, любить",
-  "ipa": "/lʌv/",
+  "en": "bottle",
+  "ru": "бутылка, фляжка, бутилировать",
+  "ipa": "/ˈbɑtəl/",
   "pos": "noun/verb",
-  "ex": "A mother’s love is not easily shaken.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=love&l=a1"
+  "ex": "Beer is often sold in bottles.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=bottle&l=a1"
 }
