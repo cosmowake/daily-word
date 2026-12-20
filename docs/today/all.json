@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-20",
-      "hour": 12,
+      "hour": 18,
       "level": "A1",
-      "en": "everyday",
-      "ru": "повседневный, обычный",
-      "ipa": "/ˈɛv(ə)riˌdeɪ/",
-      "pos": "adjective",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=everyday&l=a1"
+      "en": "through",
+      "ru": "через",
+      "ipa": "/θru/",
+      "pos": "preposition/adverb",
+      "ex": "I drove through Lausanne on my way from Geneva to Zurich.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=through&l=a1"
     },
     "a2": {
       "date": "2026-12-20",
-      "hour": 12,
+      "hour": 18,
       "level": "A2",
-      "en": "instrument",
-      "ru": "инструмент, прибор",
-      "ipa": "/ˈɪnstrəmənt/",
+      "en": "cricket",
+      "ru": "сверчок, крикет",
+      "ipa": "/ˈkrɪkɪt/",
       "pos": "noun",
-      "ex": "The violinist was a master of her instrument.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=instrument&l=a2"
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=cricket&l=a2"
     },
     "b1": {
       "date": "2026-12-20",
-      "hour": 12,
+      "hour": 18,
       "level": "B1",
-      "en": "election",
-      "ru": "выборы",
-      "ipa": "/ɪˈlɛkʃ(ə)n/",
-      "pos": "noun",
-      "ex": "The parliamentary election(s) will be held in March.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=election&l=b1"
+      "en": "cancel",
+      "ru": "отменять, зачёркивать",
+      "ipa": "/ˈkæn.sl̩/",
+      "pos": "verb",
+      "ex": "He cancelled his order on their website.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=cancel&l=b1"
     },
     "b2": {
       "date": "2026-12-20",
-      "hour": 12,
+      "hour": 18,
       "level": "B2",
-      "en": "nought",
-      "ru": "ноль, ничто",
-      "ipa": "/nɔt/",
-      "pos": "noun",
-      "ex": "0.335 cm is nought/zero point three three five of a centimeter.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=nought&l=b2"
+      "en": "unsure",
+      "ru": "неуверенный",
+      "ipa": "",
+      "pos": "adjective",
+      "ex": "I'm still unsure whether to attend the wedding.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unsure&l=b2"
     },
     "c1": {
       "date": "2026-12-20",
-      "hour": 12,
+      "hour": 18,
       "level": "C1",
-      "en": "adjustable",
-      "ru": "регулируемый",
-      "ipa": "/əˈd͡ʒʌstəbəl/",
-      "pos": "adjective",
+      "en": "scoff",
+      "ru": "насмехаться, осмеивать",
+      "ipa": "/skɔːf/",
+      "pos": "verb",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=adjustable&l=c1"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=scoff&l=c1"
     },
     "c2": {
       "date": "2026-12-20",
-      "hour": 12,
+      "hour": 18,
       "level": "C2",
-      "en": "unnerve",
-      "ru": "огорчать, истощать",
-      "ipa": "/ʌnˈnɜː(r)v/",
+      "en": "computerize",
+      "ru": "компьютеризировать",
+      "ipa": "",
       "pos": "verb",
-      "ex": "I was greatly unnerved by the news that my attacker was back in the country.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unnerve&l=c2"
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=computerize&l=c2"
     }
   },
   "schedule": {

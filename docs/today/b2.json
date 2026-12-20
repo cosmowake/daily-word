@@ -1,11 +1,11 @@
 {
   "date": "2026-12-20",
-  "hour": 12,
+  "hour": 18,
   "level": "B2",
-  "en": "nought",
-  "ru": "ноль, ничто",
-  "ipa": "/nɔt/",
-  "pos": "noun",
-  "ex": "0.335 cm is nought/zero point three three five of a centimeter.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=nought&l=b2"
+  "en": "unsure",
+  "ru": "неуверенный",
+  "ipa": "",
+  "pos": "adjective",
+  "ex": "I'm still unsure whether to attend the wedding.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unsure&l=b2"
 }

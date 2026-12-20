@@ -1,11 +1,11 @@
 {
   "date": "2026-12-20",
-  "hour": 12,
+  "hour": 18,
   "level": "A1",
-  "en": "everyday",
-  "ru": "повседневный, обычный",
-  "ipa": "/ˈɛv(ə)riˌdeɪ/",
-  "pos": "adjective",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=everyday&l=a1"
+  "en": "through",
+  "ru": "через",
+  "ipa": "/θru/",
+  "pos": "preposition/adverb",
+  "ex": "I drove through Lausanne on my way from Geneva to Zurich.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=through&l=a1"
 }

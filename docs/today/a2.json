@@ -1,11 +1,11 @@
 {
   "date": "2026-12-20",
-  "hour": 12,
+  "hour": 18,
   "level": "A2",
-  "en": "instrument",
-  "ru": "инструмент, прибор",
-  "ipa": "/ˈɪnstrəmənt/",
+  "en": "cricket",
+  "ru": "сверчок, крикет",
+  "ipa": "/ˈkrɪkɪt/",
   "pos": "noun",
-  "ex": "The violinist was a master of her instrument.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=instrument&l=a2"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=cricket&l=a2"
 }

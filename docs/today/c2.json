@@ -1,11 +1,11 @@
 {
   "date": "2026-12-20",
-  "hour": 12,
+  "hour": 18,
   "level": "C2",
-  "en": "unnerve",
-  "ru": "огорчать, истощать",
-  "ipa": "/ʌnˈnɜː(r)v/",
+  "en": "computerize",
+  "ru": "компьютеризировать",
+  "ipa": "",
   "pos": "verb",
-  "ex": "I was greatly unnerved by the news that my attacker was back in the country.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unnerve&l=c2"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=computerize&l=c2"
 }

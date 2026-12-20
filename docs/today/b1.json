@@ -1,11 +1,11 @@
 {
   "date": "2026-12-20",
-  "hour": 12,
+  "hour": 18,
   "level": "B1",
-  "en": "election",
-  "ru": "выборы",
-  "ipa": "/ɪˈlɛkʃ(ə)n/",
-  "pos": "noun",
-  "ex": "The parliamentary election(s) will be held in March.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=election&l=b1"
+  "en": "cancel",
+  "ru": "отменять, зачёркивать",
+  "ipa": "/ˈkæn.sl̩/",
+  "pos": "verb",
+  "ex": "He cancelled his order on their website.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=cancel&l=b1"
 }
