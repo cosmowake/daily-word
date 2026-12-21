@@ -1,11 +1,11 @@
 {
   "date": "2026-12-21",
-  "hour": 0,
+  "hour": 12,
   "level": "B1",
-  "en": "violence",
-  "ru": "насилие, сила",
-  "ipa": "/ˈvaɪ(ə)lən(t)s/",
+  "en": "paradise",
+  "ru": "рай, небеса",
+  "ipa": "/ˈpærədaɪs/",
   "pos": "noun",
-  "ex": "The violence of the storm, fortunately, was more awesome than destructive.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=violence&l=b1"
+  "ex": "Living in paradise comes with a price.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=paradise&l=b1"
 }

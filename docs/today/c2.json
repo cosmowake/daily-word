@@ -1,11 +1,11 @@
 {
   "date": "2026-12-21",
-  "hour": 0,
+  "hour": 12,
   "level": "C2",
-  "en": "headmistress",
-  "ru": "директриса",
-  "ipa": "",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=headmistress&l=c2"
+  "en": "stultify",
+  "ru": "отуплять, сводить на нет",
+  "ipa": "/ˈstʌltɪfaɪ/",
+  "pos": "verb",
+  "ex": "Bureaucracy and over-regulation have stultified the economy.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=stultify&l=c2"
 }

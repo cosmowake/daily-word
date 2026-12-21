@@ -1,11 +1,11 @@
 {
   "date": "2026-12-21",
-  "hour": 0,
+  "hour": 12,
   "level": "A2",
-  "en": "wisdom",
-  "ru": "мудрость",
-  "ipa": "/ˈwɪzdəm/",
+  "en": "lane",
+  "ru": "переулок, полоса, дорожка",
+  "ipa": "/leɪn/",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=wisdom&l=a2"
+  "ex": "There's a shortcut to the shops through this leafy lane.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lane&l=a2"
 }

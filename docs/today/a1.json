@@ -1,11 +1,11 @@
 {
   "date": "2026-12-21",
-  "hour": 0,
+  "hour": 12,
   "level": "A1",
-  "en": "job",
-  "ru": "работа",
-  "ipa": "/d͡ʒɑb/",
+  "en": "pig",
+  "ru": "свинья",
+  "ipa": "/ˈpɪɡ/",
   "pos": "noun",
-  "ex": "I've got a job for you: could you wash the dishes?",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=job&l=a1"
+  "ex": "The man kept a pen with two pigs that he fed everything from carrots to cabbage.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pig&l=a1"
 }

@@ -1,11 +1,11 @@
 {
   "date": "2026-12-21",
-  "hour": 0,
+  "hour": 12,
   "level": "B2",
-  "en": "expansion",
-  "ru": "расширение, экспансия",
-  "ipa": "/ɪkˈspænʃən/",
+  "en": "attendance",
+  "ru": "посещение",
+  "ipa": "/əˈtɛn.dəns/",
   "pos": "noun",
-  "ex": "The expansion of metals and plastics in response to heat is well understood.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=expansion&l=b2"
+  "ex": "Attendance at the meeting is required.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=attendance&l=b2"
 }
