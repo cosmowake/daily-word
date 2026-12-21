@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-21",
-  "hour": 12,
+  "date": "2026-12-22",
+  "hour": 0,
   "level": "B2",
-  "en": "attendance",
-  "ru": "посещение",
-  "ipa": "/əˈtɛn.dəns/",
-  "pos": "noun",
-  "ex": "Attendance at the meeting is required.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=attendance&l=b2"
+  "en": "simultaneous",
+  "ru": "одновременный, синхронный",
+  "ipa": "/ˌsaɪ̯.məlˈteɪ̯.ni.əs/",
+  "pos": "adjective",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=simultaneous&l=b2"
 }
