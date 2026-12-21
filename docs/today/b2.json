@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-20",
-  "hour": 18,
+  "date": "2026-12-21",
+  "hour": 0,
   "level": "B2",
-  "en": "unsure",
-  "ru": "неуверенный",
-  "ipa": "",
-  "pos": "adjective",
-  "ex": "I'm still unsure whether to attend the wedding.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unsure&l=b2"
+  "en": "expansion",
+  "ru": "расширение, экспансия",
+  "ipa": "/ɪkˈspænʃən/",
+  "pos": "noun",
+  "ex": "The expansion of metals and plastics in response to heat is well understood.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=expansion&l=b2"
 }

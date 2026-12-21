@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-20",
-  "hour": 18,
+  "date": "2026-12-21",
+  "hour": 0,
   "level": "B1",
-  "en": "cancel",
-  "ru": "отменять, зачёркивать",
-  "ipa": "/ˈkæn.sl̩/",
-  "pos": "verb",
-  "ex": "He cancelled his order on their website.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=cancel&l=b1"
+  "en": "violence",
+  "ru": "насилие, сила",
+  "ipa": "/ˈvaɪ(ə)lən(t)s/",
+  "pos": "noun",
+  "ex": "The violence of the storm, fortunately, was more awesome than destructive.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=violence&l=b1"
 }

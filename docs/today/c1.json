@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-20",
-  "hour": 18,
+  "date": "2026-12-21",
+  "hour": 0,
   "level": "C1",
-  "en": "scoff",
-  "ru": "насмехаться, осмеивать",
-  "ipa": "/skɔːf/",
-  "pos": "verb",
+  "en": "monotony",
+  "ru": "монотонность, однообразие",
+  "ipa": "/məˈnɑtəni/",
+  "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=scoff&l=c1"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=monotony&l=c1"
 }
