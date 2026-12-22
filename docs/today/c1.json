@@ -1,11 +1,11 @@
 {
   "date": "2026-12-22",
-  "hour": 0,
+  "hour": 12,
   "level": "C1",
-  "en": "placid",
-  "ru": "спокойный, безмятежный",
-  "ipa": "/ˈplæsɪd/",
-  "pos": "adjective",
-  "ex": "a placid disposition",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=placid&l=c1"
+  "en": "connoisseur",
+  "ru": "знаток, ценитель",
+  "ipa": "/ˌkɑnəˈsɝ/",
+  "pos": "noun",
+  "ex": "beer connoisseur",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=connoisseur&l=c1"
 }

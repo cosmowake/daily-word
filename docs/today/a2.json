@@ -1,11 +1,11 @@
 {
   "date": "2026-12-22",
-  "hour": 0,
+  "hour": 12,
   "level": "A2",
-  "en": "admit",
-  "ru": "признавать, допускать",
-  "ipa": "/ədˈmɪt/",
-  "pos": "verb",
-  "ex": "A ticket admits one into a playhouse.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=admit&l=a2"
+  "en": "low",
+  "ru": "низкий",
+  "ipa": "/ˈloʊ/",
+  "pos": "adjective/adverb",
+  "ex": "He sold his wheat low.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=low&l=a2"
 }

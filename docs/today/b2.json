@@ -1,11 +1,11 @@
 {
   "date": "2026-12-22",
-  "hour": 0,
+  "hour": 12,
   "level": "B2",
-  "en": "simultaneous",
-  "ru": "одновременный, синхронный",
-  "ipa": "/ˌsaɪ̯.məlˈteɪ̯.ni.əs/",
-  "pos": "adjective",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=simultaneous&l=b2"
+  "en": "microwave",
+  "ru": "микроволна",
+  "ipa": "/ˈmaɪkroʊˌweɪv/",
+  "pos": "noun",
+  "ex": "Many radar systems use a combination of radio waves and microwaves.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=microwave&l=b2"
 }
