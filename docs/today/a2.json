@@ -1,11 +1,11 @@
 {
   "date": "2026-12-22",
-  "hour": 12,
+  "hour": 18,
   "level": "A2",
-  "en": "low",
-  "ru": "низкий",
-  "ipa": "/ˈloʊ/",
-  "pos": "adjective/adverb",
-  "ex": "He sold his wheat low.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=low&l=a2"
+  "en": "doubt",
+  "ru": "сомнение",
+  "ipa": "/daʊt/",
+  "pos": "noun/verb",
+  "ex": "There was some doubt as to who the child's real father was.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=doubt&l=a2"
 }

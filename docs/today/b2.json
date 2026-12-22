@@ -1,11 +1,11 @@
 {
   "date": "2026-12-22",
-  "hour": 12,
+  "hour": 18,
   "level": "B2",
-  "en": "microwave",
-  "ru": "микроволна",
-  "ipa": "/ˈmaɪkroʊˌweɪv/",
+  "en": "traverse",
+  "ru": "пересечение, траверс",
+  "ipa": "/trəˈvɝs/",
   "pos": "noun",
-  "ex": "Many radar systems use a combination of radio waves and microwaves.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=microwave&l=b2"
+  "ex": "He will succeed, as long as there are no unlucky traverses not under his control.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=traverse&l=b2"
 }

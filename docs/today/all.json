@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-22",
-      "hour": 12,
+      "hour": 18,
       "level": "A1",
-      "en": "October",
-      "ru": "октябрь",
-      "ipa": "/ɑkˈtoʊ.bər/",
-      "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=October&l=a1"
+      "en": "note",
+      "ru": "нота, записка, примечание",
+      "ipa": "/noʊ̯t/",
+      "pos": "noun/verb",
+      "ex": "I left him a note to remind him to take out the trash.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=note&l=a1"
     },
     "a2": {
       "date": "2026-12-22",
-      "hour": 12,
+      "hour": 18,
       "level": "A2",
-      "en": "low",
-      "ru": "низкий",
-      "ipa": "/ˈloʊ/",
-      "pos": "adjective/adverb",
-      "ex": "He sold his wheat low.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=low&l=a2"
+      "en": "doubt",
+      "ru": "сомнение",
+      "ipa": "/daʊt/",
+      "pos": "noun/verb",
+      "ex": "There was some doubt as to who the child's real father was.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=doubt&l=a2"
     },
     "b1": {
       "date": "2026-12-22",
-      "hour": 12,
+      "hour": 18,
       "level": "B1",
-      "en": "warmly",
-      "ru": "тепло",
-      "ipa": "/ˈwɔrmli/",
-      "pos": "adverb",
-      "ex": "Be sure to dress warmly today!",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=warmly&l=b1"
+      "en": "signal",
+      "ru": "сигнал, знак, сигнализировать",
+      "ipa": "/ˈsɪɡnəl/",
+      "pos": "noun/verb",
+      "ex": "I signalled my acquiescence with a nod.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=signal&l=b1"
     },
     "b2": {
       "date": "2026-12-22",
-      "hour": 12,
+      "hour": 18,
       "level": "B2",
-      "en": "microwave",
-      "ru": "микроволна",
-      "ipa": "/ˈmaɪkroʊˌweɪv/",
+      "en": "traverse",
+      "ru": "пересечение, траверс",
+      "ipa": "/trəˈvɝs/",
       "pos": "noun",
-      "ex": "Many radar systems use a combination of radio waves and microwaves.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=microwave&l=b2"
+      "ex": "He will succeed, as long as there are no unlucky traverses not under his control.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=traverse&l=b2"
     },
     "c1": {
       "date": "2026-12-22",
-      "hour": 12,
+      "hour": 18,
       "level": "C1",
-      "en": "connoisseur",
-      "ru": "знаток, ценитель",
-      "ipa": "/ˌkɑnəˈsɝ/",
-      "pos": "noun",
-      "ex": "beer connoisseur",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=connoisseur&l=c1"
+      "en": "unmanageable",
+      "ru": "неуправляемый",
+      "ipa": "",
+      "pos": "adjective",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unmanageable&l=c1"
     },
     "c2": {
       "date": "2026-12-22",
-      "hour": 12,
+      "hour": 18,
       "level": "C2",
-      "en": "resounding",
-      "ru": "громкий, оглушительный",
-      "ipa": "/rɪˈzaʊn.dɪŋ/",
-      "pos": "adjective",
-      "ex": "We had a resounding win against the rival team.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=resounding&l=c2"
+      "en": "acrobatics",
+      "ru": "акробатика",
+      "ipa": "",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=acrobatics&l=c2"
     }
   },
   "schedule": {

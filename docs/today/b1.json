@@ -1,11 +1,11 @@
 {
   "date": "2026-12-22",
-  "hour": 12,
+  "hour": 18,
   "level": "B1",
-  "en": "warmly",
-  "ru": "тепло",
-  "ipa": "/ˈwɔrmli/",
-  "pos": "adverb",
-  "ex": "Be sure to dress warmly today!",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=warmly&l=b1"
+  "en": "signal",
+  "ru": "сигнал, знак, сигнализировать",
+  "ipa": "/ˈsɪɡnəl/",
+  "pos": "noun/verb",
+  "ex": "I signalled my acquiescence with a nod.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=signal&l=b1"
 }
