@@ -1,11 +1,11 @@
 {
   "date": "2026-12-23",
-  "hour": 0,
+  "hour": 12,
   "level": "B1",
-  "en": "peanut",
-  "ru": "арахис",
-  "ipa": "/ˈpiˌnʌt/",
+  "en": "entertainer",
+  "ru": "эстрадный артист",
+  "ipa": "/ˌɛntɚˈteɪnɚ/",
   "pos": "noun",
-  "ex": "He always liked eating peanuts along with tea before biscuits came into his life.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=peanut&l=b1"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=entertainer&l=b1"
 }

@@ -1,11 +1,11 @@
 {
   "date": "2026-12-23",
-  "hour": 0,
+  "hour": 12,
   "level": "C2",
-  "en": "depraved",
-  "ru": "развращённый, порочный",
-  "ipa": "/dɪˈpreɪvd/",
-  "pos": "adjective",
+  "en": "pressurization",
+  "ru": "герметизация, создание давления",
+  "ipa": "",
+  "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=depraved&l=c2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pressurization&l=c2"
 }

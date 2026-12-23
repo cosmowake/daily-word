@@ -1,11 +1,11 @@
 {
   "date": "2026-12-23",
-  "hour": 0,
+  "hour": 12,
   "level": "A1",
-  "en": "city",
-  "ru": "город",
-  "ipa": "/ˈsɪt.i/ [ˈsɪɾ.i]",
-  "pos": "noun",
-  "ex": "São Paulo is the largest city in South America.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=city&l=a1"
+  "en": "fun",
+  "ru": "веселье, забавный",
+  "ipa": "/fʌn/",
+  "pos": "adjective/noun",
+  "ex": "We had a fun time at the party.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fun&l=a1"
 }

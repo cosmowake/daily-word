@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-23",
-      "hour": 0,
+      "hour": 12,
       "level": "A1",
-      "en": "city",
-      "ru": "город",
-      "ipa": "/ˈsɪt.i/ [ˈsɪɾ.i]",
-      "pos": "noun",
-      "ex": "São Paulo is the largest city in South America.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=city&l=a1"
+      "en": "fun",
+      "ru": "веселье, забавный",
+      "ipa": "/fʌn/",
+      "pos": "adjective/noun",
+      "ex": "We had a fun time at the party.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fun&l=a1"
     },
     "a2": {
       "date": "2026-12-23",
-      "hour": 0,
+      "hour": 12,
       "level": "A2",
-      "en": "anniversary",
-      "ru": "годовщина, юбилей",
-      "ipa": "/ˌænɪˈvɝs(ə)ri/",
+      "en": "midnight",
+      "ru": "полночь",
+      "ipa": "/ˈmɪd(ˌ)naɪt/",
       "pos": "noun",
-      "ex": "Today is the fiftieth anniversary of the end of the war.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=anniversary&l=a2"
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=midnight&l=a2"
     },
     "b1": {
       "date": "2026-12-23",
-      "hour": 0,
+      "hour": 12,
       "level": "B1",
-      "en": "peanut",
-      "ru": "арахис",
-      "ipa": "/ˈpiˌnʌt/",
+      "en": "entertainer",
+      "ru": "эстрадный артист",
+      "ipa": "/ˌɛntɚˈteɪnɚ/",
       "pos": "noun",
-      "ex": "He always liked eating peanuts along with tea before biscuits came into his life.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=peanut&l=b1"
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=entertainer&l=b1"
     },
     "b2": {
       "date": "2026-12-23",
-      "hour": 0,
+      "hour": 12,
       "level": "B2",
-      "en": "eastward",
-      "ru": "к востоку, на восток",
-      "ipa": "/ˈist.wɚd/",
-      "pos": "adverb",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=eastward&l=b2"
+      "en": "adoption",
+      "ru": "усыновление, удочерение",
+      "ipa": "/əˈdɑp.ʃən/",
+      "pos": "noun",
+      "ex": "A Chinese baby girl was given away for adoption.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=adoption&l=b2"
     },
     "c1": {
       "date": "2026-12-23",
-      "hour": 0,
+      "hour": 12,
       "level": "C1",
-      "en": "recessive",
-      "ru": "рецессивный",
-      "ipa": "/rɪˈsɛsɪv/",
+      "en": "dismal",
+      "ru": "мрачный, гнетущий",
+      "ipa": "/ˈdɪzməl/",
       "pos": "adjective",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=recessive&l=c1"
+      "ex": "He received a dismal compensation.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=dismal&l=c1"
     },
     "c2": {
       "date": "2026-12-23",
-      "hour": 0,
+      "hour": 12,
       "level": "C2",
-      "en": "depraved",
-      "ru": "развращённый, порочный",
-      "ipa": "/dɪˈpreɪvd/",
-      "pos": "adjective",
+      "en": "pressurization",
+      "ru": "герметизация, создание давления",
+      "ipa": "",
+      "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=depraved&l=c2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pressurization&l=c2"
     }
   },
   "schedule": {

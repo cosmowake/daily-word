@@ -1,11 +1,11 @@
 {
   "date": "2026-12-23",
-  "hour": 0,
+  "hour": 12,
   "level": "A2",
-  "en": "anniversary",
-  "ru": "годовщина, юбилей",
-  "ipa": "/ˌænɪˈvɝs(ə)ri/",
+  "en": "midnight",
+  "ru": "полночь",
+  "ipa": "/ˈmɪd(ˌ)naɪt/",
   "pos": "noun",
-  "ex": "Today is the fiftieth anniversary of the end of the war.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=anniversary&l=a2"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=midnight&l=a2"
 }

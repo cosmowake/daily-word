@@ -1,11 +1,11 @@
 {
   "date": "2026-12-23",
-  "hour": 0,
+  "hour": 12,
   "level": "C1",
-  "en": "recessive",
-  "ru": "рецессивный",
-  "ipa": "/rɪˈsɛsɪv/",
+  "en": "dismal",
+  "ru": "мрачный, гнетущий",
+  "ipa": "/ˈdɪzməl/",
   "pos": "adjective",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=recessive&l=c1"
+  "ex": "He received a dismal compensation.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=dismal&l=c1"
 }
