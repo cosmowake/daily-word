@@ -1,11 +1,11 @@
 {
   "date": "2026-12-23",
-  "hour": 12,
+  "hour": 18,
   "level": "B1",
-  "en": "entertainer",
-  "ru": "эстрадный артист",
-  "ipa": "/ˌɛntɚˈteɪnɚ/",
+  "en": "charm",
+  "ru": "обаяние, амулет",
+  "ipa": "/t͡ʃɑrm/",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=entertainer&l=b1"
+  "ex": "The old town has a lot of charm.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=charm&l=b1"
 }

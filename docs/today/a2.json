@@ -1,11 +1,11 @@
 {
   "date": "2026-12-23",
-  "hour": 12,
+  "hour": 18,
   "level": "A2",
-  "en": "midnight",
-  "ru": "полночь",
-  "ipa": "/ˈmɪd(ˌ)naɪt/",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=midnight&l=a2"
+  "en": "encourage",
+  "ru": "ободрять, поощрять",
+  "ipa": "/ɪnˈkʌr.ɪd͡ʒ/",
+  "pos": "verb",
+  "ex": "I encouraged him during his race.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=encourage&l=a2"
 }

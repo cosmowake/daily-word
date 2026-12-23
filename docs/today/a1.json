@@ -1,11 +1,11 @@
 {
   "date": "2026-12-23",
-  "hour": 12,
+  "hour": 18,
   "level": "A1",
-  "en": "fun",
-  "ru": "веселье, забавный",
-  "ipa": "/fʌn/",
-  "pos": "adjective/noun",
-  "ex": "We had a fun time at the party.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fun&l=a1"
+  "en": "water",
+  "ru": "вода, поливать",
+  "ipa": "/ˈwɔ.tɚ/",
+  "pos": "noun/verb",
+  "ex": "May I have a glass of water?",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=water&l=a1"
 }

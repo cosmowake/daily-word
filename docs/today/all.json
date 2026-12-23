@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-23",
-      "hour": 12,
+      "hour": 18,
       "level": "A1",
-      "en": "fun",
-      "ru": "веселье, забавный",
-      "ipa": "/fʌn/",
-      "pos": "adjective/noun",
-      "ex": "We had a fun time at the party.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fun&l=a1"
+      "en": "water",
+      "ru": "вода, поливать",
+      "ipa": "/ˈwɔ.tɚ/",
+      "pos": "noun/verb",
+      "ex": "May I have a glass of water?",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=water&l=a1"
     },
     "a2": {
       "date": "2026-12-23",
-      "hour": 12,
+      "hour": 18,
       "level": "A2",
-      "en": "midnight",
-      "ru": "полночь",
-      "ipa": "/ˈmɪd(ˌ)naɪt/",
-      "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=midnight&l=a2"
+      "en": "encourage",
+      "ru": "ободрять, поощрять",
+      "ipa": "/ɪnˈkʌr.ɪd͡ʒ/",
+      "pos": "verb",
+      "ex": "I encouraged him during his race.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=encourage&l=a2"
     },
     "b1": {
       "date": "2026-12-23",
-      "hour": 12,
+      "hour": 18,
       "level": "B1",
-      "en": "entertainer",
-      "ru": "эстрадный артист",
-      "ipa": "/ˌɛntɚˈteɪnɚ/",
+      "en": "charm",
+      "ru": "обаяние, амулет",
+      "ipa": "/t͡ʃɑrm/",
       "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=entertainer&l=b1"
+      "ex": "The old town has a lot of charm.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=charm&l=b1"
     },
     "b2": {
       "date": "2026-12-23",
-      "hour": 12,
+      "hour": 18,
       "level": "B2",
-      "en": "adoption",
-      "ru": "усыновление, удочерение",
-      "ipa": "/əˈdɑp.ʃən/",
-      "pos": "noun",
-      "ex": "A Chinese baby girl was given away for adoption.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=adoption&l=b2"
+      "en": "grip",
+      "ru": "захват, ручка, хватать",
+      "ipa": "/ˈɡrɪp/",
+      "pos": "noun/verb",
+      "ex": "It's good to have a firm grip when shaking hands.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=grip&l=b2"
     },
     "c1": {
       "date": "2026-12-23",
-      "hour": 12,
+      "hour": 18,
       "level": "C1",
-      "en": "dismal",
-      "ru": "мрачный, гнетущий",
-      "ipa": "/ˈdɪzməl/",
+      "en": "aesthetic",
+      "ru": "эстетический",
+      "ipa": "/ɛsˈθɛ.tɪk/",
       "pos": "adjective",
-      "ex": "He received a dismal compensation.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=dismal&l=c1"
+      "ex": "It works well enough, but the shabby exterior offends his aesthetic sensibilities.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=aesthetic&l=c1"
     },
     "c2": {
       "date": "2026-12-23",
-      "hour": 12,
+      "hour": 18,
       "level": "C2",
-      "en": "pressurization",
-      "ru": "герметизация, создание давления",
-      "ipa": "",
-      "pos": "noun",
+      "en": "undemonstrative",
+      "ru": "сдержанный",
+      "ipa": "/ˌʌn dəˈmɒn strə tɪv/",
+      "pos": "adjective",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pressurization&l=c2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=undemonstrative&l=c2"
     }
   },
   "schedule": {

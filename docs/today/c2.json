@@ -1,11 +1,11 @@
 {
   "date": "2026-12-23",
-  "hour": 12,
+  "hour": 18,
   "level": "C2",
-  "en": "pressurization",
-  "ru": "герметизация, создание давления",
-  "ipa": "",
-  "pos": "noun",
+  "en": "undemonstrative",
+  "ru": "сдержанный",
+  "ipa": "/ˌʌn dəˈmɒn strə tɪv/",
+  "pos": "adjective",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pressurization&l=c2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=undemonstrative&l=c2"
 }

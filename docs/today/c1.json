@@ -1,11 +1,11 @@
 {
   "date": "2026-12-23",
-  "hour": 12,
+  "hour": 18,
   "level": "C1",
-  "en": "dismal",
-  "ru": "мрачный, гнетущий",
-  "ipa": "/ˈdɪzməl/",
+  "en": "aesthetic",
+  "ru": "эстетический",
+  "ipa": "/ɛsˈθɛ.tɪk/",
   "pos": "adjective",
-  "ex": "He received a dismal compensation.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=dismal&l=c1"
+  "ex": "It works well enough, but the shabby exterior offends his aesthetic sensibilities.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=aesthetic&l=c1"
 }
