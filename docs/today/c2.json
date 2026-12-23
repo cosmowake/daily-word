@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-22",
-  "hour": 18,
+  "date": "2026-12-23",
+  "hour": 0,
   "level": "C2",
-  "en": "acrobatics",
-  "ru": "акробатика",
-  "ipa": "",
-  "pos": "noun",
+  "en": "depraved",
+  "ru": "развращённый, порочный",
+  "ipa": "/dɪˈpreɪvd/",
+  "pos": "adjective",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=acrobatics&l=c2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=depraved&l=c2"
 }

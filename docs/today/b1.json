@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-22",
-  "hour": 18,
+  "date": "2026-12-23",
+  "hour": 0,
   "level": "B1",
-  "en": "signal",
-  "ru": "сигнал, знак, сигнализировать",
-  "ipa": "/ˈsɪɡnəl/",
-  "pos": "noun/verb",
-  "ex": "I signalled my acquiescence with a nod.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=signal&l=b1"
+  "en": "peanut",
+  "ru": "арахис",
+  "ipa": "/ˈpiˌnʌt/",
+  "pos": "noun",
+  "ex": "He always liked eating peanuts along with tea before biscuits came into his life.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=peanut&l=b1"
 }

@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-22",
-  "hour": 18,
+  "date": "2026-12-23",
+  "hour": 0,
   "level": "A1",
-  "en": "note",
-  "ru": "нота, записка, примечание",
-  "ipa": "/noʊ̯t/",
-  "pos": "noun/verb",
-  "ex": "I left him a note to remind him to take out the trash.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=note&l=a1"
+  "en": "city",
+  "ru": "город",
+  "ipa": "/ˈsɪt.i/ [ˈsɪɾ.i]",
+  "pos": "noun",
+  "ex": "São Paulo is the largest city in South America.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=city&l=a1"
 }

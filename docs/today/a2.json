@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-22",
-  "hour": 18,
+  "date": "2026-12-23",
+  "hour": 0,
   "level": "A2",
-  "en": "doubt",
-  "ru": "сомнение",
-  "ipa": "/daʊt/",
-  "pos": "noun/verb",
-  "ex": "There was some doubt as to who the child's real father was.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=doubt&l=a2"
+  "en": "anniversary",
+  "ru": "годовщина, юбилей",
+  "ipa": "/ˌænɪˈvɝs(ə)ri/",
+  "pos": "noun",
+  "ex": "Today is the fiftieth anniversary of the end of the war.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=anniversary&l=a2"
 }

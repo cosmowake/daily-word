@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-22",
-  "hour": 18,
+  "date": "2026-12-23",
+  "hour": 0,
   "level": "B2",
-  "en": "traverse",
-  "ru": "пересечение, траверс",
-  "ipa": "/trəˈvɝs/",
-  "pos": "noun",
-  "ex": "He will succeed, as long as there are no unlucky traverses not under his control.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=traverse&l=b2"
+  "en": "eastward",
+  "ru": "к востоку, на восток",
+  "ipa": "/ˈist.wɚd/",
+  "pos": "adverb",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=eastward&l=b2"
 }
