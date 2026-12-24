@@ -1,11 +1,11 @@
 {
   "date": "2026-12-24",
-  "hour": 0,
+  "hour": 12,
   "level": "C2",
-  "en": "cogently",
-  "ru": "убедительно",
-  "ipa": "/ˈkəʊ.dʒn̩t.li/",
-  "pos": "adverb",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=cogently&l=c2"
+  "en": "nostalgia",
+  "ru": "ностальгия, тоска",
+  "ipa": "/nɑˈstæld͡ʒə/",
+  "pos": "noun",
+  "ex": "Seeing food at camp similar to his mother's cooking sent a wave of nostalgia through him.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=nostalgia&l=c2"
 }

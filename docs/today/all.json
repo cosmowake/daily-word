@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-24",
-      "hour": 0,
+      "hour": 12,
       "level": "A1",
-      "en": "match",
-      "ru": "матч, спичка, совпадать",
-      "ipa": "/mæt͡ʃ/",
-      "pos": "noun/verb",
-      "ex": "My local team are playing in a match against their arch-rivals today.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=match&l=a1"
+      "en": "role",
+      "ru": "роль",
+      "ipa": "/roʊl/",
+      "pos": "noun",
+      "ex": "My neighbor was the lead role in last year's village play.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=role&l=a1"
     },
     "a2": {
       "date": "2026-12-24",
-      "hour": 0,
+      "hour": 12,
       "level": "A2",
-      "en": "attention",
-      "ru": "внимание",
-      "ipa": "/əˈtɛn.ʃn̩/",
-      "pos": "noun",
-      "ex": "Please direct your attention to the following words.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=attention&l=a2"
+      "en": "next",
+      "ru": "затем, далее",
+      "ipa": "/nɛkst/",
+      "pos": "adverb",
+      "ex": "They live in the next closest house.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=next&l=a2"
     },
     "b1": {
       "date": "2026-12-24",
-      "hour": 0,
+      "hour": 12,
       "level": "B1",
-      "en": "wherever",
-      "ru": "где бы ни, везде",
-      "ipa": "/(h)wɛrˈɛvɚ/",
-      "pos": "conjunction",
-      "ex": "Wherever you go, I’ll find you.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=wherever&l=b1"
+      "en": "photocopy",
+      "ru": "ксерокопия, фотокопия",
+      "ipa": "/ˈfəʊtəˌkɒpi/",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=photocopy&l=b1"
     },
     "b2": {
       "date": "2026-12-24",
-      "hour": 0,
+      "hour": 12,
       "level": "B2",
-      "en": "rim",
-      "ru": "край, обод",
-      "ipa": "/rɪm/",
+      "en": "leash",
+      "ru": "поводок, привязь",
+      "ipa": "/liːʃ/",
       "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=rim&l=b2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=leash&l=b2"
     },
     "c1": {
       "date": "2026-12-24",
-      "hour": 0,
+      "hour": 12,
       "level": "C1",
-      "en": "screenwriter",
-      "ru": "сценарист, кинодраматург",
-      "ipa": "",
+      "en": "extravagance",
+      "ru": "расточительство, транжирство",
+      "ipa": "/ɪkˈstrævəɡən(t)s/",
       "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=screenwriter&l=c1"
+      "ex": "That luxury car is an extravagance you can't afford.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=extravagance&l=c1"
     },
     "c2": {
       "date": "2026-12-24",
-      "hour": 0,
+      "hour": 12,
       "level": "C2",
-      "en": "cogently",
-      "ru": "убедительно",
-      "ipa": "/ˈkəʊ.dʒn̩t.li/",
-      "pos": "adverb",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=cogently&l=c2"
+      "en": "nostalgia",
+      "ru": "ностальгия, тоска",
+      "ipa": "/nɑˈstæld͡ʒə/",
+      "pos": "noun",
+      "ex": "Seeing food at camp similar to his mother's cooking sent a wave of nostalgia through him.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=nostalgia&l=c2"
     }
   },
   "schedule": {

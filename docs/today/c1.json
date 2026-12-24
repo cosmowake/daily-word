@@ -1,11 +1,11 @@
 {
   "date": "2026-12-24",
-  "hour": 0,
+  "hour": 12,
   "level": "C1",
-  "en": "screenwriter",
-  "ru": "сценарист, кинодраматург",
-  "ipa": "",
+  "en": "extravagance",
+  "ru": "расточительство, транжирство",
+  "ipa": "/ɪkˈstrævəɡən(t)s/",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=screenwriter&l=c1"
+  "ex": "That luxury car is an extravagance you can't afford.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=extravagance&l=c1"
 }

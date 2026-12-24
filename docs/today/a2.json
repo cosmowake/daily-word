@@ -1,11 +1,11 @@
 {
   "date": "2026-12-24",
-  "hour": 0,
+  "hour": 12,
   "level": "A2",
-  "en": "attention",
-  "ru": "внимание",
-  "ipa": "/əˈtɛn.ʃn̩/",
-  "pos": "noun",
-  "ex": "Please direct your attention to the following words.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=attention&l=a2"
+  "en": "next",
+  "ru": "затем, далее",
+  "ipa": "/nɛkst/",
+  "pos": "adverb",
+  "ex": "They live in the next closest house.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=next&l=a2"
 }
