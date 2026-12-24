@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-23",
-  "hour": 18,
+  "date": "2026-12-24",
+  "hour": 0,
   "level": "A2",
-  "en": "encourage",
-  "ru": "ободрять, поощрять",
-  "ipa": "/ɪnˈkʌr.ɪd͡ʒ/",
-  "pos": "verb",
-  "ex": "I encouraged him during his race.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=encourage&l=a2"
+  "en": "attention",
+  "ru": "внимание",
+  "ipa": "/əˈtɛn.ʃn̩/",
+  "pos": "noun",
+  "ex": "Please direct your attention to the following words.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=attention&l=a2"
 }

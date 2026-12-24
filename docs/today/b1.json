@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-23",
-  "hour": 18,
+  "date": "2026-12-24",
+  "hour": 0,
   "level": "B1",
-  "en": "charm",
-  "ru": "обаяние, амулет",
-  "ipa": "/t͡ʃɑrm/",
-  "pos": "noun",
-  "ex": "The old town has a lot of charm.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=charm&l=b1"
+  "en": "wherever",
+  "ru": "где бы ни, везде",
+  "ipa": "/(h)wɛrˈɛvɚ/",
+  "pos": "conjunction",
+  "ex": "Wherever you go, I’ll find you.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=wherever&l=b1"
 }

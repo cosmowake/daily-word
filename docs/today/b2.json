@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-23",
-  "hour": 18,
+  "date": "2026-12-24",
+  "hour": 0,
   "level": "B2",
-  "en": "grip",
-  "ru": "захват, ручка, хватать",
-  "ipa": "/ˈɡrɪp/",
-  "pos": "noun/verb",
-  "ex": "It's good to have a firm grip when shaking hands.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=grip&l=b2"
+  "en": "rim",
+  "ru": "край, обод",
+  "ipa": "/rɪm/",
+  "pos": "noun",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=rim&l=b2"
 }
