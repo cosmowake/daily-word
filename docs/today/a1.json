@@ -1,11 +1,11 @@
 {
   "date": "2026-12-24",
-  "hour": 12,
+  "hour": 18,
   "level": "A1",
-  "en": "role",
-  "ru": "роль",
-  "ipa": "/roʊl/",
+  "en": "factory",
+  "ru": "фабрика, завод",
+  "ipa": "/ˈfæk.tɚ.i/",
   "pos": "noun",
-  "ex": "My neighbor was the lead role in last year's village play.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=role&l=a1"
+  "ex": "History has shown that, even without cheap labor, factories run perfectly well.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=factory&l=a1"
 }

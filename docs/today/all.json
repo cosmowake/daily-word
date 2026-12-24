@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-24",
-      "hour": 12,
+      "hour": 18,
       "level": "A1",
-      "en": "role",
-      "ru": "роль",
-      "ipa": "/roʊl/",
+      "en": "factory",
+      "ru": "фабрика, завод",
+      "ipa": "/ˈfæk.tɚ.i/",
       "pos": "noun",
-      "ex": "My neighbor was the lead role in last year's village play.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=role&l=a1"
+      "ex": "History has shown that, even without cheap labor, factories run perfectly well.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=factory&l=a1"
     },
     "a2": {
       "date": "2026-12-24",
-      "hour": 12,
+      "hour": 18,
       "level": "A2",
-      "en": "next",
-      "ru": "затем, далее",
-      "ipa": "/nɛkst/",
-      "pos": "adverb",
-      "ex": "They live in the next closest house.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=next&l=a2"
+      "en": "explanation",
+      "ru": "объяснение, разъяснение",
+      "ipa": "/ˌɛkspləˈneɪʃən/",
+      "pos": "noun",
+      "ex": "The explanation was long and drawn-out.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=explanation&l=a2"
     },
     "b1": {
       "date": "2026-12-24",
-      "hour": 12,
+      "hour": 18,
       "level": "B1",
-      "en": "photocopy",
-      "ru": "ксерокопия, фотокопия",
-      "ipa": "/ˈfəʊtəˌkɒpi/",
+      "en": "ironing",
+      "ru": "глаженье, утюжка",
+      "ipa": "",
       "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=photocopy&l=b1"
+      "ex": "I hate ironing.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ironing&l=b1"
     },
     "b2": {
       "date": "2026-12-24",
-      "hour": 12,
+      "hour": 18,
       "level": "B2",
-      "en": "leash",
-      "ru": "поводок, привязь",
-      "ipa": "/liːʃ/",
+      "en": "swan",
+      "ru": "лебедь",
+      "ipa": "/swɑn/",
       "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=leash&l=b2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=swan&l=b2"
     },
     "c1": {
       "date": "2026-12-24",
-      "hour": 12,
+      "hour": 18,
       "level": "C1",
-      "en": "extravagance",
-      "ru": "расточительство, транжирство",
-      "ipa": "/ɪkˈstrævəɡən(t)s/",
-      "pos": "noun",
-      "ex": "That luxury car is an extravagance you can't afford.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=extravagance&l=c1"
+      "en": "candid",
+      "ru": "откровенный, беспристрастный, естественный",
+      "ipa": "/ˈkæn.dɪd/",
+      "pos": "adjective",
+      "ex": "a surprisingly candid admission of guilt",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=candid&l=c1"
     },
     "c2": {
       "date": "2026-12-24",
-      "hour": 12,
+      "hour": 18,
       "level": "C2",
-      "en": "nostalgia",
-      "ru": "ностальгия, тоска",
-      "ipa": "/nɑˈstæld͡ʒə/",
-      "pos": "noun",
-      "ex": "Seeing food at camp similar to his mother's cooking sent a wave of nostalgia through him.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=nostalgia&l=c2"
+      "en": "spuriously",
+      "ru": "ложно, мнимо",
+      "ipa": "",
+      "pos": "adverb",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=spuriously&l=c2"
     }
   },
   "schedule": {

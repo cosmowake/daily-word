@@ -1,11 +1,11 @@
 {
   "date": "2026-12-24",
-  "hour": 12,
+  "hour": 18,
   "level": "A2",
-  "en": "next",
-  "ru": "затем, далее",
-  "ipa": "/nɛkst/",
-  "pos": "adverb",
-  "ex": "They live in the next closest house.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=next&l=a2"
+  "en": "explanation",
+  "ru": "объяснение, разъяснение",
+  "ipa": "/ˌɛkspləˈneɪʃən/",
+  "pos": "noun",
+  "ex": "The explanation was long and drawn-out.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=explanation&l=a2"
 }

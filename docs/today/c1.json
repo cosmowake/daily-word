@@ -1,11 +1,11 @@
 {
   "date": "2026-12-24",
-  "hour": 12,
+  "hour": 18,
   "level": "C1",
-  "en": "extravagance",
-  "ru": "расточительство, транжирство",
-  "ipa": "/ɪkˈstrævəɡən(t)s/",
-  "pos": "noun",
-  "ex": "That luxury car is an extravagance you can't afford.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=extravagance&l=c1"
+  "en": "candid",
+  "ru": "откровенный, беспристрастный, естественный",
+  "ipa": "/ˈkæn.dɪd/",
+  "pos": "adjective",
+  "ex": "a surprisingly candid admission of guilt",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=candid&l=c1"
 }

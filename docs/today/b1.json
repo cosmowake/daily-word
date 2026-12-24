@@ -1,11 +1,11 @@
 {
   "date": "2026-12-24",
-  "hour": 12,
+  "hour": 18,
   "level": "B1",
-  "en": "photocopy",
-  "ru": "ксерокопия, фотокопия",
-  "ipa": "/ˈfəʊtəˌkɒpi/",
+  "en": "ironing",
+  "ru": "глаженье, утюжка",
+  "ipa": "",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=photocopy&l=b1"
+  "ex": "I hate ironing.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ironing&l=b1"
 }
