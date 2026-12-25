@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "hour": 12,
+  "hour": 18,
   "level": "C2",
-  "en": "lurid",
-  "ru": "страшный, мертвенно-бледный, желтоватый",
-  "ipa": "/ˈlʊrɪd/",
-  "pos": "adjective",
-  "ex": "The accident was described with lurid detail.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lurid&l=c2"
+  "en": "relegate",
+  "ru": "ссылать, низводить, отсылать",
+  "ipa": "/ˈrɛlɪˌɡeɪt/",
+  "pos": "verb",
+  "ex": "Her bright ideas were relegated to \"tosh\" by her manager.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=relegate&l=c2"
 }

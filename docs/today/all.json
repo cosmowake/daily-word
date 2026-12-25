@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-25",
-      "hour": 12,
+      "hour": 18,
       "level": "A1",
-      "en": "bean",
-      "ru": "боб, фасоль",
-      "ipa": "/ˈbi(ː)n/",
+      "en": "poem",
+      "ru": "стихотворение, поэма",
+      "ipa": "/ˈpoʊ.əm/",
       "pos": "noun",
-      "ex": "Green beans, also called French beans, can be pickled.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=bean&l=a1"
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=poem&l=a1"
     },
     "a2": {
       "date": "2026-12-25",
-      "hour": 12,
+      "hour": 18,
       "level": "A2",
-      "en": "pal",
-      "ru": "приятель, дружок",
-      "ipa": "/pæl/",
-      "pos": "noun",
-      "ex": "Little Timmy's out playing with his pals.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pal&l=a2"
+      "en": "fit",
+      "ru": "подходящий, подходить, припадок",
+      "ipa": "/fɪt/",
+      "pos": "adjective/verb/noun",
+      "ex": "You have nothing to say about it. I'll do exactly as I see fit.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fit&l=a2"
     },
     "b1": {
       "date": "2026-12-25",
-      "hour": 12,
+      "hour": 18,
       "level": "B1",
-      "en": "worn",
-      "ru": "изношенный, потёртый",
-      "ipa": "/worn/",
+      "en": "sour",
+      "ru": "кислый",
+      "ipa": "/ˈsaʊ.ɚ/",
       "pos": "adjective",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=worn&l=b1"
+      "ex": "Lemons have a sour taste.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sour&l=b1"
     },
     "b2": {
       "date": "2026-12-25",
-      "hour": 12,
+      "hour": 18,
       "level": "B2",
-      "en": "walker",
-      "ru": "ходок, пешеход",
-      "ipa": "/ˈwɔkɚ/",
-      "pos": "noun",
-      "ex": "The park was full of morning walkers enjoying the fresh air.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=walker&l=b2"
+      "en": "flee",
+      "ru": "убегать, удирать",
+      "ipa": "/ˈfliː/",
+      "pos": "verb",
+      "ex": "The prisoner tried to flee, but was caught by the guards.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=flee&l=b2"
     },
     "c1": {
       "date": "2026-12-25",
-      "hour": 12,
+      "hour": 18,
       "level": "C1",
-      "en": "gusto",
-      "ru": "азарт, пыл",
-      "ipa": "/ˈɡʌstoʊ/",
+      "en": "constraint",
+      "ru": "ограничение",
+      "ipa": "/kənˈstreɪnt/",
       "pos": "noun",
-      "ex": "He sang with more gusto than talent.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=gusto&l=c1"
+      "ex": "They confessed, but only under severe constraint.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=constraint&l=c1"
     },
     "c2": {
       "date": "2026-12-25",
-      "hour": 12,
+      "hour": 18,
       "level": "C2",
-      "en": "lurid",
-      "ru": "страшный, мертвенно-бледный, желтоватый",
-      "ipa": "/ˈlʊrɪd/",
-      "pos": "adjective",
-      "ex": "The accident was described with lurid detail.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lurid&l=c2"
+      "en": "relegate",
+      "ru": "ссылать, низводить, отсылать",
+      "ipa": "/ˈrɛlɪˌɡeɪt/",
+      "pos": "verb",
+      "ex": "Her bright ideas were relegated to \"tosh\" by her manager.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=relegate&l=c2"
     }
   },
   "schedule": {

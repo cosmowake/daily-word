@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "hour": 12,
+  "hour": 18,
   "level": "C1",
-  "en": "gusto",
-  "ru": "азарт, пыл",
-  "ipa": "/ˈɡʌstoʊ/",
+  "en": "constraint",
+  "ru": "ограничение",
+  "ipa": "/kənˈstreɪnt/",
   "pos": "noun",
-  "ex": "He sang with more gusto than talent.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=gusto&l=c1"
+  "ex": "They confessed, but only under severe constraint.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=constraint&l=c1"
 }

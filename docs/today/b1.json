@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "hour": 12,
+  "hour": 18,
   "level": "B1",
-  "en": "worn",
-  "ru": "изношенный, потёртый",
-  "ipa": "/worn/",
+  "en": "sour",
+  "ru": "кислый",
+  "ipa": "/ˈsaʊ.ɚ/",
   "pos": "adjective",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=worn&l=b1"
+  "ex": "Lemons have a sour taste.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sour&l=b1"
 }
