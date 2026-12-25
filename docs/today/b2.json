@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "hour": 0,
+  "hour": 12,
   "level": "B2",
-  "en": "determiner",
-  "ru": "определяющее слово, детерминатив",
-  "ipa": "/dɪˈtɝ.mɪ.nɚ/",
+  "en": "walker",
+  "ru": "ходок, пешеход",
+  "ipa": "/ˈwɔkɚ/",
   "pos": "noun",
-  "ex": "In quality management, the determiners of quality sometimes differ across use cases.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=determiner&l=b2"
+  "ex": "The park was full of morning walkers enjoying the fresh air.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=walker&l=b2"
 }

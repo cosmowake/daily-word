@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-25",
-      "hour": 0,
+      "hour": 12,
       "level": "A1",
-      "en": "tomorrow",
-      "ru": "завтра",
-      "ipa": "/təˈmɑroʊ/",
-      "pos": "adverb/noun",
-      "ex": "If you don’t get your life on track today, you’re going to be very sorry tomorrow.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=tomorrow&l=a1"
+      "en": "bean",
+      "ru": "боб, фасоль",
+      "ipa": "/ˈbi(ː)n/",
+      "pos": "noun",
+      "ex": "Green beans, also called French beans, can be pickled.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=bean&l=a1"
     },
     "a2": {
       "date": "2026-12-25",
-      "hour": 0,
+      "hour": 12,
       "level": "A2",
-      "en": "beginner",
-      "ru": "начинающий, новичок",
-      "ipa": "/bəˈɡɪnɚ/",
+      "en": "pal",
+      "ru": "приятель, дружок",
+      "ipa": "/pæl/",
       "pos": "noun",
-      "ex": "I'm new to learning Finnish: I'm just a beginner.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=beginner&l=a2"
+      "ex": "Little Timmy's out playing with his pals.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pal&l=a2"
     },
     "b1": {
       "date": "2026-12-25",
-      "hour": 0,
+      "hour": 12,
       "level": "B1",
-      "en": "eternity",
-      "ru": "вечность",
-      "ipa": "/əˈtɜrnəti/",
-      "pos": "noun",
-      "ex": "It's been an eternity since we last saw each other.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=eternity&l=b1"
+      "en": "worn",
+      "ru": "изношенный, потёртый",
+      "ipa": "/worn/",
+      "pos": "adjective",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=worn&l=b1"
     },
     "b2": {
       "date": "2026-12-25",
-      "hour": 0,
+      "hour": 12,
       "level": "B2",
-      "en": "determiner",
-      "ru": "определяющее слово, детерминатив",
-      "ipa": "/dɪˈtɝ.mɪ.nɚ/",
+      "en": "walker",
+      "ru": "ходок, пешеход",
+      "ipa": "/ˈwɔkɚ/",
       "pos": "noun",
-      "ex": "In quality management, the determiners of quality sometimes differ across use cases.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=determiner&l=b2"
+      "ex": "The park was full of morning walkers enjoying the fresh air.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=walker&l=b2"
     },
     "c1": {
       "date": "2026-12-25",
-      "hour": 0,
+      "hour": 12,
       "level": "C1",
-      "en": "succulent",
-      "ru": "суккулент, сочный",
-      "ipa": "/ˈsʌkjələnt/",
-      "pos": "noun/adjective",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=succulent&l=c1"
+      "en": "gusto",
+      "ru": "азарт, пыл",
+      "ipa": "/ˈɡʌstoʊ/",
+      "pos": "noun",
+      "ex": "He sang with more gusto than talent.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=gusto&l=c1"
     },
     "c2": {
       "date": "2026-12-25",
-      "hour": 0,
+      "hour": 12,
       "level": "C2",
-      "en": "austerely",
-      "ru": "строго, аскетично",
-      "ipa": "/ɔˈstirli/",
-      "pos": "adverb",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=austerely&l=c2"
+      "en": "lurid",
+      "ru": "страшный, мертвенно-бледный, желтоватый",
+      "ipa": "/ˈlʊrɪd/",
+      "pos": "adjective",
+      "ex": "The accident was described with lurid detail.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lurid&l=c2"
     }
   },
   "schedule": {

@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "hour": 0,
+  "hour": 12,
   "level": "A2",
-  "en": "beginner",
-  "ru": "начинающий, новичок",
-  "ipa": "/bəˈɡɪnɚ/",
+  "en": "pal",
+  "ru": "приятель, дружок",
+  "ipa": "/pæl/",
   "pos": "noun",
-  "ex": "I'm new to learning Finnish: I'm just a beginner.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=beginner&l=a2"
+  "ex": "Little Timmy's out playing with his pals.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pal&l=a2"
 }

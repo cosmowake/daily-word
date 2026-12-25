@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "hour": 0,
+  "hour": 12,
   "level": "C2",
-  "en": "austerely",
-  "ru": "строго, аскетично",
-  "ipa": "/ɔˈstirli/",
-  "pos": "adverb",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=austerely&l=c2"
+  "en": "lurid",
+  "ru": "страшный, мертвенно-бледный, желтоватый",
+  "ipa": "/ˈlʊrɪd/",
+  "pos": "adjective",
+  "ex": "The accident was described with lurid detail.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lurid&l=c2"
 }

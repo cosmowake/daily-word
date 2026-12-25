@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "hour": 0,
+  "hour": 12,
   "level": "C1",
-  "en": "succulent",
-  "ru": "суккулент, сочный",
-  "ipa": "/ˈsʌkjələnt/",
-  "pos": "noun/adjective",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=succulent&l=c1"
+  "en": "gusto",
+  "ru": "азарт, пыл",
+  "ipa": "/ˈɡʌstoʊ/",
+  "pos": "noun",
+  "ex": "He sang with more gusto than talent.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=gusto&l=c1"
 }

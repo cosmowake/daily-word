@@ -1,11 +1,11 @@
 {
   "date": "2026-12-25",
-  "hour": 0,
+  "hour": 12,
   "level": "B1",
-  "en": "eternity",
-  "ru": "вечность",
-  "ipa": "/əˈtɜrnəti/",
-  "pos": "noun",
-  "ex": "It's been an eternity since we last saw each other.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=eternity&l=b1"
+  "en": "worn",
+  "ru": "изношенный, потёртый",
+  "ipa": "/worn/",
+  "pos": "adjective",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=worn&l=b1"
 }
