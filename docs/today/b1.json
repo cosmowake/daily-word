@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-24",
-  "hour": 18,
+  "date": "2026-12-25",
+  "hour": 0,
   "level": "B1",
-  "en": "ironing",
-  "ru": "глаженье, утюжка",
-  "ipa": "",
+  "en": "eternity",
+  "ru": "вечность",
+  "ipa": "/əˈtɜrnəti/",
   "pos": "noun",
-  "ex": "I hate ironing.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ironing&l=b1"
+  "ex": "It's been an eternity since we last saw each other.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=eternity&l=b1"
 }

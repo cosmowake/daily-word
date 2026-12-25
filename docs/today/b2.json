@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-24",
-  "hour": 18,
+  "date": "2026-12-25",
+  "hour": 0,
   "level": "B2",
-  "en": "swan",
-  "ru": "лебедь",
-  "ipa": "/swɑn/",
+  "en": "determiner",
+  "ru": "определяющее слово, детерминатив",
+  "ipa": "/dɪˈtɝ.mɪ.nɚ/",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=swan&l=b2"
+  "ex": "In quality management, the determiners of quality sometimes differ across use cases.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=determiner&l=b2"
 }

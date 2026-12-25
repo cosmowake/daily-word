@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-24",
-  "hour": 18,
+  "date": "2026-12-25",
+  "hour": 0,
   "level": "A1",
-  "en": "factory",
-  "ru": "фабрика, завод",
-  "ipa": "/ˈfæk.tɚ.i/",
-  "pos": "noun",
-  "ex": "History has shown that, even without cheap labor, factories run perfectly well.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=factory&l=a1"
+  "en": "tomorrow",
+  "ru": "завтра",
+  "ipa": "/təˈmɑroʊ/",
+  "pos": "adverb/noun",
+  "ex": "If you don’t get your life on track today, you’re going to be very sorry tomorrow.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=tomorrow&l=a1"
 }
