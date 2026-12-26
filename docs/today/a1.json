@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
-  "hour": 12,
+  "hour": 18,
   "level": "A1",
-  "en": "hill",
-  "ru": "холм, горка",
-  "ipa": "/hɪl/",
+  "en": "activity",
+  "ru": "деятельность, действие, дело",
+  "ipa": "/ækˈtɪv.ə.ti/",
   "pos": "noun",
-  "ex": "The park is sheltered from the wind by a hill to the east.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hill&l=a1"
+  "ex": "Pit row was abuzz with activity.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=activity&l=a1"
 }

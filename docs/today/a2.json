@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
-  "hour": 12,
+  "hour": 18,
   "level": "A2",
-  "en": "pilgrim",
-  "ru": "паломник, пилигрим",
-  "ipa": "/ˈpɪlɡrɪm/",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pilgrim&l=a2"
+  "en": "fully",
+  "ru": "полностью",
+  "ipa": "/ˈfʊli/",
+  "pos": "adverb",
+  "ex": "He is fully capable of meeting his responsibilities.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fully&l=a2"
 }

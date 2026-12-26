@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
-  "hour": 12,
+  "hour": 18,
   "level": "B1",
-  "en": "experiment",
-  "ru": "эксперимент, опыт, экспериментировать",
-  "ipa": "/ɪkˈspɛr.ə.mənt/",
-  "pos": "noun/verb",
-  "ex": "We're going to experiment on rats.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=experiment&l=b1"
+  "en": "comma",
+  "ru": "запятая",
+  "ipa": "/ˈkɒmə/",
+  "pos": "noun",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=comma&l=b1"
 }

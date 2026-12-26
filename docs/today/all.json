@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-26",
-      "hour": 12,
+      "hour": 18,
       "level": "A1",
-      "en": "hill",
-      "ru": "холм, горка",
-      "ipa": "/hɪl/",
+      "en": "activity",
+      "ru": "деятельность, действие, дело",
+      "ipa": "/ækˈtɪv.ə.ti/",
       "pos": "noun",
-      "ex": "The park is sheltered from the wind by a hill to the east.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hill&l=a1"
+      "ex": "Pit row was abuzz with activity.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=activity&l=a1"
     },
     "a2": {
       "date": "2026-12-26",
-      "hour": 12,
+      "hour": 18,
       "level": "A2",
-      "en": "pilgrim",
-      "ru": "паломник, пилигрим",
-      "ipa": "/ˈpɪlɡrɪm/",
-      "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pilgrim&l=a2"
+      "en": "fully",
+      "ru": "полностью",
+      "ipa": "/ˈfʊli/",
+      "pos": "adverb",
+      "ex": "He is fully capable of meeting his responsibilities.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fully&l=a2"
     },
     "b1": {
       "date": "2026-12-26",
-      "hour": 12,
+      "hour": 18,
       "level": "B1",
-      "en": "experiment",
-      "ru": "эксперимент, опыт, экспериментировать",
-      "ipa": "/ɪkˈspɛr.ə.mənt/",
-      "pos": "noun/verb",
-      "ex": "We're going to experiment on rats.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=experiment&l=b1"
+      "en": "comma",
+      "ru": "запятая",
+      "ipa": "/ˈkɒmə/",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=comma&l=b1"
     },
     "b2": {
       "date": "2026-12-26",
-      "hour": 12,
+      "hour": 18,
       "level": "B2",
-      "en": "innate",
-      "ru": "прирождённый, врождённый",
-      "ipa": "/ɪˈneɪt/",
-      "pos": "adjective",
-      "ex": "an innate anther",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=innate&l=b2"
+      "en": "spin",
+      "ru": "прясть, вертеться",
+      "ipa": "/spɪn/",
+      "pos": "verb",
+      "ex": "I spun myself around a few times.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=spin&l=b2"
     },
     "c1": {
       "date": "2026-12-26",
-      "hour": 12,
+      "hour": 18,
       "level": "C1",
-      "en": "insubordination",
-      "ru": "неподчинение, неповиновение",
-      "ipa": "/ˌɪn.səˌbɔːr.dɪˈneɪ.ʃən/",
-      "pos": "noun",
+      "en": "disquieting",
+      "ru": "тревожный, беспокоящий",
+      "ipa": "",
+      "pos": "adjective",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=insubordination&l=c1"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=disquieting&l=c1"
     },
     "c2": {
       "date": "2026-12-26",
-      "hour": 12,
+      "hour": 18,
       "level": "C2",
-      "en": "incongruity",
-      "ru": "несоответствие",
-      "ipa": "/ɪnkɑŋˈɡruɪti/",
+      "en": "posterity",
+      "ru": "потомство",
+      "ipa": "/pɒˈstɛrɪti/",
       "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=incongruity&l=c2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=posterity&l=c2"
     }
   },
   "schedule": {

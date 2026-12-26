@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
-  "hour": 12,
+  "hour": 18,
   "level": "B2",
-  "en": "innate",
-  "ru": "прирождённый, врождённый",
-  "ipa": "/ɪˈneɪt/",
-  "pos": "adjective",
-  "ex": "an innate anther",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=innate&l=b2"
+  "en": "spin",
+  "ru": "прясть, вертеться",
+  "ipa": "/spɪn/",
+  "pos": "verb",
+  "ex": "I spun myself around a few times.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=spin&l=b2"
 }
