@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
-  "hour": 0,
+  "hour": 12,
   "level": "B1",
-  "en": "policy",
-  "ru": "политика, линия",
-  "ipa": "/ˈpɑ.lə.si/",
-  "pos": "noun",
-  "ex": "The Communist Party has a policy of returning power to the workers.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=policy&l=b1"
+  "en": "experiment",
+  "ru": "эксперимент, опыт, экспериментировать",
+  "ipa": "/ɪkˈspɛr.ə.mənt/",
+  "pos": "noun/verb",
+  "ex": "We're going to experiment on rats.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=experiment&l=b1"
 }

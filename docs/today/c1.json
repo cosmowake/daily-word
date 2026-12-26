@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
-  "hour": 0,
+  "hour": 12,
   "level": "C1",
-  "en": "unplug",
-  "ru": "отсоединять, отключать",
-  "ipa": "/ʌnˈplʌɡ/",
-  "pos": "verb",
-  "ex": "To save electricity, I unplug my computer when I am not at home.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unplug&l=c1"
+  "en": "insubordination",
+  "ru": "неподчинение, неповиновение",
+  "ipa": "/ˌɪn.səˌbɔːr.dɪˈneɪ.ʃən/",
+  "pos": "noun",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=insubordination&l=c1"
 }

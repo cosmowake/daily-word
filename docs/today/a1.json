@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
-  "hour": 0,
+  "hour": 12,
   "level": "A1",
-  "en": "dictionary",
-  "ru": "словарь, лексикон",
-  "ipa": "/ˈdɪk.ʃəˌnɛ.ri/",
+  "en": "hill",
+  "ru": "холм, горка",
+  "ipa": "/hɪl/",
   "pos": "noun",
-  "ex": "If you want to know the meaning of a word, look it up in the dictionary.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=dictionary&l=a1"
+  "ex": "The park is sheltered from the wind by a hill to the east.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hill&l=a1"
 }

@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-26",
-      "hour": 0,
+      "hour": 12,
       "level": "A1",
-      "en": "dictionary",
-      "ru": "словарь, лексикон",
-      "ipa": "/ˈdɪk.ʃəˌnɛ.ri/",
+      "en": "hill",
+      "ru": "холм, горка",
+      "ipa": "/hɪl/",
       "pos": "noun",
-      "ex": "If you want to know the meaning of a word, look it up in the dictionary.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=dictionary&l=a1"
+      "ex": "The park is sheltered from the wind by a hill to the east.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hill&l=a1"
     },
     "a2": {
       "date": "2026-12-26",
-      "hour": 0,
+      "hour": 12,
       "level": "A2",
-      "en": "branch",
-      "ru": "ветвь",
-      "ipa": "/brænt͡ʃ/",
-      "pos": "noun/verb",
-      "ex": "Our main branch is downtown, and we have branches in all major suburbs.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=branch&l=a2"
+      "en": "pilgrim",
+      "ru": "паломник, пилигрим",
+      "ipa": "/ˈpɪlɡrɪm/",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pilgrim&l=a2"
     },
     "b1": {
       "date": "2026-12-26",
-      "hour": 0,
+      "hour": 12,
       "level": "B1",
-      "en": "policy",
-      "ru": "политика, линия",
-      "ipa": "/ˈpɑ.lə.si/",
-      "pos": "noun",
-      "ex": "The Communist Party has a policy of returning power to the workers.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=policy&l=b1"
+      "en": "experiment",
+      "ru": "эксперимент, опыт, экспериментировать",
+      "ipa": "/ɪkˈspɛr.ə.mənt/",
+      "pos": "noun/verb",
+      "ex": "We're going to experiment on rats.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=experiment&l=b1"
     },
     "b2": {
       "date": "2026-12-26",
-      "hour": 0,
+      "hour": 12,
       "level": "B2",
-      "en": "rebellious",
-      "ru": "мятежный, повстанческий",
-      "ipa": "/rəˈbɛliəs/",
+      "en": "innate",
+      "ru": "прирождённый, врождённый",
+      "ipa": "/ɪˈneɪt/",
       "pos": "adjective",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=rebellious&l=b2"
+      "ex": "an innate anther",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=innate&l=b2"
     },
     "c1": {
       "date": "2026-12-26",
-      "hour": 0,
+      "hour": 12,
       "level": "C1",
-      "en": "unplug",
-      "ru": "отсоединять, отключать",
-      "ipa": "/ʌnˈplʌɡ/",
-      "pos": "verb",
-      "ex": "To save electricity, I unplug my computer when I am not at home.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unplug&l=c1"
+      "en": "insubordination",
+      "ru": "неподчинение, неповиновение",
+      "ipa": "/ˌɪn.səˌbɔːr.dɪˈneɪ.ʃən/",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=insubordination&l=c1"
     },
     "c2": {
       "date": "2026-12-26",
-      "hour": 0,
+      "hour": 12,
       "level": "C2",
-      "en": "zoologist",
-      "ru": "зоолог",
-      "ipa": "/zoʊˈɑləd͡ʒɪst/",
+      "en": "incongruity",
+      "ru": "несоответствие",
+      "ipa": "/ɪnkɑŋˈɡruɪti/",
       "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=zoologist&l=c2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=incongruity&l=c2"
     }
   },
   "schedule": {
