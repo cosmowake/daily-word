@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-25",
-  "hour": 18,
+  "date": "2026-12-26",
+  "hour": 0,
   "level": "A1",
-  "en": "poem",
-  "ru": "стихотворение, поэма",
-  "ipa": "/ˈpoʊ.əm/",
+  "en": "dictionary",
+  "ru": "словарь, лексикон",
+  "ipa": "/ˈdɪk.ʃəˌnɛ.ri/",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=poem&l=a1"
+  "ex": "If you want to know the meaning of a word, look it up in the dictionary.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=dictionary&l=a1"
 }

@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-25",
-  "hour": 18,
+  "date": "2026-12-26",
+  "hour": 0,
   "level": "B2",
-  "en": "flee",
-  "ru": "убегать, удирать",
-  "ipa": "/ˈfliː/",
-  "pos": "verb",
-  "ex": "The prisoner tried to flee, but was caught by the guards.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=flee&l=b2"
+  "en": "rebellious",
+  "ru": "мятежный, повстанческий",
+  "ipa": "/rəˈbɛliəs/",
+  "pos": "adjective",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=rebellious&l=b2"
 }

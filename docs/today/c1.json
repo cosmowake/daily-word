@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-25",
-  "hour": 18,
+  "date": "2026-12-26",
+  "hour": 0,
   "level": "C1",
-  "en": "constraint",
-  "ru": "ограничение",
-  "ipa": "/kənˈstreɪnt/",
-  "pos": "noun",
-  "ex": "They confessed, but only under severe constraint.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=constraint&l=c1"
+  "en": "unplug",
+  "ru": "отсоединять, отключать",
+  "ipa": "/ʌnˈplʌɡ/",
+  "pos": "verb",
+  "ex": "To save electricity, I unplug my computer when I am not at home.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=unplug&l=c1"
 }

@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-25",
-  "hour": 18,
+  "date": "2026-12-26",
+  "hour": 0,
   "level": "A2",
-  "en": "fit",
-  "ru": "подходящий, подходить, припадок",
-  "ipa": "/fɪt/",
-  "pos": "adjective/verb/noun",
-  "ex": "You have nothing to say about it. I'll do exactly as I see fit.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fit&l=a2"
+  "en": "branch",
+  "ru": "ветвь",
+  "ipa": "/brænt͡ʃ/",
+  "pos": "noun/verb",
+  "ex": "Our main branch is downtown, and we have branches in all major suburbs.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=branch&l=a2"
 }

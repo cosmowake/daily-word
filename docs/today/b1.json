@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-25",
-  "hour": 18,
+  "date": "2026-12-26",
+  "hour": 0,
   "level": "B1",
-  "en": "sour",
-  "ru": "кислый",
-  "ipa": "/ˈsaʊ.ɚ/",
-  "pos": "adjective",
-  "ex": "Lemons have a sour taste.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sour&l=b1"
+  "en": "policy",
+  "ru": "политика, линия",
+  "ipa": "/ˈpɑ.lə.si/",
+  "pos": "noun",
+  "ex": "The Communist Party has a policy of returning power to the workers.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=policy&l=b1"
 }
