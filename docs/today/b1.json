@@ -1,11 +1,11 @@
 {
   "date": "2026-12-27",
-  "hour": 0,
+  "hour": 12,
   "level": "B1",
-  "en": "aboard",
-  "ru": "на борту",
-  "ipa": "/əˈbɔrd/",
-  "pos": "adverb/preposition",
-  "ex": "We all climbed aboard.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=aboard&l=b1"
+  "en": "pottery",
+  "ru": "гончарные изделия",
+  "ipa": "/ˈpɑtəri/",
+  "pos": "noun",
+  "ex": "The shelves were lined with pottery of all shapes and sizes.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pottery&l=b1"
 }

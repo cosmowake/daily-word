@@ -1,11 +1,11 @@
 {
   "date": "2026-12-27",
-  "hour": 0,
+  "hour": 12,
   "level": "A2",
-  "en": "certain",
-  "ru": "уверенный, некоторый",
-  "ipa": "/ˈsɝ.tən/",
-  "pos": "adjective",
-  "ex": "I was certain of my decision.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=certain&l=a2"
+  "en": "predict",
+  "ru": "предсказывать",
+  "ipa": "/prɪˈdɪkt/",
+  "pos": "verb",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=predict&l=a2"
 }

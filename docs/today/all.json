@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-27",
-      "hour": 0,
+      "hour": 12,
       "level": "A1",
-      "en": "only",
-      "ru": "единственный, только",
-      "ipa": "/ˈoʊn.li/",
-      "pos": "adjective/adverb",
-      "ex": "He is the only doctor for miles.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=only&l=a1"
+      "en": "smile",
+      "ru": "улыбка, улыбаться",
+      "ipa": "/ˈsmaɪl/",
+      "pos": "noun/verb",
+      "ex": "She's got a perfect smile.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=smile&l=a1"
     },
     "a2": {
       "date": "2026-12-27",
-      "hour": 0,
+      "hour": 12,
       "level": "A2",
-      "en": "certain",
-      "ru": "уверенный, некоторый",
-      "ipa": "/ˈsɝ.tən/",
-      "pos": "adjective",
-      "ex": "I was certain of my decision.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=certain&l=a2"
+      "en": "predict",
+      "ru": "предсказывать",
+      "ipa": "/prɪˈdɪkt/",
+      "pos": "verb",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=predict&l=a2"
     },
     "b1": {
       "date": "2026-12-27",
-      "hour": 0,
+      "hour": 12,
       "level": "B1",
-      "en": "aboard",
-      "ru": "на борту",
-      "ipa": "/əˈbɔrd/",
-      "pos": "adverb/preposition",
-      "ex": "We all climbed aboard.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=aboard&l=b1"
+      "en": "pottery",
+      "ru": "гончарные изделия",
+      "ipa": "/ˈpɑtəri/",
+      "pos": "noun",
+      "ex": "The shelves were lined with pottery of all shapes and sizes.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pottery&l=b1"
     },
     "b2": {
       "date": "2026-12-27",
-      "hour": 0,
+      "hour": 12,
       "level": "B2",
-      "en": "countrywide",
-      "ru": "общенациональный, по всей стране",
-      "ipa": "/ˌkʌn.triˈwaɪd/",
-      "pos": "adjective",
+      "en": "undoubtedly",
+      "ru": "несомненно",
+      "ipa": "/ʌnˈdaʊtɪdli/",
+      "pos": "adverb",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=countrywide&l=b2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=undoubtedly&l=b2"
     },
     "c1": {
       "date": "2026-12-27",
-      "hour": 0,
+      "hour": 12,
       "level": "C1",
-      "en": "alienate",
-      "ru": "отчуждать",
-      "ipa": "/ˈeɪ.li.ə.neɪt/",
-      "pos": "verb",
+      "en": "naivety",
+      "ru": "наивность",
+      "ipa": "/nɑːˈiːvti/",
+      "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=alienate&l=c1"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=naivety&l=c1"
     },
     "c2": {
       "date": "2026-12-27",
-      "hour": 0,
+      "hour": 12,
       "level": "C2",
-      "en": "torrential",
-      "ru": "проливной",
-      "ipa": "/tɔˈrɛn.t͡ʃəl/",
-      "pos": "adjective",
-      "ex": "There was a torrential downpour and we were all soaked.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=torrential&l=c2"
+      "en": "forlornly",
+      "ru": "одиноко, покинуто",
+      "ipa": "",
+      "pos": "adverb",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=forlornly&l=c2"
     }
   },
   "schedule": {

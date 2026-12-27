@@ -1,11 +1,11 @@
 {
   "date": "2026-12-27",
-  "hour": 0,
+  "hour": 12,
   "level": "A1",
-  "en": "only",
-  "ru": "единственный, только",
-  "ipa": "/ˈoʊn.li/",
-  "pos": "adjective/adverb",
-  "ex": "He is the only doctor for miles.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=only&l=a1"
+  "en": "smile",
+  "ru": "улыбка, улыбаться",
+  "ipa": "/ˈsmaɪl/",
+  "pos": "noun/verb",
+  "ex": "She's got a perfect smile.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=smile&l=a1"
 }
