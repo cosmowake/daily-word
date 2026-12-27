@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-26",
-  "hour": 18,
+  "date": "2026-12-27",
+  "hour": 0,
   "level": "A2",
-  "en": "fully",
-  "ru": "полностью",
-  "ipa": "/ˈfʊli/",
-  "pos": "adverb",
-  "ex": "He is fully capable of meeting his responsibilities.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fully&l=a2"
+  "en": "certain",
+  "ru": "уверенный, некоторый",
+  "ipa": "/ˈsɝ.tən/",
+  "pos": "adjective",
+  "ex": "I was certain of my decision.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=certain&l=a2"
 }

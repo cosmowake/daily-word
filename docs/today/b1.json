@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-26",
-  "hour": 18,
+  "date": "2026-12-27",
+  "hour": 0,
   "level": "B1",
-  "en": "comma",
-  "ru": "запятая",
-  "ipa": "/ˈkɒmə/",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=comma&l=b1"
+  "en": "aboard",
+  "ru": "на борту",
+  "ipa": "/əˈbɔrd/",
+  "pos": "adverb/preposition",
+  "ex": "We all climbed aboard.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=aboard&l=b1"
 }
