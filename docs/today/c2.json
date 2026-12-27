@@ -1,11 +1,11 @@
 {
   "date": "2026-12-27",
-  "hour": 12,
+  "hour": 18,
   "level": "C2",
-  "en": "forlornly",
-  "ru": "одиноко, покинуто",
-  "ipa": "",
-  "pos": "adverb",
+  "en": "moribund",
+  "ru": "умирающий, агонирующий",
+  "ipa": "/ˈmɔːrɪbʌnd/",
+  "pos": "adjective",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=forlornly&l=c2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=moribund&l=c2"
 }

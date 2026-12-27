@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-27",
-      "hour": 12,
+      "hour": 18,
       "level": "A1",
-      "en": "smile",
-      "ru": "улыбка, улыбаться",
-      "ipa": "/ˈsmaɪl/",
-      "pos": "noun/verb",
-      "ex": "She's got a perfect smile.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=smile&l=a1"
+      "en": "give",
+      "ru": "давать, дарить",
+      "ipa": "/ˈɡɪv/",
+      "pos": "verb",
+      "ex": "I gave him my coat.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=give&l=a1"
     },
     "a2": {
       "date": "2026-12-27",
-      "hour": 12,
+      "hour": 18,
       "level": "A2",
-      "en": "predict",
-      "ru": "предсказывать",
-      "ipa": "/prɪˈdɪkt/",
-      "pos": "verb",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=predict&l=a2"
+      "en": "guard",
+      "ru": "страж, охранник, беречь",
+      "ipa": "/ɡɑrd/",
+      "pos": "noun/verb",
+      "ex": "The president inspected the guard of honour.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=guard&l=a2"
     },
     "b1": {
       "date": "2026-12-27",
-      "hour": 12,
+      "hour": 18,
       "level": "B1",
-      "en": "pottery",
-      "ru": "гончарные изделия",
-      "ipa": "/ˈpɑtəri/",
-      "pos": "noun",
-      "ex": "The shelves were lined with pottery of all shapes and sizes.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pottery&l=b1"
+      "en": "lately",
+      "ru": "в последнее время, недавно",
+      "ipa": "/ˈleɪt.li/",
+      "pos": "adverb",
+      "ex": "I'd lately returned from Japan.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lately&l=b1"
     },
     "b2": {
       "date": "2026-12-27",
-      "hour": 12,
+      "hour": 18,
       "level": "B2",
-      "en": "undoubtedly",
-      "ru": "несомненно",
-      "ipa": "/ʌnˈdaʊtɪdli/",
-      "pos": "adverb",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=undoubtedly&l=b2"
+      "en": "ethic",
+      "ru": "этика, моральный принцип",
+      "ipa": "/ˈɛθ.ɪk/",
+      "pos": "noun",
+      "ex": "The Protestant work ethic.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ethic&l=b2"
     },
     "c1": {
       "date": "2026-12-27",
-      "hour": 12,
+      "hour": 18,
       "level": "C1",
-      "en": "naivety",
-      "ru": "наивность",
-      "ipa": "/nɑːˈiːvti/",
-      "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=naivety&l=c1"
+      "en": "facial",
+      "ru": "лицевой",
+      "ipa": "/ˈfeɪ.ʃəl/",
+      "pos": "adjective/noun",
+      "ex": "The facial constitutionality of the law is in question.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=facial&l=c1"
     },
     "c2": {
       "date": "2026-12-27",
-      "hour": 12,
+      "hour": 18,
       "level": "C2",
-      "en": "forlornly",
-      "ru": "одиноко, покинуто",
-      "ipa": "",
-      "pos": "adverb",
+      "en": "moribund",
+      "ru": "умирающий, агонирующий",
+      "ipa": "/ˈmɔːrɪbʌnd/",
+      "pos": "adjective",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=forlornly&l=c2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=moribund&l=c2"
     }
   },
   "schedule": {

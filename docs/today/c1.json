@@ -1,11 +1,11 @@
 {
   "date": "2026-12-27",
-  "hour": 12,
+  "hour": 18,
   "level": "C1",
-  "en": "naivety",
-  "ru": "наивность",
-  "ipa": "/nɑːˈiːvti/",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=naivety&l=c1"
+  "en": "facial",
+  "ru": "лицевой",
+  "ipa": "/ˈfeɪ.ʃəl/",
+  "pos": "adjective/noun",
+  "ex": "The facial constitutionality of the law is in question.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=facial&l=c1"
 }
