@@ -1,11 +1,11 @@
 {
   "date": "2026-12-28",
-  "hour": 0,
+  "hour": 12,
   "level": "A1",
-  "en": "white",
-  "ru": "белый",
-  "ipa": "/ˈwaɪt/",
-  "pos": "adjective/noun",
-  "ex": "Write in black ink on white paper.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=white&l=a1"
+  "en": "bus",
+  "ru": "автобус",
+  "ipa": "/bʌs/",
+  "pos": "noun",
+  "ex": "I'm on the bus.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=bus&l=a1"
 }

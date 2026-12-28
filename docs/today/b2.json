@@ -1,11 +1,11 @@
 {
   "date": "2026-12-28",
-  "hour": 0,
+  "hour": 12,
   "level": "B2",
-  "en": "preindustrial",
-  "ru": "доиндустриальный",
-  "ipa": "",
-  "pos": "adjective",
-  "ex": "a preindustrial nation",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=preindustrial&l=b2"
+  "en": "humanize",
+  "ru": "очеловечить",
+  "ipa": "/ˈhjuː.mə.naɪz/",
+  "pos": "verb",
+  "ex": "to humanize vaccine lymph",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=humanize&l=b2"
 }

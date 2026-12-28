@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-28",
-      "hour": 0,
+      "hour": 12,
       "level": "A1",
-      "en": "white",
-      "ru": "белый",
-      "ipa": "/ˈwaɪt/",
-      "pos": "adjective/noun",
-      "ex": "Write in black ink on white paper.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=white&l=a1"
+      "en": "bus",
+      "ru": "автобус",
+      "ipa": "/bʌs/",
+      "pos": "noun",
+      "ex": "I'm on the bus.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=bus&l=a1"
     },
     "a2": {
       "date": "2026-12-28",
-      "hour": 0,
+      "hour": 12,
       "level": "A2",
-      "en": "clerk",
-      "ru": "клерк, чиновник",
-      "ipa": "/klɝk/",
+      "en": "queen",
+      "ru": "королева",
+      "ipa": "/kwiːn/",
       "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=clerk&l=a2"
+      "ex": "The divorced king was looking for a new queen.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=queen&l=a2"
     },
     "b1": {
       "date": "2026-12-28",
-      "hour": 0,
+      "hour": 12,
       "level": "B1",
-      "en": "fantasy",
-      "ru": "фантастика",
-      "ipa": "/ˈfæntəsi/",
-      "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fantasy&l=b1"
+      "en": "accompany",
+      "ru": "сопутствовать, аккомпанировать",
+      "ipa": "/əˈkʌm.pə.ni/",
+      "pos": "verb",
+      "ex": "Geoffrey accompanied the group on their pilgrimage.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=accompany&l=b1"
     },
     "b2": {
       "date": "2026-12-28",
-      "hour": 0,
+      "hour": 12,
       "level": "B2",
-      "en": "preindustrial",
-      "ru": "доиндустриальный",
-      "ipa": "",
-      "pos": "adjective",
-      "ex": "a preindustrial nation",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=preindustrial&l=b2"
+      "en": "humanize",
+      "ru": "очеловечить",
+      "ipa": "/ˈhjuː.mə.naɪz/",
+      "pos": "verb",
+      "ex": "to humanize vaccine lymph",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=humanize&l=b2"
     },
     "c1": {
       "date": "2026-12-28",
-      "hour": 0,
+      "hour": 12,
       "level": "C1",
-      "en": "carrier",
-      "ru": "носитель, перевозчик",
-      "ipa": "/ˈkæri.ɚ/",
-      "pos": "noun",
-      "ex": "armored personnel carrier",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=carrier&l=c1"
+      "en": "plummet",
+      "ru": "падать, рухнуть",
+      "ipa": "/ˈplʌmət/",
+      "pos": "verb",
+      "ex": "After its ascent, the arrow plummeted to earth.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=plummet&l=c1"
     },
     "c2": {
       "date": "2026-12-28",
-      "hour": 0,
+      "hour": 12,
       "level": "C2",
-      "en": "snobbery",
-      "ru": "снобизм",
-      "ipa": "/ˈsnɔbərɪj/",
+      "en": "edifice",
+      "ru": "здание",
+      "ipa": "/ˈɛd.ɪ.fɪs/",
       "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=snobbery&l=c2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=edifice&l=c2"
     }
   },
   "schedule": {

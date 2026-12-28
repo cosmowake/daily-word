@@ -1,11 +1,11 @@
 {
   "date": "2026-12-28",
-  "hour": 0,
+  "hour": 12,
   "level": "A2",
-  "en": "clerk",
-  "ru": "клерк, чиновник",
-  "ipa": "/klɝk/",
+  "en": "queen",
+  "ru": "королева",
+  "ipa": "/kwiːn/",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=clerk&l=a2"
+  "ex": "The divorced king was looking for a new queen.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=queen&l=a2"
 }

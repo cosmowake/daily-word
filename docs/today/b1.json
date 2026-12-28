@@ -1,11 +1,11 @@
 {
   "date": "2026-12-28",
-  "hour": 0,
+  "hour": 12,
   "level": "B1",
-  "en": "fantasy",
-  "ru": "фантастика",
-  "ipa": "/ˈfæntəsi/",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fantasy&l=b1"
+  "en": "accompany",
+  "ru": "сопутствовать, аккомпанировать",
+  "ipa": "/əˈkʌm.pə.ni/",
+  "pos": "verb",
+  "ex": "Geoffrey accompanied the group on their pilgrimage.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=accompany&l=b1"
 }
