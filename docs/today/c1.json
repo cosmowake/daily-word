@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-27",
-  "hour": 18,
+  "date": "2026-12-28",
+  "hour": 0,
   "level": "C1",
-  "en": "facial",
-  "ru": "лицевой",
-  "ipa": "/ˈfeɪ.ʃəl/",
-  "pos": "adjective/noun",
-  "ex": "The facial constitutionality of the law is in question.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=facial&l=c1"
+  "en": "carrier",
+  "ru": "носитель, перевозчик",
+  "ipa": "/ˈkæri.ɚ/",
+  "pos": "noun",
+  "ex": "armored personnel carrier",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=carrier&l=c1"
 }

@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-27",
-  "hour": 18,
+  "date": "2026-12-28",
+  "hour": 0,
   "level": "B2",
-  "en": "ethic",
-  "ru": "этика, моральный принцип",
-  "ipa": "/ˈɛθ.ɪk/",
-  "pos": "noun",
-  "ex": "The Protestant work ethic.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ethic&l=b2"
+  "en": "preindustrial",
+  "ru": "доиндустриальный",
+  "ipa": "",
+  "pos": "adjective",
+  "ex": "a preindustrial nation",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=preindustrial&l=b2"
 }

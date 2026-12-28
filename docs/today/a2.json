@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-27",
-  "hour": 18,
+  "date": "2026-12-28",
+  "hour": 0,
   "level": "A2",
-  "en": "guard",
-  "ru": "страж, охранник, беречь",
-  "ipa": "/ɡɑrd/",
-  "pos": "noun/verb",
-  "ex": "The president inspected the guard of honour.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=guard&l=a2"
+  "en": "clerk",
+  "ru": "клерк, чиновник",
+  "ipa": "/klɝk/",
+  "pos": "noun",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=clerk&l=a2"
 }
