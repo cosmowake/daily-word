@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-29",
-      "hour": 0,
+      "hour": 12,
       "level": "A1",
-      "en": "father",
-      "ru": "отец, папа",
-      "ipa": "/ˈfɑ.ðɚ/",
-      "pos": "noun",
-      "ex": "My father was a strong influence on me.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=father&l=a1"
+      "en": "late",
+      "ru": "поздний, поздно",
+      "ipa": "/leɪt/",
+      "pos": "adjective/adverb",
+      "ex": "The seedlings appeared to be coming along nicely until a late frost killed them.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=late&l=a1"
     },
     "a2": {
       "date": "2026-12-29",
-      "hour": 0,
+      "hour": 12,
       "level": "A2",
-      "en": "confused",
-      "ru": "растерянный, сбитый с толку",
-      "ipa": "/kənˈfjuzd/",
+      "en": "relaxed",
+      "ru": "расслабленный",
+      "ipa": "/rɪˈlækst/",
       "pos": "adjective",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=confused&l=a2"
+      "ex": "The relaxed rules were greatly tightened after the lawsuit.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=relaxed&l=a2"
     },
     "b1": {
       "date": "2026-12-29",
-      "hour": 0,
+      "hour": 12,
       "level": "B1",
-      "en": "preservation",
-      "ru": "сохранение",
-      "ipa": "/ˌprɛz.ɚˈveɪ.ʃən/",
+      "en": "filling",
+      "ru": "пломба, начинка, наполнение",
+      "ipa": "/ˈfɪlɪŋ/",
       "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=preservation&l=b1"
+      "ex": "I will be using a rapid-setting cement filling.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=filling&l=b1"
     },
     "b2": {
       "date": "2026-12-29",
-      "hour": 0,
+      "hour": 12,
       "level": "B2",
-      "en": "commerce",
-      "ru": "торговля, коммерция",
-      "ipa": "/ˈkɑ.mɚs/",
+      "en": "timeliness",
+      "ru": "своевременность",
+      "ipa": "/ˈtaɪm.li.nəs/",
       "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=commerce&l=b2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=timeliness&l=b2"
     },
     "c1": {
       "date": "2026-12-29",
-      "hour": 0,
+      "hour": 12,
       "level": "C1",
-      "en": "contextually",
-      "ru": "по контексту, контекстуально",
-      "ipa": "",
-      "pos": "adverb",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=contextually&l=c1"
+      "en": "relapse",
+      "ru": "обостряться, впадать, рецидив",
+      "ipa": "/rɪˈlæps/",
+      "pos": "verb/noun",
+      "ex": "He has improved recently but keeps relapsing into states of utter confusion.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=relapse&l=c1"
     },
     "c2": {
       "date": "2026-12-29",
-      "hour": 0,
+      "hour": 12,
       "level": "C2",
-      "en": "recluse",
-      "ru": "отшельник, затворник",
-      "ipa": "/rɪˈklus/",
+      "en": "correlation",
+      "ru": "корреляция",
+      "ipa": "/ˌkɔr.əˈleɪ.ʃən/",
       "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=recluse&l=c2"
+      "ex": "clear correlation",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=correlation&l=c2"
     }
   },
   "schedule": {

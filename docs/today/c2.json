@@ -1,11 +1,11 @@
 {
   "date": "2026-12-29",
-  "hour": 0,
+  "hour": 12,
   "level": "C2",
-  "en": "recluse",
-  "ru": "отшельник, затворник",
-  "ipa": "/rɪˈklus/",
+  "en": "correlation",
+  "ru": "корреляция",
+  "ipa": "/ˌkɔr.əˈleɪ.ʃən/",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=recluse&l=c2"
+  "ex": "clear correlation",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=correlation&l=c2"
 }

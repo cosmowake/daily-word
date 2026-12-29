@@ -1,11 +1,11 @@
 {
   "date": "2026-12-29",
-  "hour": 0,
+  "hour": 12,
   "level": "B1",
-  "en": "preservation",
-  "ru": "сохранение",
-  "ipa": "/ˌprɛz.ɚˈveɪ.ʃən/",
+  "en": "filling",
+  "ru": "пломба, начинка, наполнение",
+  "ipa": "/ˈfɪlɪŋ/",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=preservation&l=b1"
+  "ex": "I will be using a rapid-setting cement filling.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=filling&l=b1"
 }

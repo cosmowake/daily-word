@@ -1,11 +1,11 @@
 {
   "date": "2026-12-29",
-  "hour": 0,
+  "hour": 12,
   "level": "A1",
-  "en": "father",
-  "ru": "отец, папа",
-  "ipa": "/ˈfɑ.ðɚ/",
-  "pos": "noun",
-  "ex": "My father was a strong influence on me.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=father&l=a1"
+  "en": "late",
+  "ru": "поздний, поздно",
+  "ipa": "/leɪt/",
+  "pos": "adjective/adverb",
+  "ex": "The seedlings appeared to be coming along nicely until a late frost killed them.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=late&l=a1"
 }

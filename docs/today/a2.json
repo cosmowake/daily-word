@@ -1,11 +1,11 @@
 {
   "date": "2026-12-29",
-  "hour": 0,
+  "hour": 12,
   "level": "A2",
-  "en": "confused",
-  "ru": "растерянный, сбитый с толку",
-  "ipa": "/kənˈfjuzd/",
+  "en": "relaxed",
+  "ru": "расслабленный",
+  "ipa": "/rɪˈlækst/",
   "pos": "adjective",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=confused&l=a2"
+  "ex": "The relaxed rules were greatly tightened after the lawsuit.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=relaxed&l=a2"
 }

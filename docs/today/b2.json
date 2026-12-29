@@ -1,11 +1,11 @@
 {
   "date": "2026-12-29",
-  "hour": 0,
+  "hour": 12,
   "level": "B2",
-  "en": "commerce",
-  "ru": "торговля, коммерция",
-  "ipa": "/ˈkɑ.mɚs/",
+  "en": "timeliness",
+  "ru": "своевременность",
+  "ipa": "/ˈtaɪm.li.nəs/",
   "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=commerce&l=b2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=timeliness&l=b2"
 }
