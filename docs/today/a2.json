@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-29",
-  "hour": 12,
+  "date": "2026-12-30",
+  "hour": 0,
   "level": "A2",
-  "en": "relaxed",
-  "ru": "расслабленный",
-  "ipa": "/rɪˈlækst/",
-  "pos": "adjective",
-  "ex": "The relaxed rules were greatly tightened after the lawsuit.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=relaxed&l=a2"
+  "en": "criticize",
+  "ru": "критиковать",
+  "ipa": "/ˈkrɪtɪsaɪz/",
+  "pos": "verb",
+  "ex": "They criticized him for endangering people's lives.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=criticize&l=a2"
 }
