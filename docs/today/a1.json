@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
-  "hour": 12,
+  "date": "2026-12-29",
+  "hour": 0,
   "level": "A1",
-  "en": "bus",
-  "ru": "автобус",
-  "ipa": "/bʌs/",
+  "en": "father",
+  "ru": "отец, папа",
+  "ipa": "/ˈfɑ.ðɚ/",
   "pos": "noun",
-  "ex": "I'm on the bus.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=bus&l=a1"
+  "ex": "My father was a strong influence on me.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=father&l=a1"
 }

@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
-  "hour": 12,
+  "date": "2026-12-29",
+  "hour": 0,
   "level": "C2",
-  "en": "edifice",
-  "ru": "здание",
-  "ipa": "/ˈɛd.ɪ.fɪs/",
+  "en": "recluse",
+  "ru": "отшельник, затворник",
+  "ipa": "/rɪˈklus/",
   "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=edifice&l=c2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=recluse&l=c2"
 }

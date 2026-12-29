@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
-  "hour": 12,
+  "date": "2026-12-29",
+  "hour": 0,
   "level": "B2",
-  "en": "humanize",
-  "ru": "очеловечить",
-  "ipa": "/ˈhjuː.mə.naɪz/",
-  "pos": "verb",
-  "ex": "to humanize vaccine lymph",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=humanize&l=b2"
+  "en": "commerce",
+  "ru": "торговля, коммерция",
+  "ipa": "/ˈkɑ.mɚs/",
+  "pos": "noun",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=commerce&l=b2"
 }

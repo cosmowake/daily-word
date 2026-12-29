@@ -1,345 +1,73 @@
 {
   "words": {
     "a1": {
-      "date": "2026-12-28",
-      "hour": 12,
+      "date": "2026-12-29",
+      "hour": 0,
       "level": "A1",
-      "en": "bus",
-      "ru": "автобус",
-      "ipa": "/bʌs/",
+      "en": "father",
+      "ru": "отец, папа",
+      "ipa": "/ˈfɑ.ðɚ/",
       "pos": "noun",
-      "ex": "I'm on the bus.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=bus&l=a1"
+      "ex": "My father was a strong influence on me.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=father&l=a1"
     },
     "a2": {
-      "date": "2026-12-28",
-      "hour": 12,
+      "date": "2026-12-29",
+      "hour": 0,
       "level": "A2",
-      "en": "queen",
-      "ru": "королева",
-      "ipa": "/kwiːn/",
-      "pos": "noun",
-      "ex": "The divorced king was looking for a new queen.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=queen&l=a2"
+      "en": "confused",
+      "ru": "растерянный, сбитый с толку",
+      "ipa": "/kənˈfjuzd/",
+      "pos": "adjective",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=confused&l=a2"
     },
     "b1": {
-      "date": "2026-12-28",
-      "hour": 12,
+      "date": "2026-12-29",
+      "hour": 0,
       "level": "B1",
-      "en": "accompany",
-      "ru": "сопутствовать, аккомпанировать",
-      "ipa": "/əˈkʌm.pə.ni/",
-      "pos": "verb",
-      "ex": "Geoffrey accompanied the group on their pilgrimage.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=accompany&l=b1"
-    },
-    "b2": {
-      "date": "2026-12-28",
-      "hour": 12,
-      "level": "B2",
-      "en": "humanize",
-      "ru": "очеловечить",
-      "ipa": "/ˈhjuː.mə.naɪz/",
-      "pos": "verb",
-      "ex": "to humanize vaccine lymph",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=humanize&l=b2"
-    },
-    "c1": {
-      "date": "2026-12-28",
-      "hour": 12,
-      "level": "C1",
-      "en": "plummet",
-      "ru": "падать, рухнуть",
-      "ipa": "/ˈplʌmət/",
-      "pos": "verb",
-      "ex": "After its ascent, the arrow plummeted to earth.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=plummet&l=c1"
-    },
-    "c2": {
-      "date": "2026-12-28",
-      "hour": 12,
-      "level": "C2",
-      "en": "edifice",
-      "ru": "здание",
-      "ipa": "/ˈɛd.ɪ.fɪs/",
+      "en": "preservation",
+      "ru": "сохранение",
+      "ipa": "/ˌprɛz.ɚˈveɪ.ʃən/",
       "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=edifice&l=c2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=preservation&l=b1"
+    },
+    "b2": {
+      "date": "2026-12-29",
+      "hour": 0,
+      "level": "B2",
+      "en": "commerce",
+      "ru": "торговля, коммерция",
+      "ipa": "/ˈkɑ.mɚs/",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=commerce&l=b2"
+    },
+    "c1": {
+      "date": "2026-12-29",
+      "hour": 0,
+      "level": "C1",
+      "en": "contextually",
+      "ru": "по контексту, контекстуально",
+      "ipa": "",
+      "pos": "adverb",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=contextually&l=c1"
+    },
+    "c2": {
+      "date": "2026-12-29",
+      "hour": 0,
+      "level": "C2",
+      "en": "recluse",
+      "ru": "отшельник, затворник",
+      "ipa": "/rɪˈklus/",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=recluse&l=c2"
     }
   },
   "schedule": {
-    "2026-12-28T00": {
-      "a1": {
-        "date": "2026-12-28",
-        "hour": 0,
-        "level": "A1",
-        "en": "white",
-        "ru": "белый",
-        "ipa": "/ˈwaɪt/",
-        "pos": "adjective/noun",
-        "ex": "Write in black ink on white paper.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=white&l=a1"
-      },
-      "a2": {
-        "date": "2026-12-28",
-        "hour": 0,
-        "level": "A2",
-        "en": "clerk",
-        "ru": "клерк, чиновник",
-        "ipa": "/klɝk/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=clerk&l=a2"
-      },
-      "b1": {
-        "date": "2026-12-28",
-        "hour": 0,
-        "level": "B1",
-        "en": "fantasy",
-        "ru": "фантастика",
-        "ipa": "/ˈfæntəsi/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fantasy&l=b1"
-      },
-      "b2": {
-        "date": "2026-12-28",
-        "hour": 0,
-        "level": "B2",
-        "en": "preindustrial",
-        "ru": "доиндустриальный",
-        "ipa": "",
-        "pos": "adjective",
-        "ex": "a preindustrial nation",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=preindustrial&l=b2"
-      },
-      "c1": {
-        "date": "2026-12-28",
-        "hour": 0,
-        "level": "C1",
-        "en": "carrier",
-        "ru": "носитель, перевозчик",
-        "ipa": "/ˈkæri.ɚ/",
-        "pos": "noun",
-        "ex": "armored personnel carrier",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=carrier&l=c1"
-      },
-      "c2": {
-        "date": "2026-12-28",
-        "hour": 0,
-        "level": "C2",
-        "en": "snobbery",
-        "ru": "снобизм",
-        "ipa": "/ˈsnɔbərɪj/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=snobbery&l=c2"
-      }
-    },
-    "2026-12-28T06": {
-      "a1": {
-        "date": "2026-12-28",
-        "hour": 6,
-        "level": "A1",
-        "en": "merry",
-        "ru": "весёлый, радостный",
-        "ipa": "/ˈmɛri/",
-        "pos": "adjective",
-        "ex": "We had a very merry Christmas.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=merry&l=a1"
-      },
-      "a2": {
-        "date": "2026-12-28",
-        "hour": 6,
-        "level": "A2",
-        "en": "twice",
-        "ru": "дважды",
-        "ipa": "/twaɪs/",
-        "pos": "adverb",
-        "ex": "You should brush your teeth twice a day.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=twice&l=a2"
-      },
-      "b1": {
-        "date": "2026-12-28",
-        "hour": 6,
-        "level": "B1",
-        "en": "compound",
-        "ru": "соединение, комплекс",
-        "ipa": "/ˈkɒmpaʊnd/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=compound&l=b1"
-      },
-      "b2": {
-        "date": "2026-12-28",
-        "hour": 6,
-        "level": "B2",
-        "en": "applicant",
-        "ru": "заявитель, соискатель",
-        "ipa": "/ˈæp.lə.kənt/",
-        "pos": "noun",
-        "ex": "Our job advertisement attracted seven applicants.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=applicant&l=b2"
-      },
-      "c1": {
-        "date": "2026-12-28",
-        "hour": 6,
-        "level": "C1",
-        "en": "superficial",
-        "ru": "неглубокий, поверхностный",
-        "ipa": "/ˌsupɚˈfɪʃəl/",
-        "pos": "adjective",
-        "ex": "The epidermis is superficial to the subcutis.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=superficial&l=c1"
-      },
-      "c2": {
-        "date": "2026-12-28",
-        "hour": 6,
-        "level": "C2",
-        "en": "arduously",
-        "ru": "с большим трудом",
-        "ipa": "",
-        "pos": "adverb",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=arduously&l=c2"
-      }
-    },
-    "2026-12-28T12": {
-      "a1": {
-        "date": "2026-12-28",
-        "hour": 12,
-        "level": "A1",
-        "en": "bus",
-        "ru": "автобус",
-        "ipa": "/bʌs/",
-        "pos": "noun",
-        "ex": "I'm on the bus.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=bus&l=a1"
-      },
-      "a2": {
-        "date": "2026-12-28",
-        "hour": 12,
-        "level": "A2",
-        "en": "queen",
-        "ru": "королева",
-        "ipa": "/kwiːn/",
-        "pos": "noun",
-        "ex": "The divorced king was looking for a new queen.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=queen&l=a2"
-      },
-      "b1": {
-        "date": "2026-12-28",
-        "hour": 12,
-        "level": "B1",
-        "en": "accompany",
-        "ru": "сопутствовать, аккомпанировать",
-        "ipa": "/əˈkʌm.pə.ni/",
-        "pos": "verb",
-        "ex": "Geoffrey accompanied the group on their pilgrimage.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=accompany&l=b1"
-      },
-      "b2": {
-        "date": "2026-12-28",
-        "hour": 12,
-        "level": "B2",
-        "en": "humanize",
-        "ru": "очеловечить",
-        "ipa": "/ˈhjuː.mə.naɪz/",
-        "pos": "verb",
-        "ex": "to humanize vaccine lymph",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=humanize&l=b2"
-      },
-      "c1": {
-        "date": "2026-12-28",
-        "hour": 12,
-        "level": "C1",
-        "en": "plummet",
-        "ru": "падать, рухнуть",
-        "ipa": "/ˈplʌmət/",
-        "pos": "verb",
-        "ex": "After its ascent, the arrow plummeted to earth.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=plummet&l=c1"
-      },
-      "c2": {
-        "date": "2026-12-28",
-        "hour": 12,
-        "level": "C2",
-        "en": "edifice",
-        "ru": "здание",
-        "ipa": "/ˈɛd.ɪ.fɪs/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=edifice&l=c2"
-      }
-    },
-    "2026-12-28T18": {
-      "a1": {
-        "date": "2026-12-28",
-        "hour": 18,
-        "level": "A1",
-        "en": "sale",
-        "ru": "продажа, распродажа",
-        "ipa": "/seːl/",
-        "pos": "noun",
-        "ex": "He celebrated after the sale of company.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sale&l=a1"
-      },
-      "a2": {
-        "date": "2026-12-28",
-        "hour": 18,
-        "level": "A2",
-        "en": "hug",
-        "ru": "обнимать, обнять, объятие",
-        "ipa": "/hʌɡ/",
-        "pos": "verb/noun",
-        "ex": "Billy hugged Danny until he felt better.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hug&l=a2"
-      },
-      "b1": {
-        "date": "2026-12-28",
-        "hour": 18,
-        "level": "B1",
-        "en": "sticky",
-        "ru": "липкий, клейкий",
-        "ipa": "/ˈstɪki/",
-        "pos": "adjective",
-        "ex": "Is this tape sticky enough to stay on that surface?",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sticky&l=b1"
-      },
-      "b2": {
-        "date": "2026-12-28",
-        "hour": 18,
-        "level": "B2",
-        "en": "seller",
-        "ru": "продавец, торговец",
-        "ipa": "/ˈsɛlɚ/",
-        "pos": "noun",
-        "ex": "Alisha was a seller of fine books.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=seller&l=b2"
-      },
-      "c1": {
-        "date": "2026-12-28",
-        "hour": 18,
-        "level": "C1",
-        "en": "harassment",
-        "ru": "домогательства, беспокойство",
-        "ipa": "/həˈræsmənt/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=harassment&l=c1"
-      },
-      "c2": {
-        "date": "2026-12-28",
-        "hour": 18,
-        "level": "C2",
-        "en": "lament",
-        "ru": "стенать, оплакивать",
-        "ipa": "/ləˈmɛnt/",
-        "pos": "verb",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lament&l=c2"
-      }
-    },
     "2026-12-29T00": {
       "a1": {
         "date": "2026-12-29",
@@ -610,6 +338,278 @@
         "pos": "adverb",
         "ex": "",
         "speak": "https://cosmowake.github.io/daily-word/speak.html?w=impeccably&l=c2"
+      }
+    },
+    "2026-12-30T00": {
+      "a1": {
+        "date": "2026-12-30",
+        "hour": 0,
+        "level": "A1",
+        "en": "present",
+        "ru": "подарок, настоящий",
+        "ipa": "/ˈprɛz.ənt/",
+        "pos": "noun/adjective/verb",
+        "ex": "Oh! Thank you for the presents! How considerate of you!",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=present&l=a1"
+      },
+      "a2": {
+        "date": "2026-12-30",
+        "hour": 0,
+        "level": "A2",
+        "en": "criticize",
+        "ru": "критиковать",
+        "ipa": "/ˈkrɪtɪsaɪz/",
+        "pos": "verb",
+        "ex": "They criticized him for endangering people's lives.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=criticize&l=a2"
+      },
+      "b1": {
+        "date": "2026-12-30",
+        "hour": 0,
+        "level": "B1",
+        "en": "admiration",
+        "ru": "восхищение, восторг",
+        "ipa": "/ˌæd.məˈreɪ.ʃən/",
+        "pos": "noun",
+        "ex": "They looked at the landscape in admiration.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=admiration&l=b1"
+      },
+      "b2": {
+        "date": "2026-12-30",
+        "hour": 0,
+        "level": "B2",
+        "en": "peach",
+        "ru": "персик",
+        "ipa": "/ˈpiːt͡ʃ/",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=peach&l=b2"
+      },
+      "c1": {
+        "date": "2026-12-30",
+        "hour": 0,
+        "level": "C1",
+        "en": "divergence",
+        "ru": "расхождение, дивергенция",
+        "ipa": "/daɪˈvɜː(r)d͡ʒəns/",
+        "pos": "noun",
+        "ex": "An angle is made by the divergence of straight lines.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=divergence&l=c1"
+      },
+      "c2": {
+        "date": "2026-12-30",
+        "hour": 0,
+        "level": "C2",
+        "en": "philanthropist",
+        "ru": "филантроп",
+        "ipa": "",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=philanthropist&l=c2"
+      }
+    },
+    "2026-12-30T06": {
+      "a1": {
+        "date": "2026-12-30",
+        "hour": 6,
+        "level": "A1",
+        "en": "doll",
+        "ru": "кукла, лялька",
+        "ipa": "/dɑl/",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=doll&l=a1"
+      },
+      "a2": {
+        "date": "2026-12-30",
+        "hour": 6,
+        "level": "A2",
+        "en": "without",
+        "ru": "без",
+        "ipa": "/wɪθˈaʊt/",
+        "pos": "preposition",
+        "ex": "It was a mistake to leave my house without a coat.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=without&l=a2"
+      },
+      "b1": {
+        "date": "2026-12-30",
+        "hour": 6,
+        "level": "B1",
+        "en": "struggle",
+        "ru": "борьба, битва, бороться",
+        "ipa": "/ˈstrʌɡəl/",
+        "pos": "noun/verb",
+        "ex": "One of the doctor’s patients struggled with depression.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=struggle&l=b1"
+      },
+      "b2": {
+        "date": "2026-12-30",
+        "hour": 6,
+        "level": "B2",
+        "en": "zoom",
+        "ru": "зум, жужжание",
+        "ipa": "/zuːm/",
+        "pos": "noun",
+        "ex": "What's the zoom like on your camera?",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=zoom&l=b2"
+      },
+      "c1": {
+        "date": "2026-12-30",
+        "hour": 6,
+        "level": "C1",
+        "en": "altruism",
+        "ru": "альтруизм",
+        "ipa": "/ˈæl.tru.ɪz.əm/",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=altruism&l=c1"
+      },
+      "c2": {
+        "date": "2026-12-30",
+        "hour": 6,
+        "level": "C2",
+        "en": "telescopic",
+        "ru": "телескопический",
+        "ipa": "/tɛlɪˈskɒpɪk/",
+        "pos": "adjective",
+        "ex": "telescopic baton",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=telescopic&l=c2"
+      }
+    },
+    "2026-12-30T12": {
+      "a1": {
+        "date": "2026-12-30",
+        "hour": 12,
+        "level": "A1",
+        "en": "swimming",
+        "ru": "плавание",
+        "ipa": "/ˈswɪmɪŋ/",
+        "pos": "noun",
+        "ex": "Triathlon competitors take part in open water swimming.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=swimming&l=a1"
+      },
+      "a2": {
+        "date": "2026-12-30",
+        "hour": 12,
+        "level": "A2",
+        "en": "roughly",
+        "ru": "грубо",
+        "ipa": "/ˈrʌf.li/",
+        "pos": "adverb",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=roughly&l=a2"
+      },
+      "b1": {
+        "date": "2026-12-30",
+        "hour": 12,
+        "level": "B1",
+        "en": "productive",
+        "ru": "продуктивный",
+        "ipa": "/prəˈdʌk.tɪv/",
+        "pos": "adjective",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=productive&l=b1"
+      },
+      "b2": {
+        "date": "2026-12-30",
+        "hour": 12,
+        "level": "B2",
+        "en": "gently",
+        "ru": "нежно",
+        "ipa": "/ˈd͡ʒɛntli/",
+        "pos": "adverb",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=gently&l=b2"
+      },
+      "c1": {
+        "date": "2026-12-30",
+        "hour": 12,
+        "level": "C1",
+        "en": "sentimentally",
+        "ru": "сентиментально",
+        "ipa": "",
+        "pos": "adverb",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sentimentally&l=c1"
+      },
+      "c2": {
+        "date": "2026-12-30",
+        "hour": 12,
+        "level": "C2",
+        "en": "calamitous",
+        "ru": "губительный",
+        "ipa": "/kəˈlæmɪtəs/",
+        "pos": "adjective",
+        "ex": "The city was struck by a calamitous cyclone.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=calamitous&l=c2"
+      }
+    },
+    "2026-12-30T18": {
+      "a1": {
+        "date": "2026-12-30",
+        "hour": 18,
+        "level": "A1",
+        "en": "hospital",
+        "ru": "больница, госпиталь",
+        "ipa": "/ˈhɑs.pɪ.tl̩/",
+        "pos": "noun",
+        "ex": "Luckily an ambulance arrived quickly and he was rushed to hospital.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hospital&l=a1"
+      },
+      "a2": {
+        "date": "2026-12-30",
+        "hour": 18,
+        "level": "A2",
+        "en": "law",
+        "ru": "закон",
+        "ipa": "/lɔ/",
+        "pos": "noun",
+        "ex": "The courts interpret the law but should not make it.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=law&l=a2"
+      },
+      "b1": {
+        "date": "2026-12-30",
+        "hour": 18,
+        "level": "B1",
+        "en": "loaf",
+        "ru": "буханка, булка",
+        "ipa": "/loʊf/",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=loaf&l=b1"
+      },
+      "b2": {
+        "date": "2026-12-30",
+        "hour": 18,
+        "level": "B2",
+        "en": "residence",
+        "ru": "местожительство, жильё",
+        "ipa": "/ˈrɛz.ɪ.dəns/",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=residence&l=b2"
+      },
+      "c1": {
+        "date": "2026-12-30",
+        "hour": 18,
+        "level": "C1",
+        "en": "negligible",
+        "ru": "пренебрежимый",
+        "ipa": "/ˈnɛɡlɪd͡ʒɪbəl/",
+        "pos": "adjective",
+        "ex": "We found errors, but their effects were negligible.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=negligible&l=c1"
+      },
+      "c2": {
+        "date": "2026-12-30",
+        "hour": 18,
+        "level": "C2",
+        "en": "ferocity",
+        "ru": "свирепость",
+        "ipa": "/fəˈrɑsɪti/",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ferocity&l=c2"
       }
     }
   }

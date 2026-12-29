@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
-  "hour": 12,
+  "date": "2026-12-29",
+  "hour": 0,
   "level": "C1",
-  "en": "plummet",
-  "ru": "падать, рухнуть",
-  "ipa": "/ˈplʌmət/",
-  "pos": "verb",
-  "ex": "After its ascent, the arrow plummeted to earth.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=plummet&l=c1"
+  "en": "contextually",
+  "ru": "по контексту, контекстуально",
+  "ipa": "",
+  "pos": "adverb",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=contextually&l=c1"
 }

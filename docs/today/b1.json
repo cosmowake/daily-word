@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
-  "hour": 12,
+  "date": "2026-12-29",
+  "hour": 0,
   "level": "B1",
-  "en": "accompany",
-  "ru": "сопутствовать, аккомпанировать",
-  "ipa": "/əˈkʌm.pə.ni/",
-  "pos": "verb",
-  "ex": "Geoffrey accompanied the group on their pilgrimage.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=accompany&l=b1"
+  "en": "preservation",
+  "ru": "сохранение",
+  "ipa": "/ˌprɛz.ɚˈveɪ.ʃən/",
+  "pos": "noun",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=preservation&l=b1"
 }

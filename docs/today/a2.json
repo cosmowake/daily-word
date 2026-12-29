@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
-  "hour": 12,
+  "date": "2026-12-29",
+  "hour": 0,
   "level": "A2",
-  "en": "queen",
-  "ru": "королева",
-  "ipa": "/kwiːn/",
-  "pos": "noun",
-  "ex": "The divorced king was looking for a new queen.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=queen&l=a2"
+  "en": "confused",
+  "ru": "растерянный, сбитый с толку",
+  "ipa": "/kənˈfjuzd/",
+  "pos": "adjective",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=confused&l=a2"
 }
