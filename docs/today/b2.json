@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-30",
-  "hour": 18,
+  "date": "2026-12-31",
+  "hour": 0,
   "level": "B2",
-  "en": "residence",
-  "ru": "местожительство, жильё",
-  "ipa": "/ˈrɛz.ɪ.dəns/",
+  "en": "burial",
+  "ru": "захоронение, погребение",
+  "ipa": "/ˈbɛri.əl/",
   "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=residence&l=b2"
+  "ex": "His whole family was present at his burial.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=burial&l=b2"
 }

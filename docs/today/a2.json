@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-30",
-  "hour": 18,
+  "date": "2026-12-31",
+  "hour": 0,
   "level": "A2",
-  "en": "law",
-  "ru": "закон",
-  "ipa": "/lɔ/",
-  "pos": "noun",
-  "ex": "The courts interpret the law but should not make it.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=law&l=a2"
+  "en": "destroy",
+  "ru": "уничтожать, разрушать",
+  "ipa": "/dɪˈstrɔɪ/",
+  "pos": "verb",
+  "ex": "The earthquake destroyed several apartment complexes.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=destroy&l=a2"
 }

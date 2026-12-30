@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-30",
-  "hour": 18,
+  "date": "2026-12-31",
+  "hour": 0,
   "level": "C2",
-  "en": "ferocity",
-  "ru": "свирепость",
-  "ipa": "/fəˈrɑsɪti/",
-  "pos": "noun",
+  "en": "methodological",
+  "ru": "методологический",
+  "ipa": "/ˌmɛθ.ə.dəˈlɑ.d͡ʒɪ.kəl/",
+  "pos": "adjective",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ferocity&l=c2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=methodological&l=c2"
 }

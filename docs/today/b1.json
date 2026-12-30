@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-30",
-  "hour": 18,
+  "date": "2026-12-31",
+  "hour": 0,
   "level": "B1",
-  "en": "loaf",
-  "ru": "буханка, булка",
-  "ipa": "/loʊf/",
+  "en": "flute",
+  "ru": "каннелюра, флейта, фужер",
+  "ipa": "/flu(ː)t/",
   "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=loaf&l=b1"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=flute&l=b1"
 }

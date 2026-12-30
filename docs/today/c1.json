@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-30",
-  "hour": 18,
+  "date": "2026-12-31",
+  "hour": 0,
   "level": "C1",
-  "en": "negligible",
-  "ru": "пренебрежимый",
-  "ipa": "/ˈnɛɡlɪd͡ʒɪbəl/",
+  "en": "fanciful",
+  "ru": "прихотливый",
+  "ipa": "/ˈfænsɪfl̩/",
   "pos": "adjective",
-  "ex": "We found errors, but their effects were negligible.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=negligible&l=c1"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fanciful&l=c1"
 }
