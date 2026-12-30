@@ -1,11 +1,11 @@
 {
   "date": "2026-12-30",
-  "hour": 0,
+  "hour": 12,
   "level": "C2",
-  "en": "philanthropist",
-  "ru": "филантроп",
-  "ipa": "",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=philanthropist&l=c2"
+  "en": "calamitous",
+  "ru": "губительный",
+  "ipa": "/kəˈlæmɪtəs/",
+  "pos": "adjective",
+  "ex": "The city was struck by a calamitous cyclone.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=calamitous&l=c2"
 }

@@ -1,11 +1,11 @@
 {
   "date": "2026-12-30",
-  "hour": 0,
+  "hour": 12,
   "level": "A2",
-  "en": "criticize",
-  "ru": "критиковать",
-  "ipa": "/ˈkrɪtɪsaɪz/",
-  "pos": "verb",
-  "ex": "They criticized him for endangering people's lives.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=criticize&l=a2"
+  "en": "roughly",
+  "ru": "грубо",
+  "ipa": "/ˈrʌf.li/",
+  "pos": "adverb",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=roughly&l=a2"
 }
