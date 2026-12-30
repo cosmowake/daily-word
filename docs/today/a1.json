@@ -1,11 +1,11 @@
 {
   "date": "2026-12-30",
-  "hour": 12,
+  "hour": 18,
   "level": "A1",
-  "en": "swimming",
-  "ru": "плавание",
-  "ipa": "/ˈswɪmɪŋ/",
+  "en": "hospital",
+  "ru": "больница, госпиталь",
+  "ipa": "/ˈhɑs.pɪ.tl̩/",
   "pos": "noun",
-  "ex": "Triathlon competitors take part in open water swimming.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=swimming&l=a1"
+  "ex": "Luckily an ambulance arrived quickly and he was rushed to hospital.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hospital&l=a1"
 }

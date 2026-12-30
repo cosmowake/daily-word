@@ -1,11 +1,11 @@
 {
   "date": "2026-12-30",
-  "hour": 12,
+  "hour": 18,
   "level": "C1",
-  "en": "sentimentally",
-  "ru": "сентиментально",
-  "ipa": "",
-  "pos": "adverb",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sentimentally&l=c1"
+  "en": "negligible",
+  "ru": "пренебрежимый",
+  "ipa": "/ˈnɛɡlɪd͡ʒɪbəl/",
+  "pos": "adjective",
+  "ex": "We found errors, but their effects were negligible.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=negligible&l=c1"
 }

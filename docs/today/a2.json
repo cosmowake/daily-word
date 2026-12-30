@@ -1,11 +1,11 @@
 {
   "date": "2026-12-30",
-  "hour": 12,
+  "hour": 18,
   "level": "A2",
-  "en": "roughly",
-  "ru": "грубо",
-  "ipa": "/ˈrʌf.li/",
-  "pos": "adverb",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=roughly&l=a2"
+  "en": "law",
+  "ru": "закон",
+  "ipa": "/lɔ/",
+  "pos": "noun",
+  "ex": "The courts interpret the law but should not make it.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=law&l=a2"
 }

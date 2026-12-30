@@ -1,11 +1,11 @@
 {
   "date": "2026-12-30",
-  "hour": 12,
+  "hour": 18,
   "level": "B2",
-  "en": "gently",
-  "ru": "нежно",
-  "ipa": "/ˈd͡ʒɛntli/",
-  "pos": "adverb",
+  "en": "residence",
+  "ru": "местожительство, жильё",
+  "ipa": "/ˈrɛz.ɪ.dəns/",
+  "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=gently&l=b2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=residence&l=b2"
 }

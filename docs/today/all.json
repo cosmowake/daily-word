@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-30",
-      "hour": 12,
+      "hour": 18,
       "level": "A1",
-      "en": "swimming",
-      "ru": "плавание",
-      "ipa": "/ˈswɪmɪŋ/",
+      "en": "hospital",
+      "ru": "больница, госпиталь",
+      "ipa": "/ˈhɑs.pɪ.tl̩/",
       "pos": "noun",
-      "ex": "Triathlon competitors take part in open water swimming.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=swimming&l=a1"
+      "ex": "Luckily an ambulance arrived quickly and he was rushed to hospital.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hospital&l=a1"
     },
     "a2": {
       "date": "2026-12-30",
-      "hour": 12,
+      "hour": 18,
       "level": "A2",
-      "en": "roughly",
-      "ru": "грубо",
-      "ipa": "/ˈrʌf.li/",
-      "pos": "adverb",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=roughly&l=a2"
+      "en": "law",
+      "ru": "закон",
+      "ipa": "/lɔ/",
+      "pos": "noun",
+      "ex": "The courts interpret the law but should not make it.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=law&l=a2"
     },
     "b1": {
       "date": "2026-12-30",
-      "hour": 12,
+      "hour": 18,
       "level": "B1",
-      "en": "productive",
-      "ru": "продуктивный",
-      "ipa": "/prəˈdʌk.tɪv/",
-      "pos": "adjective",
+      "en": "loaf",
+      "ru": "буханка, булка",
+      "ipa": "/loʊf/",
+      "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=productive&l=b1"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=loaf&l=b1"
     },
     "b2": {
       "date": "2026-12-30",
-      "hour": 12,
+      "hour": 18,
       "level": "B2",
-      "en": "gently",
-      "ru": "нежно",
-      "ipa": "/ˈd͡ʒɛntli/",
-      "pos": "adverb",
+      "en": "residence",
+      "ru": "местожительство, жильё",
+      "ipa": "/ˈrɛz.ɪ.dəns/",
+      "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=gently&l=b2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=residence&l=b2"
     },
     "c1": {
       "date": "2026-12-30",
-      "hour": 12,
+      "hour": 18,
       "level": "C1",
-      "en": "sentimentally",
-      "ru": "сентиментально",
-      "ipa": "",
-      "pos": "adverb",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sentimentally&l=c1"
+      "en": "negligible",
+      "ru": "пренебрежимый",
+      "ipa": "/ˈnɛɡlɪd͡ʒɪbəl/",
+      "pos": "adjective",
+      "ex": "We found errors, but their effects were negligible.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=negligible&l=c1"
     },
     "c2": {
       "date": "2026-12-30",
-      "hour": 12,
+      "hour": 18,
       "level": "C2",
-      "en": "calamitous",
-      "ru": "губительный",
-      "ipa": "/kəˈlæmɪtəs/",
-      "pos": "adjective",
-      "ex": "The city was struck by a calamitous cyclone.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=calamitous&l=c2"
+      "en": "ferocity",
+      "ru": "свирепость",
+      "ipa": "/fəˈrɑsɪti/",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ferocity&l=c2"
     }
   },
   "schedule": {

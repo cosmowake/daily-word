@@ -1,11 +1,11 @@
 {
   "date": "2026-12-30",
-  "hour": 12,
+  "hour": 18,
   "level": "B1",
-  "en": "productive",
-  "ru": "продуктивный",
-  "ipa": "/prəˈdʌk.tɪv/",
-  "pos": "adjective",
+  "en": "loaf",
+  "ru": "буханка, булка",
+  "ipa": "/loʊf/",
+  "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=productive&l=b1"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=loaf&l=b1"
 }
