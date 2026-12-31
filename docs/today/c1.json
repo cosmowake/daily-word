@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
-  "hour": 18,
+  "date": "2027-01-01",
+  "hour": 0,
   "level": "C1",
-  "en": "portable",
-  "ru": "переносной, портативный",
-  "ipa": "/ˈpɔr.tə.bəl/",
-  "pos": "adjective/noun",
-  "ex": "a portable pension plan",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=portable&l=c1"
+  "en": "hence",
+  "ru": "следовательно, поэтому",
+  "ipa": "/ˈhɛns/",
+  "pos": "adverb",
+  "ex": "A year hence it will be forgotten.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hence&l=c1"
 }

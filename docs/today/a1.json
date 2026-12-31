@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
-  "hour": 18,
+  "date": "2027-01-01",
+  "hour": 0,
   "level": "A1",
-  "en": "son",
-  "ru": "сын",
-  "ipa": "/sʌn/",
+  "en": "grandmother",
+  "ru": "бабушка",
+  "ipa": "/ˈɡræn(d)ˌmʌðɚ/",
   "pos": "noun",
-  "ex": "Before the birth of the man's child, he said: \"I want a son, not a daughter.\"",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=son&l=a1"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=grandmother&l=a1"
 }

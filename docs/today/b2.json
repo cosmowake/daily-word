@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
-  "hour": 18,
+  "date": "2027-01-01",
+  "hour": 0,
   "level": "B2",
-  "en": "decorative",
-  "ru": "декоративный",
-  "ipa": "/ˈdɛk.ə.rə.tɪv/",
+  "en": "offshore",
+  "ru": "офшорный",
+  "ipa": "/ɒfˈʃɔː(r)/",
   "pos": "adjective",
-  "ex": "Decorative embellishments give the home an elegant touch.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=decorative&l=b2"
+  "ex": "an offshore oil rig",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=offshore&l=b2"
 }

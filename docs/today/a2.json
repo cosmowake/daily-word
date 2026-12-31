@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
-  "hour": 18,
+  "date": "2027-01-01",
+  "hour": 0,
   "level": "A2",
-  "en": "lyric",
-  "ru": "лирический",
-  "ipa": "/ˈlɪrɪk/",
-  "pos": "adjective",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lyric&l=a2"
+  "en": "downtown",
+  "ru": "в центре города",
+  "ipa": "/ˈdaʊ̯nˌtaʊ̯n/",
+  "pos": "adverb",
+  "ex": "You need to go downtown four blocks.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=downtown&l=a2"
 }

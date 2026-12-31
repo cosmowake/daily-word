@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
-  "hour": 18,
+  "date": "2027-01-01",
+  "hour": 0,
   "level": "B1",
-  "en": "summarize",
-  "ru": "обобщать",
-  "ipa": "/ˈsʌməˌraɪz/",
-  "pos": "verb",
-  "ex": "Jim was asked to summarize the document by Wednesday.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=summarize&l=b1"
+  "en": "protective",
+  "ru": "защитный, охранный",
+  "ipa": "/prəˈtɛk.tɪv/",
+  "pos": "adjective",
+  "ex": "The fighter dropped into a protective stance.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=protective&l=b1"
 }

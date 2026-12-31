@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
-  "hour": 18,
+  "date": "2027-01-01",
+  "hour": 0,
   "level": "C2",
-  "en": "drabness",
-  "ru": "серость, однообразие",
-  "ipa": "",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=drabness&l=c2"
+  "en": "intersperse",
+  "ru": "смешивать, вкраплять, разбавлять",
+  "ipa": "/ˌɪntɚˈspɝs/",
+  "pos": "verb",
+  "ex": "When writing, I intersperse details.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=intersperse&l=c2"
 }
