@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "hour": 0,
+  "hour": 12,
   "level": "A2",
-  "en": "destroy",
-  "ru": "уничтожать, разрушать",
-  "ipa": "/dɪˈstrɔɪ/",
-  "pos": "verb",
-  "ex": "The earthquake destroyed several apartment complexes.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=destroy&l=a2"
+  "en": "script",
+  "ru": "письменность, сценарий",
+  "ipa": "/skrɪpt/",
+  "pos": "noun",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=script&l=a2"
 }

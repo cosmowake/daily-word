@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "hour": 0,
+  "hour": 12,
   "level": "C2",
-  "en": "methodological",
-  "ru": "методологический",
-  "ipa": "/ˌmɛθ.ə.dəˈlɑ.d͡ʒɪ.kəl/",
-  "pos": "adjective",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=methodological&l=c2"
+  "en": "antidote",
+  "ru": "противоядие, антидот",
+  "ipa": "/ˈæn.tɪ.doʊt/",
+  "pos": "noun",
+  "ex": "She reached the hospital in time to receive the antidote for the snake venom.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=antidote&l=c2"
 }

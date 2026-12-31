@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "hour": 0,
+  "hour": 12,
   "level": "B1",
-  "en": "flute",
-  "ru": "каннелюра, флейта, фужер",
-  "ipa": "/flu(ː)t/",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=flute&l=b1"
+  "en": "agricultural",
+  "ru": "сельскохозяйственный, аграрный",
+  "ipa": "/ˌæɡ.rɪˈkʌl.tʃə.rəl/",
+  "pos": "adjective",
+  "ex": "the agricultural class",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=agricultural&l=b1"
 }

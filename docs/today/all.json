@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-31",
-      "hour": 0,
+      "hour": 12,
       "level": "A1",
-      "en": "airplane",
-      "ru": "самолёт",
-      "ipa": "/ˈɛrˌpleɪ̯n/",
+      "en": "collection",
+      "ru": "коллекция",
+      "ipa": "/kəˈlɛkʃən/",
       "pos": "noun",
-      "ex": "They use airplanes to deliver mail and supplies to the far northern villages.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=airplane&l=a1"
+      "ex": "The attic contains a remarkable collection of antiques, oddities, and random junk.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=collection&l=a1"
     },
     "a2": {
       "date": "2026-12-31",
-      "hour": 0,
+      "hour": 12,
       "level": "A2",
-      "en": "destroy",
-      "ru": "уничтожать, разрушать",
-      "ipa": "/dɪˈstrɔɪ/",
-      "pos": "verb",
-      "ex": "The earthquake destroyed several apartment complexes.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=destroy&l=a2"
+      "en": "script",
+      "ru": "письменность, сценарий",
+      "ipa": "/skrɪpt/",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=script&l=a2"
     },
     "b1": {
       "date": "2026-12-31",
-      "hour": 0,
+      "hour": 12,
       "level": "B1",
-      "en": "flute",
-      "ru": "каннелюра, флейта, фужер",
-      "ipa": "/flu(ː)t/",
-      "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=flute&l=b1"
+      "en": "agricultural",
+      "ru": "сельскохозяйственный, аграрный",
+      "ipa": "/ˌæɡ.rɪˈkʌl.tʃə.rəl/",
+      "pos": "adjective",
+      "ex": "the agricultural class",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=agricultural&l=b1"
     },
     "b2": {
       "date": "2026-12-31",
-      "hour": 0,
+      "hour": 12,
       "level": "B2",
-      "en": "burial",
-      "ru": "захоронение, погребение",
-      "ipa": "/ˈbɛri.əl/",
+      "en": "subcontinent",
+      "ru": "субконтинент",
+      "ipa": "/ˌsʌbˈkɒntɪnənt/",
       "pos": "noun",
-      "ex": "His whole family was present at his burial.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=burial&l=b2"
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=subcontinent&l=b2"
     },
     "c1": {
       "date": "2026-12-31",
-      "hour": 0,
+      "hour": 12,
       "level": "C1",
-      "en": "fanciful",
-      "ru": "прихотливый",
-      "ipa": "/ˈfænsɪfl̩/",
-      "pos": "adjective",
+      "en": "sustainably",
+      "ru": "экологично, устойчиво",
+      "ipa": "/səˈsteɪ.nə.bli/",
+      "pos": "adverb",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fanciful&l=c1"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sustainably&l=c1"
     },
     "c2": {
       "date": "2026-12-31",
-      "hour": 0,
+      "hour": 12,
       "level": "C2",
-      "en": "methodological",
-      "ru": "методологический",
-      "ipa": "/ˌmɛθ.ə.dəˈlɑ.d͡ʒɪ.kəl/",
-      "pos": "adjective",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=methodological&l=c2"
+      "en": "antidote",
+      "ru": "противоядие, антидот",
+      "ipa": "/ˈæn.tɪ.doʊt/",
+      "pos": "noun",
+      "ex": "She reached the hospital in time to receive the antidote for the snake venom.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=antidote&l=c2"
     }
   },
   "schedule": {

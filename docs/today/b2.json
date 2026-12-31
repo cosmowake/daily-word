@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "hour": 0,
+  "hour": 12,
   "level": "B2",
-  "en": "burial",
-  "ru": "захоронение, погребение",
-  "ipa": "/ˈbɛri.əl/",
+  "en": "subcontinent",
+  "ru": "субконтинент",
+  "ipa": "/ˌsʌbˈkɒntɪnənt/",
   "pos": "noun",
-  "ex": "His whole family was present at his burial.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=burial&l=b2"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=subcontinent&l=b2"
 }

@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "hour": 0,
+  "hour": 12,
   "level": "A1",
-  "en": "airplane",
-  "ru": "самолёт",
-  "ipa": "/ˈɛrˌpleɪ̯n/",
+  "en": "collection",
+  "ru": "коллекция",
+  "ipa": "/kəˈlɛkʃən/",
   "pos": "noun",
-  "ex": "They use airplanes to deliver mail and supplies to the far northern villages.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=airplane&l=a1"
+  "ex": "The attic contains a remarkable collection of antiques, oddities, and random junk.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=collection&l=a1"
 }
