@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "hour": 12,
+  "hour": 18,
   "level": "C1",
-  "en": "sustainably",
-  "ru": "экологично, устойчиво",
-  "ipa": "/səˈsteɪ.nə.bli/",
-  "pos": "adverb",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sustainably&l=c1"
+  "en": "portable",
+  "ru": "переносной, портативный",
+  "ipa": "/ˈpɔr.tə.bəl/",
+  "pos": "adjective/noun",
+  "ex": "a portable pension plan",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=portable&l=c1"
 }

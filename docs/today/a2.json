@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "hour": 12,
+  "hour": 18,
   "level": "A2",
-  "en": "script",
-  "ru": "письменность, сценарий",
-  "ipa": "/skrɪpt/",
-  "pos": "noun",
+  "en": "lyric",
+  "ru": "лирический",
+  "ipa": "/ˈlɪrɪk/",
+  "pos": "adjective",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=script&l=a2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lyric&l=a2"
 }

@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2026-12-31",
-      "hour": 12,
+      "hour": 18,
       "level": "A1",
-      "en": "collection",
-      "ru": "коллекция",
-      "ipa": "/kəˈlɛkʃən/",
+      "en": "son",
+      "ru": "сын",
+      "ipa": "/sʌn/",
       "pos": "noun",
-      "ex": "The attic contains a remarkable collection of antiques, oddities, and random junk.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=collection&l=a1"
+      "ex": "Before the birth of the man's child, he said: \"I want a son, not a daughter.\"",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=son&l=a1"
     },
     "a2": {
       "date": "2026-12-31",
-      "hour": 12,
+      "hour": 18,
       "level": "A2",
-      "en": "script",
-      "ru": "письменность, сценарий",
-      "ipa": "/skrɪpt/",
-      "pos": "noun",
+      "en": "lyric",
+      "ru": "лирический",
+      "ipa": "/ˈlɪrɪk/",
+      "pos": "adjective",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=script&l=a2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=lyric&l=a2"
     },
     "b1": {
       "date": "2026-12-31",
-      "hour": 12,
+      "hour": 18,
       "level": "B1",
-      "en": "agricultural",
-      "ru": "сельскохозяйственный, аграрный",
-      "ipa": "/ˌæɡ.rɪˈkʌl.tʃə.rəl/",
-      "pos": "adjective",
-      "ex": "the agricultural class",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=agricultural&l=b1"
+      "en": "summarize",
+      "ru": "обобщать",
+      "ipa": "/ˈsʌməˌraɪz/",
+      "pos": "verb",
+      "ex": "Jim was asked to summarize the document by Wednesday.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=summarize&l=b1"
     },
     "b2": {
       "date": "2026-12-31",
-      "hour": 12,
+      "hour": 18,
       "level": "B2",
-      "en": "subcontinent",
-      "ru": "субконтинент",
-      "ipa": "/ˌsʌbˈkɒntɪnənt/",
-      "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=subcontinent&l=b2"
+      "en": "decorative",
+      "ru": "декоративный",
+      "ipa": "/ˈdɛk.ə.rə.tɪv/",
+      "pos": "adjective",
+      "ex": "Decorative embellishments give the home an elegant touch.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=decorative&l=b2"
     },
     "c1": {
       "date": "2026-12-31",
-      "hour": 12,
+      "hour": 18,
       "level": "C1",
-      "en": "sustainably",
-      "ru": "экологично, устойчиво",
-      "ipa": "/səˈsteɪ.nə.bli/",
-      "pos": "adverb",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sustainably&l=c1"
+      "en": "portable",
+      "ru": "переносной, портативный",
+      "ipa": "/ˈpɔr.tə.bəl/",
+      "pos": "adjective/noun",
+      "ex": "a portable pension plan",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=portable&l=c1"
     },
     "c2": {
       "date": "2026-12-31",
-      "hour": 12,
+      "hour": 18,
       "level": "C2",
-      "en": "antidote",
-      "ru": "противоядие, антидот",
-      "ipa": "/ˈæn.tɪ.doʊt/",
+      "en": "drabness",
+      "ru": "серость, однообразие",
+      "ipa": "",
       "pos": "noun",
-      "ex": "She reached the hospital in time to receive the antidote for the snake venom.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=antidote&l=c2"
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=drabness&l=c2"
     }
   },
   "schedule": {

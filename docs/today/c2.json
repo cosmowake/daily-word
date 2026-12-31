@@ -1,11 +1,11 @@
 {
   "date": "2026-12-31",
-  "hour": 12,
+  "hour": 18,
   "level": "C2",
-  "en": "antidote",
-  "ru": "противоядие, антидот",
-  "ipa": "/ˈæn.tɪ.doʊt/",
+  "en": "drabness",
+  "ru": "серость, однообразие",
+  "ipa": "",
   "pos": "noun",
-  "ex": "She reached the hospital in time to receive the antidote for the snake venom.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=antidote&l=c2"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=drabness&l=c2"
 }
