@@ -1,11 +1,11 @@
 {
   "date": "2027-01-01",
-  "hour": 0,
+  "hour": 12,
   "level": "A2",
-  "en": "downtown",
-  "ru": "в центре города",
-  "ipa": "/ˈdaʊ̯nˌtaʊ̯n/",
+  "en": "silently",
+  "ru": "молчаливо, безмолвно",
+  "ipa": "/ˈsaɪləntli/",
   "pos": "adverb",
-  "ex": "You need to go downtown four blocks.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=downtown&l=a2"
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=silently&l=a2"
 }

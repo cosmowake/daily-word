@@ -1,11 +1,11 @@
 {
   "date": "2027-01-01",
-  "hour": 0,
+  "hour": 12,
   "level": "C2",
-  "en": "intersperse",
-  "ru": "смешивать, вкраплять, разбавлять",
-  "ipa": "/ˌɪntɚˈspɝs/",
-  "pos": "verb",
-  "ex": "When writing, I intersperse details.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=intersperse&l=c2"
+  "en": "verisimilitude",
+  "ru": "правдоподобие",
+  "ipa": "/vɛrɪsɪˈmɪlɪtjuːd/",
+  "pos": "noun",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=verisimilitude&l=c2"
 }

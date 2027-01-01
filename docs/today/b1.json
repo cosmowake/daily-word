@@ -1,11 +1,11 @@
 {
   "date": "2027-01-01",
-  "hour": 0,
+  "hour": 12,
   "level": "B1",
-  "en": "protective",
-  "ru": "защитный, охранный",
-  "ipa": "/prəˈtɛk.tɪv/",
-  "pos": "adjective",
-  "ex": "The fighter dropped into a protective stance.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=protective&l=b1"
+  "en": "foundation",
+  "ru": "фундамент, фонд, основание",
+  "ipa": "/ˌfaʊ̯nˈdeɪ̯ʃən/",
+  "pos": "noun",
+  "ex": "The foundation of his institute has been wrought with difficulty.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=foundation&l=b1"
 }

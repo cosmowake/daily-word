@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2027-01-01",
-      "hour": 0,
+      "hour": 12,
       "level": "A1",
-      "en": "grandmother",
-      "ru": "бабушка",
-      "ipa": "/ˈɡræn(d)ˌmʌðɚ/",
+      "en": "money",
+      "ru": "деньги",
+      "ipa": "/ˈmʌn.i/",
       "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=grandmother&l=a1"
+      "ex": "I cannot take money that I did not work for.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=money&l=a1"
     },
     "a2": {
       "date": "2027-01-01",
-      "hour": 0,
+      "hour": 12,
       "level": "A2",
-      "en": "downtown",
-      "ru": "в центре города",
-      "ipa": "/ˈdaʊ̯nˌtaʊ̯n/",
+      "en": "silently",
+      "ru": "молчаливо, безмолвно",
+      "ipa": "/ˈsaɪləntli/",
       "pos": "adverb",
-      "ex": "You need to go downtown four blocks.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=downtown&l=a2"
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=silently&l=a2"
     },
     "b1": {
       "date": "2027-01-01",
-      "hour": 0,
+      "hour": 12,
       "level": "B1",
-      "en": "protective",
-      "ru": "защитный, охранный",
-      "ipa": "/prəˈtɛk.tɪv/",
-      "pos": "adjective",
-      "ex": "The fighter dropped into a protective stance.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=protective&l=b1"
+      "en": "foundation",
+      "ru": "фундамент, фонд, основание",
+      "ipa": "/ˌfaʊ̯nˈdeɪ̯ʃən/",
+      "pos": "noun",
+      "ex": "The foundation of his institute has been wrought with difficulty.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=foundation&l=b1"
     },
     "b2": {
       "date": "2027-01-01",
-      "hour": 0,
+      "hour": 12,
       "level": "B2",
-      "en": "offshore",
-      "ru": "офшорный",
-      "ipa": "/ɒfˈʃɔː(r)/",
-      "pos": "adjective",
-      "ex": "an offshore oil rig",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=offshore&l=b2"
+      "en": "factor",
+      "ru": "множитель, фактор",
+      "ipa": "/ˈfæk.tər/",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=factor&l=b2"
     },
     "c1": {
       "date": "2027-01-01",
-      "hour": 0,
+      "hour": 12,
       "level": "C1",
-      "en": "hence",
-      "ru": "следовательно, поэтому",
-      "ipa": "/ˈhɛns/",
-      "pos": "adverb",
-      "ex": "A year hence it will be forgotten.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hence&l=c1"
+      "en": "upheaval",
+      "ru": "потрясение, переворот",
+      "ipa": "/ʌpˈhiːvəl/",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=upheaval&l=c1"
     },
     "c2": {
       "date": "2027-01-01",
-      "hour": 0,
+      "hour": 12,
       "level": "C2",
-      "en": "intersperse",
-      "ru": "смешивать, вкраплять, разбавлять",
-      "ipa": "/ˌɪntɚˈspɝs/",
-      "pos": "verb",
-      "ex": "When writing, I intersperse details.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=intersperse&l=c2"
+      "en": "verisimilitude",
+      "ru": "правдоподобие",
+      "ipa": "/vɛrɪsɪˈmɪlɪtjuːd/",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=verisimilitude&l=c2"
     }
   },
   "schedule": {
