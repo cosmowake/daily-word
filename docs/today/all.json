@@ -1,345 +1,73 @@
 {
   "words": {
     "a1": {
-      "date": "2027-01-01",
-      "hour": 12,
+      "date": "2027-01-02",
+      "hour": 0,
       "level": "A1",
-      "en": "money",
-      "ru": "деньги",
-      "ipa": "/ˈmʌn.i/",
-      "pos": "noun",
-      "ex": "I cannot take money that I did not work for.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=money&l=a1"
+      "en": "second",
+      "ru": "второй, секунда",
+      "ipa": "/ˈsɛk.ənd/",
+      "pos": "adjective/noun/adverb",
+      "ex": "He lives on Second Street.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=second&l=a1"
     },
     "a2": {
-      "date": "2027-01-01",
-      "hour": 12,
+      "date": "2027-01-02",
+      "hour": 0,
       "level": "A2",
-      "en": "silently",
-      "ru": "молчаливо, безмолвно",
-      "ipa": "/ˈsaɪləntli/",
-      "pos": "adverb",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=silently&l=a2"
+      "en": "energetic",
+      "ru": "энергичный, активный",
+      "ipa": "/ˌɛn.ərˈdʒɛt.ɪk/",
+      "pos": "adjective",
+      "ex": "Cosmic rays are energetic particles from outer space.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=energetic&l=a2"
     },
     "b1": {
-      "date": "2027-01-01",
-      "hour": 12,
+      "date": "2027-01-02",
+      "hour": 0,
       "level": "B1",
-      "en": "foundation",
-      "ru": "фундамент, фонд, основание",
-      "ipa": "/ˌfaʊ̯nˈdeɪ̯ʃən/",
-      "pos": "noun",
-      "ex": "The foundation of his institute has been wrought with difficulty.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=foundation&l=b1"
+      "en": "amusing",
+      "ru": "забавный",
+      "ipa": "/əˈmjuːzɪŋ/",
+      "pos": "adjective",
+      "ex": "The film has some amusing moments, but it is unlikely to make you laugh out loud.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=amusing&l=b1"
     },
     "b2": {
-      "date": "2027-01-01",
-      "hour": 12,
+      "date": "2027-01-02",
+      "hour": 0,
       "level": "B2",
-      "en": "factor",
-      "ru": "множитель, фактор",
-      "ipa": "/ˈfæk.tər/",
-      "pos": "noun",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=factor&l=b2"
+      "en": "ban",
+      "ru": "запрет, запрещать",
+      "ipa": "/ˈbæn/",
+      "pos": "noun/verb",
+      "ex": "Bare feet are banned in this establishment.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ban&l=b2"
     },
     "c1": {
-      "date": "2027-01-01",
-      "hour": 12,
+      "date": "2027-01-02",
+      "hour": 0,
       "level": "C1",
-      "en": "upheaval",
-      "ru": "потрясение, переворот",
-      "ipa": "/ʌpˈhiːvəl/",
-      "pos": "noun",
+      "en": "irate",
+      "ru": "разъярённый",
+      "ipa": "/aɪˈreɪt/",
+      "pos": "adjective",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=upheaval&l=c1"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=irate&l=c1"
     },
     "c2": {
-      "date": "2027-01-01",
-      "hour": 12,
+      "date": "2027-01-02",
+      "hour": 0,
       "level": "C2",
-      "en": "verisimilitude",
-      "ru": "правдоподобие",
-      "ipa": "/vɛrɪsɪˈmɪlɪtjuːd/",
+      "en": "hypothesis",
+      "ru": "гипотеза, предположение",
+      "ipa": "/haɪˈpɒθɪsɪs/",
       "pos": "noun",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=verisimilitude&l=c2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hypothesis&l=c2"
     }
   },
   "schedule": {
-    "2027-01-01T00": {
-      "a1": {
-        "date": "2027-01-01",
-        "hour": 0,
-        "level": "A1",
-        "en": "grandmother",
-        "ru": "бабушка",
-        "ipa": "/ˈɡræn(d)ˌmʌðɚ/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=grandmother&l=a1"
-      },
-      "a2": {
-        "date": "2027-01-01",
-        "hour": 0,
-        "level": "A2",
-        "en": "downtown",
-        "ru": "в центре города",
-        "ipa": "/ˈdaʊ̯nˌtaʊ̯n/",
-        "pos": "adverb",
-        "ex": "You need to go downtown four blocks.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=downtown&l=a2"
-      },
-      "b1": {
-        "date": "2027-01-01",
-        "hour": 0,
-        "level": "B1",
-        "en": "protective",
-        "ru": "защитный, охранный",
-        "ipa": "/prəˈtɛk.tɪv/",
-        "pos": "adjective",
-        "ex": "The fighter dropped into a protective stance.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=protective&l=b1"
-      },
-      "b2": {
-        "date": "2027-01-01",
-        "hour": 0,
-        "level": "B2",
-        "en": "offshore",
-        "ru": "офшорный",
-        "ipa": "/ɒfˈʃɔː(r)/",
-        "pos": "adjective",
-        "ex": "an offshore oil rig",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=offshore&l=b2"
-      },
-      "c1": {
-        "date": "2027-01-01",
-        "hour": 0,
-        "level": "C1",
-        "en": "hence",
-        "ru": "следовательно, поэтому",
-        "ipa": "/ˈhɛns/",
-        "pos": "adverb",
-        "ex": "A year hence it will be forgotten.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hence&l=c1"
-      },
-      "c2": {
-        "date": "2027-01-01",
-        "hour": 0,
-        "level": "C2",
-        "en": "intersperse",
-        "ru": "смешивать, вкраплять, разбавлять",
-        "ipa": "/ˌɪntɚˈspɝs/",
-        "pos": "verb",
-        "ex": "When writing, I intersperse details.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=intersperse&l=c2"
-      }
-    },
-    "2027-01-01T06": {
-      "a1": {
-        "date": "2027-01-01",
-        "hour": 6,
-        "level": "A1",
-        "en": "word",
-        "ru": "слово",
-        "ipa": "/wɜrd/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=word&l=a1"
-      },
-      "a2": {
-        "date": "2027-01-01",
-        "hour": 6,
-        "level": "A2",
-        "en": "anxious",
-        "ru": "озабоченный, беспокоящийся",
-        "ipa": "/ˈæŋkʃəs/",
-        "pos": "adjective",
-        "ex": "She was anxious to hear how her test results were.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=anxious&l=a2"
-      },
-      "b1": {
-        "date": "2027-01-01",
-        "hour": 6,
-        "level": "B1",
-        "en": "magician",
-        "ru": "фокусник, волшебник",
-        "ipa": "/məˈd͡ʒɪʃən/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=magician&l=b1"
-      },
-      "b2": {
-        "date": "2027-01-01",
-        "hour": 6,
-        "level": "B2",
-        "en": "valentine",
-        "ru": "валентинка",
-        "ipa": "/ˈvaləntaɪn/",
-        "pos": "noun",
-        "ex": "Such an extravagant valentine was unexpected.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=valentine&l=b2"
-      },
-      "c1": {
-        "date": "2027-01-01",
-        "hour": 6,
-        "level": "C1",
-        "en": "convoluted",
-        "ru": "извилистый, изощрённый",
-        "ipa": "/ˌkɑnvəˈlutəd/",
-        "pos": "adjective",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=convoluted&l=c1"
-      },
-      "c2": {
-        "date": "2027-01-01",
-        "hour": 6,
-        "level": "C2",
-        "en": "punitively",
-        "ru": "в порядке наказания",
-        "ipa": "",
-        "pos": "adverb",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=punitively&l=c2"
-      }
-    },
-    "2027-01-01T12": {
-      "a1": {
-        "date": "2027-01-01",
-        "hour": 12,
-        "level": "A1",
-        "en": "money",
-        "ru": "деньги",
-        "ipa": "/ˈmʌn.i/",
-        "pos": "noun",
-        "ex": "I cannot take money that I did not work for.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=money&l=a1"
-      },
-      "a2": {
-        "date": "2027-01-01",
-        "hour": 12,
-        "level": "A2",
-        "en": "silently",
-        "ru": "молчаливо, безмолвно",
-        "ipa": "/ˈsaɪləntli/",
-        "pos": "adverb",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=silently&l=a2"
-      },
-      "b1": {
-        "date": "2027-01-01",
-        "hour": 12,
-        "level": "B1",
-        "en": "foundation",
-        "ru": "фундамент, фонд, основание",
-        "ipa": "/ˌfaʊ̯nˈdeɪ̯ʃən/",
-        "pos": "noun",
-        "ex": "The foundation of his institute has been wrought with difficulty.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=foundation&l=b1"
-      },
-      "b2": {
-        "date": "2027-01-01",
-        "hour": 12,
-        "level": "B2",
-        "en": "factor",
-        "ru": "множитель, фактор",
-        "ipa": "/ˈfæk.tər/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=factor&l=b2"
-      },
-      "c1": {
-        "date": "2027-01-01",
-        "hour": 12,
-        "level": "C1",
-        "en": "upheaval",
-        "ru": "потрясение, переворот",
-        "ipa": "/ʌpˈhiːvəl/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=upheaval&l=c1"
-      },
-      "c2": {
-        "date": "2027-01-01",
-        "hour": 12,
-        "level": "C2",
-        "en": "verisimilitude",
-        "ru": "правдоподобие",
-        "ipa": "/vɛrɪsɪˈmɪlɪtjuːd/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=verisimilitude&l=c2"
-      }
-    },
-    "2027-01-01T18": {
-      "a1": {
-        "date": "2027-01-01",
-        "hour": 18,
-        "level": "A1",
-        "en": "call",
-        "ru": "звонок, визит, звать",
-        "ipa": "/kɔl/",
-        "pos": "noun/verb",
-        "ex": "He heard a call from the other side of the room.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=call&l=a1"
-      },
-      "a2": {
-        "date": "2027-01-01",
-        "hour": 18,
-        "level": "A2",
-        "en": "missing",
-        "ru": "пропавший, отсутствующий",
-        "ipa": "/ˈmɪsɪŋ/",
-        "pos": "adjective",
-        "ex": "Joe went missing last year. He had all teeth missing when he was finally found.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=missing&l=a2"
-      },
-      "b1": {
-        "date": "2027-01-01",
-        "hour": 18,
-        "level": "B1",
-        "en": "craft",
-        "ru": "ремесло, умение, мастерить",
-        "ipa": "/ˈkræft/",
-        "pos": "noun/verb",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=craft&l=b1"
-      },
-      "b2": {
-        "date": "2027-01-01",
-        "hour": 18,
-        "level": "B2",
-        "en": "purposeful",
-        "ru": "целеустремлённый, целенаправленный",
-        "ipa": "/ˈpɝ.pəs.fəl/",
-        "pos": "adjective",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=purposeful&l=b2"
-      },
-      "c1": {
-        "date": "2027-01-01",
-        "hour": 18,
-        "level": "C1",
-        "en": "reminiscent",
-        "ru": "напоминающий",
-        "ipa": "/ˌrɛməˈnɪsnt/",
-        "pos": "adjective",
-        "ex": "That painting is very reminiscent of Picasso's later work.",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=reminiscent&l=c1"
-      },
-      "c2": {
-        "date": "2027-01-01",
-        "hour": 18,
-        "level": "C2",
-        "en": "consternation",
-        "ru": "ужас, оцепенение",
-        "ipa": "/ˌkɑn.s(t)ɚˈneɪ.ʃən/",
-        "pos": "noun",
-        "ex": "",
-        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=consternation&l=c2"
-      }
-    },
     "2027-01-02T00": {
       "a1": {
         "date": "2027-01-02",
@@ -610,6 +338,278 @@
         "pos": "verb",
         "ex": "He brandished his sword at the pirates.",
         "speak": "https://cosmowake.github.io/daily-word/speak.html?w=brandish&l=c2"
+      }
+    },
+    "2027-01-03T00": {
+      "a1": {
+        "date": "2027-01-03",
+        "hour": 0,
+        "level": "A1",
+        "en": "bird",
+        "ru": "птица, пташка",
+        "ipa": "/ˈbɝd/",
+        "pos": "noun",
+        "ex": "Ducks and sparrows are birds.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=bird&l=a1"
+      },
+      "a2": {
+        "date": "2027-01-03",
+        "hour": 0,
+        "level": "A2",
+        "en": "expression",
+        "ru": "выражение",
+        "ipa": "/əkˈsprɛʃ.n̩/",
+        "pos": "noun",
+        "ex": "The expression \"break a leg!\" should not be taken literally.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=expression&l=a2"
+      },
+      "b1": {
+        "date": "2027-01-03",
+        "hour": 0,
+        "level": "B1",
+        "en": "fur",
+        "ru": "мех, шерсть",
+        "ipa": "/fɝ/",
+        "pos": "noun",
+        "ex": "During the colonial period, Britain used Canada as a major source of furs.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=fur&l=b1"
+      },
+      "b2": {
+        "date": "2027-01-03",
+        "hour": 0,
+        "level": "B2",
+        "en": "modernize",
+        "ru": "модернизировать",
+        "ipa": "/ˈmɑdɚnaɪz/",
+        "pos": "verb",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=modernize&l=b2"
+      },
+      "c1": {
+        "date": "2027-01-03",
+        "hour": 0,
+        "level": "C1",
+        "en": "nondescript",
+        "ru": "невзрачный, непримечательный",
+        "ipa": "/nɑndəˈskrɪpt/",
+        "pos": "adjective",
+        "ex": "He drove a nondescript silver sedan.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=nondescript&l=c1"
+      },
+      "c2": {
+        "date": "2027-01-03",
+        "hour": 0,
+        "level": "C2",
+        "en": "exorcist",
+        "ru": "экзорцист",
+        "ipa": "/ˈɛk.sɔrˌsɪst/",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=exorcist&l=c2"
+      }
+    },
+    "2027-01-03T06": {
+      "a1": {
+        "date": "2027-01-03",
+        "hour": 6,
+        "level": "A1",
+        "en": "question",
+        "ru": "вопрос, расспрашивать",
+        "ipa": "/ˈkwɛs.tʃən/",
+        "pos": "noun/verb",
+        "ex": "What is your question?",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=question&l=a1"
+      },
+      "a2": {
+        "date": "2027-01-03",
+        "hour": 6,
+        "level": "A2",
+        "en": "being",
+        "ru": "существо",
+        "ipa": "/ˈbi.ɪŋ/",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=being&l=a2"
+      },
+      "b1": {
+        "date": "2027-01-03",
+        "hour": 6,
+        "level": "B1",
+        "en": "curiously",
+        "ru": "с любопытством, странно",
+        "ipa": "/ˈkjʊr.i.əs.li/",
+        "pos": "adverb",
+        "ex": "The children peeped curiously into the attic room.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=curiously&l=b1"
+      },
+      "b2": {
+        "date": "2027-01-03",
+        "hour": 6,
+        "level": "B2",
+        "en": "tug",
+        "ru": "рывок",
+        "ipa": "/ˈtʌɡ/",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=tug&l=b2"
+      },
+      "c1": {
+        "date": "2027-01-03",
+        "hour": 6,
+        "level": "C1",
+        "en": "ferocious",
+        "ru": "свирепый, жестокий",
+        "ipa": "/fəˈroʊʃəs/",
+        "pos": "adjective",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ferocious&l=c1"
+      },
+      "c2": {
+        "date": "2027-01-03",
+        "hour": 6,
+        "level": "C2",
+        "en": "melodiously",
+        "ru": "певуче",
+        "ipa": "",
+        "pos": "adverb",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=melodiously&l=c2"
+      }
+    },
+    "2027-01-03T12": {
+      "a1": {
+        "date": "2027-01-03",
+        "hour": 12,
+        "level": "A1",
+        "en": "drop",
+        "ru": "ронять, падать, капля",
+        "ipa": "/drɑp/",
+        "pos": "verb/noun",
+        "ex": "A single shot was fired and the bird dropped from the sky.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=drop&l=a1"
+      },
+      "a2": {
+        "date": "2027-01-03",
+        "hour": 12,
+        "level": "A2",
+        "en": "stomachache",
+        "ru": "боль в животе",
+        "ipa": "/ˈstʌməkˌeɪk/",
+        "pos": "noun",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=stomachache&l=a2"
+      },
+      "b1": {
+        "date": "2027-01-03",
+        "hour": 12,
+        "level": "B1",
+        "en": "anyhow",
+        "ru": "так или иначе",
+        "ipa": "/ˈɛn.i.haʊ/",
+        "pos": "adverb",
+        "ex": "Anyhow, he is dead now.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=anyhow&l=b1"
+      },
+      "b2": {
+        "date": "2027-01-03",
+        "hour": 12,
+        "level": "B2",
+        "en": "eloquent",
+        "ru": "красноречивый, выразительный",
+        "ipa": "/ˈɛl.əˌkwənt/",
+        "pos": "adjective",
+        "ex": "He certainly waxed eloquent on his article.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=eloquent&l=b2"
+      },
+      "c1": {
+        "date": "2027-01-03",
+        "hour": 12,
+        "level": "C1",
+        "en": "chilly",
+        "ru": "прохладный, холодный",
+        "ipa": "/ˈt͡ʃɪli/",
+        "pos": "adjective",
+        "ex": "I’m getting rather chilly over here – could you shut the window please?",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=chilly&l=c1"
+      },
+      "c2": {
+        "date": "2027-01-03",
+        "hour": 12,
+        "level": "C2",
+        "en": "romp",
+        "ru": "беситься, шалить",
+        "ipa": "/rɑmp/",
+        "pos": "verb",
+        "ex": "When the kids're allowed to romp in the bedroom, they break something.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=romp&l=c2"
+      }
+    },
+    "2027-01-03T18": {
+      "a1": {
+        "date": "2027-01-03",
+        "hour": 18,
+        "level": "A1",
+        "en": "telephone",
+        "ru": "телефон, звонить",
+        "ipa": "/ˈtɛləˌfoʊn/",
+        "pos": "noun/verb",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=telephone&l=a1"
+      },
+      "a2": {
+        "date": "2027-01-03",
+        "hour": 18,
+        "level": "A2",
+        "en": "part",
+        "ru": "часть, роль, расставаться",
+        "ipa": "/pɑrt/",
+        "pos": "noun/verb",
+        "ex": "Gaul is divided into three parts.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=part&l=a2"
+      },
+      "b1": {
+        "date": "2027-01-03",
+        "hour": 18,
+        "level": "B1",
+        "en": "takeoff",
+        "ru": "вылет, взлёт",
+        "ipa": "",
+        "pos": "noun",
+        "ex": "The flight was smooth, but the takeoff was a little rough.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=takeoff&l=b1"
+      },
+      "b2": {
+        "date": "2027-01-03",
+        "hour": 18,
+        "level": "B2",
+        "en": "pointless",
+        "ru": "бессмысленный, бесцельный",
+        "ipa": "/ˈpɔɪntləs/",
+        "pos": "adjective",
+        "ex": "Since the decision has already been made, further discussion seems pointless.",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=pointless&l=b2"
+      },
+      "c1": {
+        "date": "2027-01-03",
+        "hour": 18,
+        "level": "C1",
+        "en": "synthetically",
+        "ru": "синтетически",
+        "ipa": "",
+        "pos": "adverb",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=synthetically&l=c1"
+      },
+      "c2": {
+        "date": "2027-01-03",
+        "hour": 18,
+        "level": "C2",
+        "en": "amorphously",
+        "ru": "аморфно, бесформенно",
+        "ipa": "",
+        "pos": "adverb",
+        "ex": "",
+        "speak": "https://cosmowake.github.io/daily-word/speak.html?w=amorphously&l=c2"
       }
     }
   }

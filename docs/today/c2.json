@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
-  "hour": 12,
+  "date": "2027-01-02",
+  "hour": 0,
   "level": "C2",
-  "en": "verisimilitude",
-  "ru": "правдоподобие",
-  "ipa": "/vɛrɪsɪˈmɪlɪtjuːd/",
+  "en": "hypothesis",
+  "ru": "гипотеза, предположение",
+  "ipa": "/haɪˈpɒθɪsɪs/",
   "pos": "noun",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=verisimilitude&l=c2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hypothesis&l=c2"
 }

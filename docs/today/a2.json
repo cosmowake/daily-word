@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
-  "hour": 12,
+  "date": "2027-01-02",
+  "hour": 0,
   "level": "A2",
-  "en": "silently",
-  "ru": "молчаливо, безмолвно",
-  "ipa": "/ˈsaɪləntli/",
-  "pos": "adverb",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=silently&l=a2"
+  "en": "energetic",
+  "ru": "энергичный, активный",
+  "ipa": "/ˌɛn.ərˈdʒɛt.ɪk/",
+  "pos": "adjective",
+  "ex": "Cosmic rays are energetic particles from outer space.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=energetic&l=a2"
 }

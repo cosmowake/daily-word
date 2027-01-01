@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
-  "hour": 12,
+  "date": "2027-01-02",
+  "hour": 0,
   "level": "C1",
-  "en": "upheaval",
-  "ru": "потрясение, переворот",
-  "ipa": "/ʌpˈhiːvəl/",
-  "pos": "noun",
+  "en": "irate",
+  "ru": "разъярённый",
+  "ipa": "/aɪˈreɪt/",
+  "pos": "adjective",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=upheaval&l=c1"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=irate&l=c1"
 }

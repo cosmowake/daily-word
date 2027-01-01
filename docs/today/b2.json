@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
-  "hour": 12,
+  "date": "2027-01-02",
+  "hour": 0,
   "level": "B2",
-  "en": "factor",
-  "ru": "множитель, фактор",
-  "ipa": "/ˈfæk.tər/",
-  "pos": "noun",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=factor&l=b2"
+  "en": "ban",
+  "ru": "запрет, запрещать",
+  "ipa": "/ˈbæn/",
+  "pos": "noun/verb",
+  "ex": "Bare feet are banned in this establishment.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ban&l=b2"
 }

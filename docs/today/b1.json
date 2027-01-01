@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
-  "hour": 12,
+  "date": "2027-01-02",
+  "hour": 0,
   "level": "B1",
-  "en": "foundation",
-  "ru": "фундамент, фонд, основание",
-  "ipa": "/ˌfaʊ̯nˈdeɪ̯ʃən/",
-  "pos": "noun",
-  "ex": "The foundation of his institute has been wrought with difficulty.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=foundation&l=b1"
+  "en": "amusing",
+  "ru": "забавный",
+  "ipa": "/əˈmjuːzɪŋ/",
+  "pos": "adjective",
+  "ex": "The film has some amusing moments, but it is unlikely to make you laugh out loud.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=amusing&l=b1"
 }

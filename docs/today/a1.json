@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
-  "hour": 12,
+  "date": "2027-01-02",
+  "hour": 0,
   "level": "A1",
-  "en": "money",
-  "ru": "деньги",
-  "ipa": "/ˈmʌn.i/",
-  "pos": "noun",
-  "ex": "I cannot take money that I did not work for.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=money&l=a1"
+  "en": "second",
+  "ru": "второй, секунда",
+  "ipa": "/ˈsɛk.ənd/",
+  "pos": "adjective/noun/adverb",
+  "ex": "He lives on Second Street.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=second&l=a1"
 }
