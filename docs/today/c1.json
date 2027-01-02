@@ -1,11 +1,11 @@
 {
   "date": "2027-01-02",
-  "hour": 0,
+  "hour": 12,
   "level": "C1",
-  "en": "irate",
-  "ru": "разъярённый",
-  "ipa": "/aɪˈreɪt/",
-  "pos": "adjective",
-  "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=irate&l=c1"
+  "en": "amply",
+  "ru": "обильно, богато",
+  "ipa": "/ˈæm.pli/",
+  "pos": "adverb",
+  "ex": "We were amply supplied with food and beverage.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=amply&l=c1"
 }

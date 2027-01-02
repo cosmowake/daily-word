@@ -1,11 +1,11 @@
 {
   "date": "2027-01-02",
-  "hour": 0,
+  "hour": 12,
   "level": "A1",
-  "en": "second",
-  "ru": "второй, секунда",
-  "ipa": "/ˈsɛk.ənd/",
-  "pos": "adjective/noun/adverb",
-  "ex": "He lives on Second Street.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=second&l=a1"
+  "en": "turn",
+  "ru": "ход, поворот, вращаться",
+  "ipa": "/tɜrn/",
+  "pos": "noun/verb",
+  "ex": "Give the handle a turn, then pull it.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=turn&l=a1"
 }

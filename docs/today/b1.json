@@ -1,11 +1,11 @@
 {
   "date": "2027-01-02",
-  "hour": 0,
+  "hour": 12,
   "level": "B1",
-  "en": "amusing",
-  "ru": "забавный",
-  "ipa": "/əˈmjuːzɪŋ/",
-  "pos": "adjective",
-  "ex": "The film has some amusing moments, but it is unlikely to make you laugh out loud.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=amusing&l=b1"
+  "en": "puzzle",
+  "ru": "загадка, пазл",
+  "ipa": "/ˈpʌzəl/",
+  "pos": "noun/verb",
+  "ex": "Where he went after he left the house is a puzzle.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=puzzle&l=b1"
 }

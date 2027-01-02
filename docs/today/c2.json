@@ -1,11 +1,11 @@
 {
   "date": "2027-01-02",
-  "hour": 0,
+  "hour": 12,
   "level": "C2",
-  "en": "hypothesis",
-  "ru": "гипотеза, предположение",
-  "ipa": "/haɪˈpɒθɪsɪs/",
-  "pos": "noun",
+  "en": "swivel",
+  "ru": "поворачиваться, вращаться",
+  "ipa": "/ˈswɪvəl/",
+  "pos": "verb",
   "ex": "",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hypothesis&l=c2"
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=swivel&l=c2"
 }

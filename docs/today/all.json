@@ -2,69 +2,69 @@
   "words": {
     "a1": {
       "date": "2027-01-02",
-      "hour": 0,
+      "hour": 12,
       "level": "A1",
-      "en": "second",
-      "ru": "второй, секунда",
-      "ipa": "/ˈsɛk.ənd/",
-      "pos": "adjective/noun/adverb",
-      "ex": "He lives on Second Street.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=second&l=a1"
+      "en": "turn",
+      "ru": "ход, поворот, вращаться",
+      "ipa": "/tɜrn/",
+      "pos": "noun/verb",
+      "ex": "Give the handle a turn, then pull it.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=turn&l=a1"
     },
     "a2": {
       "date": "2027-01-02",
-      "hour": 0,
+      "hour": 12,
       "level": "A2",
-      "en": "energetic",
-      "ru": "энергичный, активный",
-      "ipa": "/ˌɛn.ərˈdʒɛt.ɪk/",
+      "en": "soft",
+      "ru": "мягкий",
+      "ipa": "/sɔft/",
       "pos": "adjective",
-      "ex": "Cosmic rays are energetic particles from outer space.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=energetic&l=a2"
+      "ex": "My head sank easily into the soft pillow.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=soft&l=a2"
     },
     "b1": {
       "date": "2027-01-02",
-      "hour": 0,
+      "hour": 12,
       "level": "B1",
-      "en": "amusing",
-      "ru": "забавный",
-      "ipa": "/əˈmjuːzɪŋ/",
-      "pos": "adjective",
-      "ex": "The film has some amusing moments, but it is unlikely to make you laugh out loud.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=amusing&l=b1"
+      "en": "puzzle",
+      "ru": "загадка, пазл",
+      "ipa": "/ˈpʌzəl/",
+      "pos": "noun/verb",
+      "ex": "Where he went after he left the house is a puzzle.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=puzzle&l=b1"
     },
     "b2": {
       "date": "2027-01-02",
-      "hour": 0,
+      "hour": 12,
       "level": "B2",
-      "en": "ban",
-      "ru": "запрет, запрещать",
-      "ipa": "/ˈbæn/",
-      "pos": "noun/verb",
-      "ex": "Bare feet are banned in this establishment.",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ban&l=b2"
+      "en": "sneer",
+      "ru": "ухмылка",
+      "ipa": "/snɪɚ̯/",
+      "pos": "noun",
+      "ex": "",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sneer&l=b2"
     },
     "c1": {
       "date": "2027-01-02",
-      "hour": 0,
+      "hour": 12,
       "level": "C1",
-      "en": "irate",
-      "ru": "разъярённый",
-      "ipa": "/aɪˈreɪt/",
-      "pos": "adjective",
-      "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=irate&l=c1"
+      "en": "amply",
+      "ru": "обильно, богато",
+      "ipa": "/ˈæm.pli/",
+      "pos": "adverb",
+      "ex": "We were amply supplied with food and beverage.",
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=amply&l=c1"
     },
     "c2": {
       "date": "2027-01-02",
-      "hour": 0,
+      "hour": 12,
       "level": "C2",
-      "en": "hypothesis",
-      "ru": "гипотеза, предположение",
-      "ipa": "/haɪˈpɒθɪsɪs/",
-      "pos": "noun",
+      "en": "swivel",
+      "ru": "поворачиваться, вращаться",
+      "ipa": "/ˈswɪvəl/",
+      "pos": "verb",
       "ex": "",
-      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=hypothesis&l=c2"
+      "speak": "https://cosmowake.github.io/daily-word/speak.html?w=swivel&l=c2"
     }
   },
   "schedule": {

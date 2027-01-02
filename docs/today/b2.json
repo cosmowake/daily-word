@@ -1,11 +1,11 @@
 {
   "date": "2027-01-02",
-  "hour": 0,
+  "hour": 12,
   "level": "B2",
-  "en": "ban",
-  "ru": "запрет, запрещать",
-  "ipa": "/ˈbæn/",
-  "pos": "noun/verb",
-  "ex": "Bare feet are banned in this establishment.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=ban&l=b2"
+  "en": "sneer",
+  "ru": "ухмылка",
+  "ipa": "/snɪɚ̯/",
+  "pos": "noun",
+  "ex": "",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=sneer&l=b2"
 }

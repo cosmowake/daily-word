@@ -1,11 +1,11 @@
 {
   "date": "2027-01-02",
-  "hour": 0,
+  "hour": 12,
   "level": "A2",
-  "en": "energetic",
-  "ru": "энергичный, активный",
-  "ipa": "/ˌɛn.ərˈdʒɛt.ɪk/",
+  "en": "soft",
+  "ru": "мягкий",
+  "ipa": "/sɔft/",
   "pos": "adjective",
-  "ex": "Cosmic rays are energetic particles from outer space.",
-  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=energetic&l=a2"
+  "ex": "My head sank easily into the soft pillow.",
+  "speak": "https://cosmowake.github.io/daily-word/speak.html?w=soft&l=a2"
 }
